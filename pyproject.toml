@@ -33,6 +33,9 @@ PublisherId = "zuanfilm"
 DisplayName = "Zuanfilm Emulsion"
 includes = ["workflows"]
 
+[tool.comfy.version]
+path = "emulsion/version.py"
+
 [tool.setuptools.package-data]
 atlases = ["top_color_movie_films/catalog.json", "top_color_movie_films/presets/*.json", "top_color_movie_films/schemas/*.json", "nineties_movie_films/catalog.json", "nineties_movie_films/presets/*.json", "top_horror_movies/catalog.json", "top_horror_movies/presets/*.json", "top_horror_movies/schemas/*.json", "top_action_movies/catalog.json", "top_action_movies/presets/*.json", "sci_fi_movies/catalog.json", "sci_fi_movies/presets/*.json"]
 "web.js" = ["*.js"]
