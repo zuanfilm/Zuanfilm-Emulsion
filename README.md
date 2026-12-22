@@ -1145,13 +1145,52 @@ Host validation must use the target ComfyUI installation and exact model/VAE pai
 
 ## Installation
 
-Extract the `Zuanfilm-Emulsion` folder into:
+### Recommended: ComfyUI Manager (Comfy Registry)
 
-```text
-ComfyUI/custom_nodes/Zuanfilm-Emulsion/
+1. Make sure ComfyUI-Manager is available and enabled in your ComfyUI installation.
+2. Open **Manager** (or the node-management view in the newer interface) and open the custom-node installation/search screen.
+3. Search for **Zuanfilm Emulsion**. You can also identify it by its Comfy Registry package ID: `comfyui-zuanfilm-emulsion`.
+4. Select **Install**.
+5. Restart ComfyUI and refresh the browser.
+
+This is the recommended installation method for most users. ComfyUI-Manager installs Registry nodes and handles their declared dependencies. See the [Zuanfilm Emulsion Comfy Registry listing](https://registry.comfy.org/nodes/comfyui-zuanfilm-emulsion) and the official [ComfyUI custom-node installation guide](https://docs.comfy.org/installation/install_custom_node).
+
+### Install from the terminal with Comfy CLI
+
+If Comfy CLI is installed and configured for the ComfyUI instance you want to manage, run:
+
+```bash
+comfy node install comfyui-zuanfilm-emulsion
 ```
 
-The source repository is `https://github.com/zuanfilm/Zuanfilm-Emulsion`. Install from the Comfy Registry when a published version is available, or place the repository folder directly under `ComfyUI/custom_nodes/`. Restart ComfyUI after installation. The package includes its frontend extension under `web/`; PyTorch is supplied by ComfyUI and `safetensors` is used for profile storage. The `data/cache/` directory is local runtime state and should be preserved between updates when you want to reuse matching calibration profiles. For the exact local-data and report-writing policy, see [Privacy and local data](docs/privacy-and-local-data.md).
+Use the Registry package ID shown above, not the GitHub repository name. Restart ComfyUI after installation.
+
+### Manual installation with Git
+
+Use this method when you want to manage the repository yourself or install a particular Git revision. From the ComfyUI `custom_nodes` directory:
+
+```bash
+git clone https://github.com/zuanfilm/Zuanfilm-Emulsion.git
+```
+
+Install the node's declared dependency into the **same Python environment used to run ComfyUI**:
+
+```bash
+cd Zuanfilm-Emulsion
+python -m pip install -r requirements.txt
+```
+
+For Windows Portable, run the dependency command from the portable installation root, using its embedded Python:
+
+```powershell
+.\\python_embeded\\python.exe -m pip install -r .\\ComfyUI\\custom_nodes\\Zuanfilm-Emulsion\\requirements.txt
+```
+
+### Manual ZIP installation
+
+When Git and ComfyUI-Manager are unavailable, download the source ZIP from the [GitHub repository](https://github.com/zuanfilm/Zuanfilm-Emulsion), extract it, and place the project folder under `ComfyUI/custom_nodes/`. Ensure that `__init__.py`, `requirements.txt` and the project folders are directly inside `ComfyUI/custom_nodes/Zuanfilm-Emulsion/`, not one directory deeper. Install the dependency using the Python environment that runs ComfyUI, as shown above.
+
+After any manual installation, restart ComfyUI and refresh the browser. The package includes its frontend extension under `web/`; PyTorch is supplied by ComfyUI, and `safetensors` is used for profile storage. The `data/cache/` directory is local runtime state and should be preserved between updates when you want to reuse matching calibration profiles. For the exact local-data and report-writing policy, see [Privacy and local data](docs/privacy-and-local-data.md).
 
 The main node identifier is `ZuanfilmEmulsion` and the display title is **Zuanfilm Emulsion**. Existing workflows using the former `LCSFilm` node identifier must replace that node with the renamed node. The public STRING socket is named `report`; its versioned payload contract is `LCS_REPORT@1.3.0`. The established `LCS_PROFILE` and `LCS_DESC` data contracts remain separate from these UI labels.
 
