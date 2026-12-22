@@ -1183,7 +1183,7 @@ python -m pip install -r requirements.txt
 For Windows Portable, run the dependency command from the portable installation root, using its embedded Python:
 
 ```powershell
-.\\python_embeded\\python.exe -m pip install -r .\\ComfyUI\\custom_nodes\\Zuanfilm-Emulsion\\requirements.txt
+.\python_embeded\python.exe -m pip install -r .\ComfyUI\custom_nodes\Zuanfilm-Emulsion\requirements.txt
 ```
 
 ### Manual ZIP installation
