@@ -1,0 +1,502 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.lomography_color_negative_100",
+    "name": "Lomography Color Negative 100",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 35
+  },
+  "description": "Bright daylight color negative interpretation with clear color separation, moderate punch and warm sunlit highlights.",
+  "tags": [
+    "Daylight",
+    "Warm",
+    "Vivid"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.014
+        ],
+        [
+          0.03,
+          0.03899
+        ],
+        [
+          0.07,
+          0.073863
+        ],
+        [
+          0.12,
+          0.119444
+        ],
+        [
+          0.18,
+          0.176358
+        ],
+        [
+          0.25,
+          0.244978
+        ],
+        [
+          0.34,
+          0.335559
+        ],
+        [
+          0.42,
+          0.417411
+        ],
+        [
+          0.5,
+          0.499803
+        ],
+        [
+          0.58,
+          0.582091
+        ],
+        [
+          0.66,
+          0.663584
+        ],
+        [
+          0.75,
+          0.753245
+        ],
+        [
+          0.83,
+          0.829811
+        ],
+        [
+          0.9,
+          0.89285
+        ],
+        [
+          0.96,
+          0.942344
+        ],
+        [
+          1.0,
+          0.972
+        ]
+      ]
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.960004
+        ],
+        [
+          0.03,
+          0.978404
+        ],
+        [
+          0.07,
+          0.998513
+        ],
+        [
+          0.12,
+          1.017893
+        ],
+        [
+          0.18,
+          1.034695
+        ],
+        [
+          0.25,
+          1.047945
+        ],
+        [
+          0.34,
+          1.058636
+        ],
+        [
+          0.42,
+          1.064716
+        ],
+        [
+          0.5,
+          1.068392
+        ],
+        [
+          0.58,
+          1.068725
+        ],
+        [
+          0.66,
+          1.064491
+        ],
+        [
+          0.75,
+          1.05474
+        ],
+        [
+          0.83,
+          1.04381
+        ],
+        [
+          0.9,
+          1.03398
+        ],
+        [
+          0.96,
+          1.025676
+        ],
+        [
+          1.0,
+          1.020143
+        ]
+      ]
+    },
+    "global_temperature": 0.018,
+    "global_tint": 0.0,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.001521,
+          0.00234,
+          0.00234,
+          0.00234,
+          0.001521
+        ],
+        [
+          0.001755,
+          0.0027,
+          0.0027,
+          0.0027,
+          0.001755
+        ],
+        [
+          0.001287,
+          0.00198,
+          0.00198,
+          0.00198,
+          0.001287
+        ],
+        [
+          0.000819,
+          0.00126,
+          0.00126,
+          0.00126,
+          0.000819
+        ],
+        [
+          0.000819,
+          0.00126,
+          0.00126,
+          0.00126,
+          0.000819
+        ],
+        [
+          0.00117,
+          0.0018,
+          0.0018,
+          0.0018,
+          0.00117
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.00062,
+          0.00088,
+          0.001,
+          0.00088,
+          0.00062
+        ],
+        [
+          0.00186,
+          0.00264,
+          0.003,
+          0.00264,
+          0.00186
+        ],
+        [
+          -0.00124,
+          -0.00176,
+          -0.002,
+          -0.00176,
+          -0.00124
+        ],
+        [
+          -0.00062,
+          -0.00088,
+          -0.001,
+          -0.00088,
+          -0.00062
+        ],
+        [
+          0.00124,
+          0.00176,
+          0.002,
+          0.00176,
+          0.00124
+        ],
+        [
+          0.00062,
+          0.00088,
+          0.001,
+          0.00088,
+          0.00062
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.08,
+          1.0848,
+          1.0872,
+          1.0764,
+          1.068
+        ],
+        [
+          1.1,
+          1.108,
+          1.112,
+          1.094,
+          1.08
+        ],
+        [
+          1.06,
+          1.068,
+          1.072,
+          1.054,
+          1.04
+        ],
+        [
+          1.02,
+          1.028,
+          1.032,
+          1.014,
+          1.0
+        ],
+        [
+          1.02,
+          1.028,
+          1.032,
+          1.014,
+          1.0
+        ],
+        [
+          1.05,
+          1.0548,
+          1.0572,
+          1.0464,
+          1.038
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.001782,
+          0.002754,
+          0.00324,
+          0.002657,
+          0.001685
+        ],
+        [
+          0.001782,
+          0.002754,
+          0.00324,
+          0.002657,
+          0.001685
+        ],
+        [
+          -0.00099,
+          -0.00153,
+          -0.0018,
+          -0.001476,
+          -0.000936
+        ],
+        [
+          -0.00099,
+          -0.00153,
+          -0.0018,
+          -0.001476,
+          -0.000936
+        ],
+        [
+          -0.00099,
+          -0.00153,
+          -0.0018,
+          -0.001476,
+          -0.000936
+        ],
+        [
+          0.001782,
+          0.002754,
+          0.00324,
+          0.002657,
+          0.001685
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.125,
+        "strength": 0.82
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone, chroma and relative-hue response approximation informed by published stock descriptions and technical references; not derived from measured sensitometry or dye-density curves.",
+    "confidence": "catalog_candidate_pending_visual_validation",
+    "sources": [
+      {
+        "title": "Lomography Color Negative Film collection",
+        "url": "https://shop.lomography.com/world/film/color-negative-film",
+        "use": "Color Negative 100/400/800 family identities and maker descriptions of color character; numerical response curves are not supplied by the manufacturer."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE",
+        "Krea2 / connected VAE"
+      ],
+      "notes": "New catalog candidate. Validate skin, neutrals, saturated reds, yellow-green foliage, cyan/blue skies, shadow separation and highlight roll-off on multiple scenes. The source material informs the stock's broad character only; the numerical LCS response is an authored creative approximation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "lomography_color_negative_100",
+    "film_family": "color_negative",
+    "stock_speed": "ISO 100",
+    "authoring_intent": "Approximate the stock's published photographic character within the VAE-calibrated LCS coordinate system; not a measured stock reconstruction.",
+    "heritage_status": "current product family",
+    "scope_note": "Color and tonal response only. Film grain, halation, bloom, lens behavior, film borders, chemical artifacts, scan response and stock-specific development effects are not simulated by this descriptor."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.your_name_2016",
+    "name": "Your Name (2016)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 149
+  },
+  "description": "Dusty peach, pale sand and faded turquoise, with a soft atmospheric palette and clean high-key sky. An energetic lower and middle range that quickly settles into a compressed highlight shoulder. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "animation-and-global-speculative-cinema",
+    "2016",
+    "desert_pastel",
+    "steep_shoulder",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.058778
+        ],
+        [
+          0.2,
+          0.15586
+        ],
+        [
+          0.3,
+          0.273512
+        ],
+        [
+          0.4,
+          0.426282
+        ],
+        [
+          0.5,
+          0.569568
+        ],
+        [
+          0.6,
+          0.694602
+        ],
+        [
+          0.7,
+          0.796218
+        ],
+        [
+          0.8,
+          0.875125
+        ],
+        [
+          0.9,
+          0.940127
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "An energetic lower and middle range that quickly settles into a compressed highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.799827
+        ],
+        [
+          0.25,
+          0.620215
+        ],
+        [
+          0.5,
+          0.507293
+        ],
+        [
+          0.75,
+          0.622789
+        ],
+        [
+          1,
+          0.78391
+        ]
+      ],
+      "meaning": "Dusty peach, pale sand and faded turquoise, with a soft atmospheric palette and clean high-key sky."
+    },
+    "global_temperature": 0.070163,
+    "global_tint": 0.011812,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.034214,
+          0.027509,
+          0.025954,
+          0.021116,
+          0.015604
+        ],
+        [
+          0.041054,
+          0.035145,
+          0.035065,
+          0.031028,
+          0.025605
+        ],
+        [
+          0.012672,
+          0.008206,
+          0.003168,
+          -0.002327,
+          -0.003367
+        ],
+        [
+          0.019073,
+          0.013659,
+          0.010327,
+          0.003512,
+          -0.001349
+        ],
+        [
+          -0.005994,
+          -0.012098,
+          -0.013674,
+          -0.017282,
+          -0.022852
+        ],
+        [
+          0.024304,
+          0.023887,
+          0.016431,
+          0.012148,
+          0.009475
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.005035,
+          0.010035,
+          0.009817,
+          0.012317,
+          0.016445
+        ],
+        [
+          0.005206,
+          0.008237,
+          0.008617,
+          0.010664,
+          0.01553
+        ],
+        [
+          -0.010627,
+          -0.007923,
+          -0.007088,
+          -0.00274,
+          0.000291
+        ],
+        [
+          0.00152,
+          0.004777,
+          0.005411,
+          0.009502,
+          0.013657
+        ],
+        [
+          -0.01409,
+          -0.012677,
+          -0.011527,
+          -0.008906,
+          -0.004885
+        ],
+        [
+          0.006992,
+          0.008271,
+          0.011788,
+          0.014561,
+          0.018227
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.965645,
+          1.008511,
+          1.034074,
+          1.061049,
+          1.096122
+        ],
+        [
+          1.124814,
+          1.159758,
+          1.183524,
+          1.219082,
+          1.235254
+        ],
+        [
+          0.894949,
+          0.929198,
+          0.945824,
+          0.982634,
+          1.018683
+        ],
+        [
+          0.879203,
+          0.919346,
+          0.942941,
+          0.97041,
+          0.997831
+        ],
+        [
+          0.949418,
+          0.98891,
+          1.012195,
+          1.045547,
+          1.074705
+        ],
+        [
+          0.986539,
+          1.017716,
+          1.047305,
+          1.077279,
+          1.105631
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.029982,
+          0.030789,
+          0.035929,
+          0.037376,
+          0.042131
+        ],
+        [
+          0.020709,
+          0.023081,
+          0.024683,
+          0.030349,
+          0.033744
+        ],
+        [
+          -0.002143,
+          -0.00099,
+          0.002186,
+          0.007166,
+          0.010169
+        ],
+        [
+          -0.026056,
+          -0.020485,
+          -0.018804,
+          -0.015409,
+          -0.009896
+        ],
+        [
+          -0.028905,
+          -0.02562,
+          -0.022436,
+          -0.017551,
+          -0.01356
+        ],
+        [
+          -0.001922,
+          0.002398,
+          0.001271,
+          0.007644,
+          0.011316
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.021988,
+          0.016385,
+          0.01291,
+          0.014621,
+          0.010368
+        ],
+        [
+          0.018527,
+          0.015932,
+          0.009635,
+          0.007911,
+          0.006421
+        ],
+        [
+          0.003793,
+          -0.003168,
+          -0.005368,
+          -0.003227,
+          -0.009031
+        ],
+        [
+          -0.000247,
+          -0.003649,
+          -0.003857,
+          -0.006769,
+          -0.009512
+        ],
+        [
+          0.00052,
+          0.000586,
+          -0.004549,
+          -0.007764,
+          -0.009808
+        ],
+        [
+          0.024622,
+          0.020746,
+          0.019206,
+          0.014439,
+          0.01359
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.038586,
+        "fade_end": 0.21463
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "10 Animation and global speculative cinema",
+    "release_year": 2016,
+    "palette_family": "desert_pastel",
+    "palette_direction": "Dusty peach, pale sand and faded turquoise, with a soft atmospheric palette and clean high-key sky.",
+    "tonal_family": "steep_shoulder",
+    "tonal_intent": "An energetic lower and middle range that quickly settles into a compressed highlight shoulder.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.04414,
+    "tone_curve_deviation_max": 0.096218,
+    "tone_curve_deviation_span": 0.140358,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

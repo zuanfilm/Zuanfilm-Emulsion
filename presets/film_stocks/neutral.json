@@ -1,0 +1,60 @@
+{
+  "schema": "LCS_FILM_EMULSION_PRESET@1.2.0",
+  "id": "neutral",
+  "name": "Neutral",
+  "sort_order": 0,
+  "film_family": "neutral_reference",
+  "stock_speed": "n/a",
+  "description": "Identity response with no emulsion-specific tone, chroma, hue or temperature effect. Use Contrast, Brightness and Saturation as standalone manual refinements; AI Source Compensation remains an independent optional correction.",
+  "approximation_basis": [
+    "Identity",
+    "No emulsion response"
+  ],
+  "parameters": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "temperature": 0.0
+  },
+  "provenance": {
+    "kind": "identity_utility_not_an_emulsion",
+    "not_measured_stock_profile": true,
+    "note": "Utility selector entry only. It is not one of the 15 film emulsions and is intentionally excluded from LCS_DESC film-emulsion Atlas descriptors."
+  },
+  "tone_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "meaning": "identity lightness mapping; no emulsion tone response"
+  },
+  "saturation_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "meaning": "identity chroma gain; no emulsion chroma response"
+  }
+}

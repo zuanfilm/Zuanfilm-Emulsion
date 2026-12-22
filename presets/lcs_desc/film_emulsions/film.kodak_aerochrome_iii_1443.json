@@ -1,0 +1,508 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.kodak_aerochrome_iii_1443",
+    "name": "Kodak Aerochrome III Infrared 1443",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 51
+  },
+  "description": "False-color infrared reversal interpretation: green/cyan vegetation is driven toward vivid magenta-red, while blue/cyan regions deepen. This RGB-only look is an artistic approximation and cannot recover infrared information absent from the source.",
+  "tags": [
+    "Infrared",
+    "False Color",
+    "Reversal",
+    "Radical"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.008
+        ],
+        [
+          0.03,
+          0.020214
+        ],
+        [
+          0.07,
+          0.03919
+        ],
+        [
+          0.12,
+          0.067828
+        ],
+        [
+          0.18,
+          0.110452
+        ],
+        [
+          0.25,
+          0.172932
+        ],
+        [
+          0.34,
+          0.274213
+        ],
+        [
+          0.42,
+          0.381402
+        ],
+        [
+          0.5,
+          0.498
+        ],
+        [
+          0.58,
+          0.614598
+        ],
+        [
+          0.66,
+          0.721787
+        ],
+        [
+          0.75,
+          0.823068
+        ],
+        [
+          0.83,
+          0.893325
+        ],
+        [
+          0.9,
+          0.940329
+        ],
+        [
+          0.96,
+          0.971343
+        ],
+        [
+          1.0,
+          0.988
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.161229
+        ],
+        [
+          0.03,
+          1.165636
+        ],
+        [
+          0.07,
+          1.17308
+        ],
+        [
+          0.12,
+          1.184438
+        ],
+        [
+          0.18,
+          1.199824
+        ],
+        [
+          0.25,
+          1.217888
+        ],
+        [
+          0.34,
+          1.237704
+        ],
+        [
+          0.42,
+          1.250169
+        ],
+        [
+          0.5,
+          1.257383
+        ],
+        [
+          0.58,
+          1.259637
+        ],
+        [
+          0.66,
+          1.257417
+        ],
+        [
+          0.75,
+          1.250356
+        ],
+        [
+          0.83,
+          1.240955
+        ],
+        [
+          0.9,
+          1.231154
+        ],
+        [
+          0.96,
+          1.222169
+        ],
+        [
+          1.0,
+          1.216112
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0,
+    "global_tint": 0.005,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.006,
+          0.00337,
+          0.0015,
+          0.00038,
+          0.0
+        ],
+        [
+          0.03126,
+          0.02988,
+          0.029,
+          0.02588,
+          0.02326
+        ],
+        [
+          0.07884,
+          0.08,
+          0.08,
+          0.08,
+          0.07444
+        ],
+        [
+          0.06873,
+          0.07309,
+          0.0765,
+          0.07129,
+          0.06513
+        ],
+        [
+          -0.02019,
+          -0.02021,
+          -0.0203,
+          -0.01849,
+          -0.01675
+        ],
+        [
+          0.02116,
+          0.01928,
+          0.018,
+          0.01568,
+          0.01396
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.065,
+          1.08,
+          1.095,
+          1.08,
+          1.08
+        ],
+        [
+          1.005,
+          1.02,
+          1.035,
+          1.02,
+          1.02
+        ],
+        [
+          1.465,
+          1.48,
+          1.495,
+          1.48,
+          1.48
+        ],
+        [
+          1.265,
+          1.28,
+          1.295,
+          1.28,
+          1.28
+        ],
+        [
+          1.105,
+          1.12,
+          1.135,
+          1.12,
+          1.12
+        ],
+        [
+          1.165,
+          1.18,
+          1.195,
+          1.18,
+          1.18
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ],
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ],
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ],
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ],
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ],
+        [
+          0.00161,
+          0.00196,
+          0.00238,
+          0.00171,
+          0.00111
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.11
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.09,
+        "half_width": 0.13,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Kodak Aerochrome III Infrared Film 1443 — technical description",
+        "url": "https://emulsive.org/reviews/film-reviews/kodak-film-reviews/kodak-aerochrome-iii-infrared-film-1443",
+        "use": "Supports infrared-sensitive false-color reversal identity and aerial use; numeric LCS response is an authored interpretation."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "kodak_aerochrome_iii_1443",
+    "film_family": "color_reversal",
+    "stock_speed": "Aerial IR reversal; nominal speed varies with altitude (approx. EI 40 at 10,000 ft)",
+    "authoring_intent": "Push vegetation hues toward magenta/red and deepen blue/cyan regions for a strong false-color infrared aesthetic.",
+    "scope_note": "A standard RGB input contains no near-infrared capture channel. This profile only remaps visible-color cues; it is not a true Aerochrome conversion and cannot identify vegetation reliably.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation",
+    "max_strength": 2.0,
+    "strength_ceiling_note": "Effective emulsion response is capped at 2x; increasing the global Film Strength slider above this ceiling does not increase this look."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

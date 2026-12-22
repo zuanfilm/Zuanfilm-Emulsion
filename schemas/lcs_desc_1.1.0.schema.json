@@ -1,0 +1,508 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:lcs-color:schema:LCS_DESC@1.1.0",
+  "title": "LCS_DESC@1.1.0",
+  "description": "Portable, profile-relative color-response descriptor with independent global and localized temperature/tint behavior.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "identity",
+    "description",
+    "tags",
+    "coordinate_system",
+    "compatibility",
+    "response",
+    "evidence",
+    "metadata",
+    "links"
+  ],
+  "properties": {
+    "schema": {
+      "const": "LCS_DESC@1.1.0"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "category",
+        "version",
+        "sort_order"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.-]{1,127}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "film_emulsion",
+            "cinema_look",
+            "photography_look",
+            "lighting_look",
+            "creative_color"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "sort_order": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "coordinate_system": {
+      "const": "LCS_PROFILE_RELATIVE_HUE@1.0.0"
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "required_capabilities",
+        "vae_fingerprint_bound",
+        "model_specific_values_embedded"
+      ],
+      "properties": {
+        "required_capabilities": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contains": {
+            "const": "lcs3d"
+          },
+          "minContains": 1
+        },
+        "vae_fingerprint_bound": {
+          "const": false
+        },
+        "model_specific_values_embedded": {
+          "const": false
+        }
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tone_response",
+        "chroma_response",
+        "global_temperature",
+        "global_tint"
+      ],
+      "properties": {
+        "tone_response": {
+          "$ref": "#/$defs/toneResponse"
+        },
+        "chroma_response": {
+          "$ref": "#/$defs/chromaResponse"
+        },
+        "global_temperature": {
+          "type": "number",
+          "minimum": -1.0,
+          "maximum": 1.0
+        },
+        "hue_response": {
+          "$ref": "#/$defs/hueResponse"
+        },
+        "global_tint": {
+          "type": "number",
+          "minimum": -1.0,
+          "maximum": 1.0
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "class",
+        "method",
+        "sources",
+        "validation"
+      ],
+      "properties": {
+        "class": {
+          "enum": [
+            "measured",
+            "reconstructed",
+            "interpreted",
+            "original",
+            "approximate"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "additionalProperties": true
+              }
+            ]
+          }
+        },
+        "validation": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "optical_descriptors"
+      ],
+      "properties": {
+        "optical_descriptors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]{1,127}$"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "hueResponse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "enabled",
+        "hue_order",
+        "interpolation",
+        "lightness_anchors",
+        "tone_offset",
+        "hue_shift",
+        "chroma_gain",
+        "temperature_bias",
+        "neutral_protection",
+        "skin_protection",
+        "tint_bias"
+      ],
+      "properties": {
+        "schema": {
+          "const": "LCS_HUE_RESPONSE@1.1.0"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "hue_order": {
+          "const": [
+            "red",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "magenta"
+          ]
+        },
+        "interpolation": {
+          "const": "periodic_pchip_lightness_linear"
+        },
+        "lightness_anchors": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 16,
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          }
+        },
+        "tone_offset": {
+          "$ref": "#/$defs/toneOffsetTable"
+        },
+        "hue_shift": {
+          "$ref": "#/$defs/hueShiftTable"
+        },
+        "chroma_gain": {
+          "$ref": "#/$defs/chromaGainTable"
+        },
+        "temperature_bias": {
+          "$ref": "#/$defs/temperatureBiasTable"
+        },
+        "neutral_protection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fade_start",
+            "fade_end"
+          ],
+          "properties": {
+            "fade_start": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 2.0
+            },
+            "fade_end": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 2.0
+            }
+          }
+        },
+        "skin_protection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "enabled",
+            "hue_center",
+            "half_width",
+            "strength"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "hue_center": {
+              "type": "number",
+              "minimum": 0.0,
+              "exclusiveMaximum": 1.0
+            },
+            "half_width": {
+              "type": "number",
+              "minimum": 0.005,
+              "maximum": 0.5
+            },
+            "strength": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        },
+        "channel_interaction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "enabled",
+            "matrix"
+          ],
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "matrix": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "type": "number",
+                  "minimum": 0.0,
+                  "maximum": 1.0
+                }
+              }
+            }
+          }
+        },
+        "tint_bias": {
+          "$ref": "#/$defs/temperatureBiasTable"
+        }
+      }
+    },
+    "toneResponse": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "interpolation",
+        "points"
+      ],
+      "properties": {
+        "interpolation": {
+          "enum": [
+            "pchip",
+            "linear"
+          ]
+        },
+        "points": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 64,
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    },
+    "chromaResponse": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "interpolation",
+        "points"
+      ],
+      "properties": {
+        "interpolation": {
+          "enum": [
+            "pchip",
+            "linear"
+          ]
+        },
+        "points": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 64,
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 2.0
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    },
+    "toneOffsetTable": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 16,
+        "items": {
+          "type": "number",
+          "minimum": -0.1,
+          "maximum": 0.1
+        }
+      }
+    },
+    "hueShiftTable": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 16,
+        "items": {
+          "type": "number",
+          "minimum": -0.08,
+          "maximum": 0.08
+        }
+      }
+    },
+    "chromaGainTable": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 16,
+        "items": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 1.5
+        }
+      }
+    },
+    "temperatureBiasTable": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 16,
+        "items": {
+          "type": "number",
+          "minimum": -0.1,
+          "maximum": 0.1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "response": {
+            "required": [
+              "hue_response"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "compatibility": {
+            "properties": {
+              "required_capabilities": {
+                "contains": {
+                  "const": "valid_six_anchor_hue_ring"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

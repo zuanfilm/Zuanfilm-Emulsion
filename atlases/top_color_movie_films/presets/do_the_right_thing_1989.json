@@ -1,0 +1,442 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.do_the_right_thing_1989",
+    "name": "Do the Right Thing (1989)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 26
+  },
+  "description": "Oppressive summer colour with hot reds, yellows and oranges offset by vivid blue and green accents. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "03",
+    "high-saturation",
+    "vivid",
+    "expressive",
+    "summer",
+    "urban",
+    "heat"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.090447
+        ],
+        [
+          0.2,
+          0.188383
+        ],
+        [
+          0.3,
+          0.291795
+        ],
+        [
+          0.4,
+          0.398671
+        ],
+        [
+          0.5,
+          0.507
+        ],
+        [
+          0.6,
+          0.614769
+        ],
+        [
+          0.7,
+          0.719965
+        ],
+        [
+          0.8,
+          0.820577
+        ],
+        [
+          0.9,
+          0.914593
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.35408
+        ],
+        [
+          0.25,
+          1.43416
+        ],
+        [
+          0.5,
+          1.52152
+        ],
+        [
+          0.75,
+          1.4924
+        ],
+        [
+          1.0,
+          1.36864
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.02016,
+    "global_tint": 0.00896,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.006694,
+          0.006364,
+          0.006758,
+          0.006917,
+          0.006888
+        ],
+        [
+          0.008604,
+          0.008998,
+          0.009157,
+          0.009128,
+          0.008481
+        ],
+        [
+          0.004518,
+          0.004677,
+          0.004648,
+          0.004001,
+          0.004454
+        ],
+        [
+          -0.002043,
+          -0.002072,
+          -0.002719,
+          -0.002266,
+          -0.002596
+        ],
+        [
+          -0.002072,
+          -0.002719,
+          -0.002266,
+          -0.002596,
+          -0.002202
+        ],
+        [
+          0.004001,
+          0.004454,
+          0.004124,
+          0.004518,
+          0.004677
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.008907,
+          0.008248,
+          0.009036,
+          0.009354,
+          0.009295
+        ],
+        [
+          0.003768,
+          0.004556,
+          0.004874,
+          0.004815,
+          0.003521
+        ],
+        [
+          -0.006644,
+          -0.006326,
+          -0.006385,
+          -0.007679,
+          -0.006773
+        ],
+        [
+          -0.006326,
+          -0.006385,
+          -0.007679,
+          -0.006773,
+          -0.007432
+        ],
+        [
+          0.011535,
+          0.010241,
+          0.011147,
+          0.010488,
+          0.011276
+        ],
+        [
+          0.014721,
+          0.015627,
+          0.014968,
+          0.015756,
+          0.016074
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.305442,
+          1.328369,
+          1.354939,
+          1.346765,
+          1.311132
+        ],
+        [
+          1.281105,
+          1.310923,
+          1.333213,
+          1.323452,
+          1.282759
+        ],
+        [
+          1.245067,
+          1.268477,
+          1.285596,
+          1.269767,
+          1.246978
+        ],
+        [
+          1.206205,
+          1.223772,
+          1.230567,
+          1.229282,
+          1.201809
+        ],
+        [
+          1.256812,
+          1.271447,
+          1.295082,
+          1.282729,
+          1.258059
+        ],
+        [
+          1.320391,
+          1.354498,
+          1.373841,
+          1.367819,
+          1.332093
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.004454,
+          0.004124,
+          0.004518,
+          0.004677,
+          0.004648
+        ],
+        [
+          0.006364,
+          0.006758,
+          0.006917,
+          0.006888,
+          0.006241
+        ],
+        [
+          -0.002202,
+          -0.002043,
+          -0.002072,
+          -0.002719,
+          -0.002266
+        ],
+        [
+          -0.002043,
+          -0.002072,
+          -0.002719,
+          -0.002266,
+          -0.002596
+        ],
+        [
+          -0.006552,
+          -0.007199,
+          -0.006746,
+          -0.007076,
+          -0.006682
+        ],
+        [
+          0.001761,
+          0.002214,
+          0.001884,
+          0.002278,
+          0.002437
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.002266,
+          0.002596,
+          0.002202,
+          0.002043,
+          0.002072
+        ],
+        [
+          0.004836,
+          0.004442,
+          0.004283,
+          0.004312,
+          0.004959
+        ],
+        [
+          -0.006758,
+          -0.006917,
+          -0.006888,
+          -0.006241,
+          -0.006694
+        ],
+        [
+          -0.002437,
+          -0.002408,
+          -0.001761,
+          -0.002214,
+          -0.001884
+        ],
+        [
+          0.004312,
+          0.004959,
+          0.004506,
+          0.004836,
+          0.004442
+        ],
+        [
+          0.009439,
+          0.008986,
+          0.009316,
+          0.008922,
+          0.008763
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.18
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — 100 Milestone Films in Cinematography of the 20th Century",
+        "url": "https://theasc.com/news/asc-unveils-list-of-100-milestone-films-in-cinematography-of-the-20th-century/",
+        "role": "Cinematography-selection context; not a ranking of colour grades."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1989,
+    "atlas_group": "03 European and urban colour design",
+    "palette_family": "high_saturation",
+    "palette_direction": "Oppressive summer colour with hot reds, yellows and oranges offset by vivid blue and green accents.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

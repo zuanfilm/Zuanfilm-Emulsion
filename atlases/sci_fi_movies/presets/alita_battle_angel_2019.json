@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.alita_battle_angel_2019",
+    "name": "Alita: Battle Angel (2019)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 12
+  },
+  "description": "Prismatic spectral color, saturated primary flashes and a full-range chromatic field held against neutral blacks. An exceptionally dense toe, compressed lower mids and a sudden luminous upper range. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "cyberpunk,-neon-and-networked-realities",
+    "2019",
+    "prismatic_flux",
+    "deep_void_crush",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.040637
+        ],
+        [
+          0.2,
+          0.083152
+        ],
+        [
+          0.3,
+          0.128117
+        ],
+        [
+          0.4,
+          0.182765
+        ],
+        [
+          0.5,
+          0.299865
+        ],
+        [
+          0.6,
+          0.539422
+        ],
+        [
+          0.7,
+          0.778416
+        ],
+        [
+          0.8,
+          0.90477
+        ],
+        [
+          0.9,
+          0.956707
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "An exceptionally dense toe, compressed lower mids and a sudden luminous upper range."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.571966
+        ],
+        [
+          0.25,
+          1.52697
+        ],
+        [
+          0.5,
+          1.528
+        ],
+        [
+          0.75,
+          1.536665
+        ],
+        [
+          1,
+          1.557648
+        ]
+      ],
+      "meaning": "Prismatic spectral color, saturated primary flashes and a full-range chromatic field held against neutral blacks."
+    },
+    "global_temperature": -0.00289,
+    "global_tint": 0.018826,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.058698,
+          0.050252,
+          0.049661,
+          0.043997,
+          0.037442
+        ],
+        [
+          0.030364,
+          0.027275,
+          0.025826,
+          0.018828,
+          0.01775
+        ],
+        [
+          -0.015684,
+          -0.020399,
+          -0.025685,
+          -0.027364,
+          -0.032525
+        ],
+        [
+          0.018331,
+          0.011537,
+          0.010083,
+          0.005385,
+          -9e-06
+        ],
+        [
+          -0.022914,
+          -0.030695,
+          -0.034918,
+          -0.03733,
+          -0.040931
+        ],
+        [
+          0.052568,
+          0.045606,
+          0.039886,
+          0.036834,
+          0.034931
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.023364,
+          0.027905,
+          0.027919,
+          0.032137,
+          0.032971
+        ],
+        [
+          0.011311,
+          0.013587,
+          0.013666,
+          0.015856,
+          0.018359
+        ],
+        [
+          -0.017084,
+          -0.016912,
+          -0.013342,
+          -0.009211,
+          -0.009035
+        ],
+        [
+          0.0071,
+          0.007496,
+          0.011905,
+          0.013342,
+          0.015285
+        ],
+        [
+          -0.030084,
+          -0.025969,
+          -0.023704,
+          -0.021744,
+          -0.020821
+        ],
+        [
+          0.030791,
+          0.035301,
+          0.034382,
+          0.039187,
+          0.041503
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.230255,
+          1.259798,
+          1.287024,
+          1.3,
+          1.3
+        ],
+        [
+          1.200081,
+          1.236269,
+          1.258985,
+          1.297896,
+          1.3
+        ],
+        [
+          1.175219,
+          1.218108,
+          1.235599,
+          1.271946,
+          1.3
+        ],
+        [
+          1.21344,
+          1.25234,
+          1.278094,
+          1.3,
+          1.3
+        ],
+        [
+          1.225718,
+          1.25969,
+          1.285201,
+          1.3,
+          1.3
+        ],
+        [
+          1.240915,
+          1.272099,
+          1.3,
+          1.3,
+          1.3
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.026047,
+          -0.022627,
+          -0.015966,
+          -0.016208,
+          -0.009322
+        ],
+        [
+          -0.006231,
+          0.000595,
+          0.001421,
+          0.004534,
+          0.01023
+        ],
+        [
+          -0.042062,
+          -0.038242,
+          -0.033715,
+          -0.032813,
+          -0.028365
+        ],
+        [
+          0.021062,
+          0.025667,
+          0.031254,
+          0.034581,
+          0.035051
+        ],
+        [
+          0.041406,
+          0.048551,
+          0.049075,
+          0.055677,
+          0.059222
+        ],
+        [
+          0.015538,
+          0.020266,
+          0.019811,
+          0.023503,
+          0.026001
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.048523,
+          0.043351,
+          0.041471,
+          0.040415,
+          0.03492
+        ],
+        [
+          0.026968,
+          0.023494,
+          0.018768,
+          0.016214,
+          0.016914
+        ],
+        [
+          -0.027938,
+          -0.032578,
+          -0.031823,
+          -0.034399,
+          -0.039196
+        ],
+        [
+          -0.005002,
+          -0.00764,
+          -0.014086,
+          -0.013203,
+          -0.015316
+        ],
+        [
+          0.02528,
+          0.022774,
+          0.020054,
+          0.019748,
+          0.013953
+        ],
+        [
+          0.050982,
+          0.047992,
+          0.049923,
+          0.046241,
+          0.040922
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022395,
+        "fade_end": 0.130414
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "04 Cyberpunk, neon and networked realities",
+    "release_year": 2019,
+    "palette_family": "prismatic_flux",
+    "palette_direction": "Prismatic spectral color, saturated primary flashes and a full-range chromatic field held against neutral blacks.",
+    "tonal_family": "deep_void_crush",
+    "tonal_intent": "An exceptionally dense toe, compressed lower mids and a sudden luminous upper range.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.217235,
+    "tone_curve_deviation_max": 0.10477,
+    "tone_curve_deviation_span": 0.322005,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.svema_color_125",
+    "name": "Svema Color 125",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 53
+  },
+  "description": "Svema Color 125-inspired negative response with a slightly idiosyncratic green/cyan crossover, lifted warm midtones and bold selective color.",
+  "tags": [
+    "Color Negative",
+    "Experimental",
+    "Distinctive Palette"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.014
+        ],
+        [
+          0.03,
+          0.030621
+        ],
+        [
+          0.07,
+          0.055179
+        ],
+        [
+          0.12,
+          0.089957
+        ],
+        [
+          0.18,
+          0.137968
+        ],
+        [
+          0.25,
+          0.202747
+        ],
+        [
+          0.34,
+          0.298931
+        ],
+        [
+          0.42,
+          0.394011
+        ],
+        [
+          0.5,
+          0.494
+        ],
+        [
+          0.58,
+          0.593989
+        ],
+        [
+          0.66,
+          0.689069
+        ],
+        [
+          0.75,
+          0.785253
+        ],
+        [
+          0.83,
+          0.858518
+        ],
+        [
+          0.9,
+          0.912514
+        ],
+        [
+          0.96,
+          0.951502
+        ],
+        [
+          1.0,
+          0.974
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.10682
+        ],
+        [
+          0.03,
+          1.111004
+        ],
+        [
+          0.07,
+          1.117992
+        ],
+        [
+          0.12,
+          1.128514
+        ],
+        [
+          0.18,
+          1.14251
+        ],
+        [
+          0.25,
+          1.158471
+        ],
+        [
+          0.34,
+          1.175044
+        ],
+        [
+          0.42,
+          1.184444
+        ],
+        [
+          0.5,
+          1.188801
+        ],
+        [
+          0.58,
+          1.188755
+        ],
+        [
+          0.66,
+          1.185052
+        ],
+        [
+          0.75,
+          1.177454
+        ],
+        [
+          0.83,
+          1.168537
+        ],
+        [
+          0.9,
+          1.15977
+        ],
+        [
+          0.96,
+          1.15199
+        ],
+        [
+          1.0,
+          1.14684
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.003,
+    "global_tint": 0.008,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0161,
+          0.01398,
+          0.0125,
+          0.01058,
+          0.0093
+        ],
+        [
+          0.02116,
+          0.01928,
+          0.018,
+          0.01568,
+          0.01396
+        ],
+        [
+          -0.0404,
+          -0.04141,
+          -0.0423,
+          -0.03889,
+          -0.03536
+        ],
+        [
+          -0.02221,
+          -0.02233,
+          -0.0225,
+          -0.02053,
+          -0.01861
+        ],
+        [
+          0.01821,
+          0.02008,
+          0.0215,
+          0.02028,
+          0.01861
+        ],
+        [
+          0.03631,
+          0.03518,
+          0.0345,
+          0.03098,
+          0.02791
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.065,
+          1.08,
+          1.095,
+          1.08,
+          1.08
+        ],
+        [
+          1.125,
+          1.14,
+          1.155,
+          1.14,
+          1.14
+        ],
+        [
+          1.205,
+          1.22,
+          1.235,
+          1.22,
+          1.22
+        ],
+        [
+          1.065,
+          1.08,
+          1.095,
+          1.08,
+          1.08
+        ],
+        [
+          1.105,
+          1.12,
+          1.135,
+          1.12,
+          1.12
+        ],
+        [
+          1.165,
+          1.18,
+          1.195,
+          1.18,
+          1.18
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ],
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ],
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ],
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ],
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ],
+        [
+          0.00117,
+          0.00107,
+          0.00104,
+          0.0008,
+          0.00063
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ],
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ],
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ],
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ],
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ],
+        [
+          0.00257,
+          0.00314,
+          0.0038,
+          0.00274,
+          0.00177
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.09,
+        "half_width": 0.13,
+        "strength": 0.66
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Svema Color technical listing",
+        "url": "https://www.35mm.org/film/svema-color",
+        "use": "Supports ISO 125 and C-41 color-negative identification; response is authored."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "svema_color_125",
+    "film_family": "color_negative",
+    "stock_speed": "ISO 125 · C-41 color negative",
+    "authoring_intent": "Make a clearly individual negative palette without merely applying global saturation; give green/cyan and magenta regions their own identity.",
+    "scope_note": "Published technical listings establish speed and process; they do not provide measured colorimetric response curves for this authored look.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation",
+    "max_strength": 2.0,
+    "strength_ceiling_note": "Effective emulsion response is capped at 2x; increasing the global Film Strength slider above this ceiling does not increase this look."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

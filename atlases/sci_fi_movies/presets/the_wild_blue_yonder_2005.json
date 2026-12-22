@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.the_wild_blue_yonder_2005",
+    "name": "The Wild Blue Yonder (2005)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 137
+  },
+  "description": "Plasma magenta, ultraviolet violet and saturated cobalt, with blue-black shadows and electric pink highlights. A soft negative-to-print response with generous shadow detail and rounded high-density highlights. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "cosmic,-metaphysical-and-psychedelic-visions",
+    "2005",
+    "plasma_magenta",
+    "negative_print",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.100298
+        ],
+        [
+          0.2,
+          0.223347
+        ],
+        [
+          0.3,
+          0.331104
+        ],
+        [
+          0.4,
+          0.449081
+        ],
+        [
+          0.5,
+          0.55498
+        ],
+        [
+          0.6,
+          0.64715
+        ],
+        [
+          0.7,
+          0.756946
+        ],
+        [
+          0.8,
+          0.842829
+        ],
+        [
+          0.9,
+          0.929801
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A soft negative-to-print response with generous shadow detail and rounded high-density highlights."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.481333
+        ],
+        [
+          0.25,
+          0.576502
+        ],
+        [
+          0.5,
+          0.724946
+        ],
+        [
+          0.75,
+          1.046726
+        ],
+        [
+          1,
+          1.480157
+        ]
+      ],
+      "meaning": "Plasma magenta, ultraviolet violet and saturated cobalt, with blue-black shadows and electric pink highlights."
+    },
+    "global_temperature": -0.045884,
+    "global_tint": 0.075639,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.029896,
+          0.025494,
+          0.020023,
+          0.01883,
+          0.01048
+        ],
+        [
+          0.014233,
+          0.011636,
+          0.005663,
+          0.001477,
+          -0.001012
+        ],
+        [
+          -0.004235,
+          -0.013614,
+          -0.014771,
+          -0.016277,
+          -0.024908
+        ],
+        [
+          -0.027512,
+          -0.031999,
+          -0.033647,
+          -0.041815,
+          -0.042696
+        ],
+        [
+          0.013259,
+          0.009493,
+          0.008397,
+          0.001047,
+          -0.001756
+        ],
+        [
+          0.042862,
+          0.036628,
+          0.031609,
+          0.02845,
+          0.024875
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.016619,
+          0.017895,
+          0.020199,
+          0.024848,
+          0.026801
+        ],
+        [
+          -0.015481,
+          -0.013161,
+          -0.011405,
+          -0.007317,
+          -0.006434
+        ],
+        [
+          -0.022469,
+          -0.021654,
+          -0.020478,
+          -0.018299,
+          -0.014132
+        ],
+        [
+          0.004069,
+          0.005186,
+          0.007315,
+          0.010151,
+          0.012295
+        ],
+        [
+          -0.022459,
+          -0.02088,
+          -0.016753,
+          -0.012932,
+          -0.01378
+        ],
+        [
+          0.029509,
+          0.032222,
+          0.032944,
+          0.03661,
+          0.037741
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.107632,
+          1.135269,
+          1.161574,
+          1.202216,
+          1.231785
+        ],
+        [
+          0.814481,
+          0.839027,
+          0.863783,
+          0.902883,
+          0.92553
+        ],
+        [
+          0.753657,
+          0.793604,
+          0.825546,
+          0.846651,
+          0.88136
+        ],
+        [
+          1.108895,
+          1.134442,
+          1.17241,
+          1.19976,
+          1.229792
+        ],
+        [
+          1.221666,
+          1.244957,
+          1.273066,
+          1.3,
+          1.3
+        ],
+        [
+          1.23739,
+          1.271846,
+          1.3,
+          1.3,
+          1.3
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.032545,
+          -0.02783,
+          -0.025226,
+          -0.02414,
+          -0.018653
+        ],
+        [
+          -0.030271,
+          -0.024479,
+          -0.019936,
+          -0.017668,
+          -0.014572
+        ],
+        [
+          -0.027542,
+          -0.02114,
+          -0.019235,
+          -0.01531,
+          -0.012163
+        ],
+        [
+          0.005942,
+          0.010047,
+          0.010427,
+          0.017203,
+          0.020065
+        ],
+        [
+          0.038013,
+          0.04214,
+          0.045171,
+          0.04982,
+          0.052504
+        ],
+        [
+          0.020122,
+          0.024614,
+          0.028038,
+          0.032539,
+          0.033891
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.036382,
+          0.03745,
+          0.033394,
+          0.03136,
+          0.02584
+        ],
+        [
+          0.009205,
+          0.006514,
+          0.004132,
+          0.000686,
+          -0.000164
+        ],
+        [
+          -0.017562,
+          -0.020562,
+          -0.025167,
+          -0.028757,
+          -0.030499
+        ],
+        [
+          -0.004702,
+          -0.008699,
+          -0.011402,
+          -0.013129,
+          -0.014736
+        ],
+        [
+          0.030507,
+          0.030191,
+          0.025685,
+          0.02219,
+          0.023609
+        ],
+        [
+          0.045703,
+          0.044915,
+          0.043297,
+          0.039502,
+          0.036307
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.026093,
+        "fade_end": 0.126726
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "09 Cosmic, metaphysical and psychedelic visions",
+    "release_year": 2005,
+    "palette_family": "plasma_magenta",
+    "palette_direction": "Plasma magenta, ultraviolet violet and saturated cobalt, with blue-black shadows and electric pink highlights.",
+    "tonal_family": "negative_print",
+    "tonal_intent": "A soft negative-to-print response with generous shadow detail and rounded high-density highlights.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.000298,
+    "tone_curve_deviation_max": 0.056946,
+    "tone_curve_deviation_span": 0.056648,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

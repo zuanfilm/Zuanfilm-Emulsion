@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.never_let_me_go_2010",
+    "name": "Never Let Me Go (2010)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 64
+  },
+  "description": "Pearl white, opalescent mint and lavender aurora with a restrained pastel spectrum over luminous midtones. A very elevated tonal placement with a controlled white shoulder and a luminous overall impression. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "dystopia,-surveillance-and-engineered-societies",
+    "2010",
+    "pearl_aurora",
+    "high_key_crisp",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.197231
+        ],
+        [
+          0.2,
+          0.352411
+        ],
+        [
+          0.3,
+          0.481625
+        ],
+        [
+          0.4,
+          0.591559
+        ],
+        [
+          0.5,
+          0.684946
+        ],
+        [
+          0.6,
+          0.776957
+        ],
+        [
+          0.7,
+          0.849519
+        ],
+        [
+          0.8,
+          0.905935
+        ],
+        [
+          0.9,
+          0.955412
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A very elevated tonal placement with a controlled white shoulder and a luminous overall impression."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.427928
+        ],
+        [
+          0.25,
+          0.4296
+        ],
+        [
+          0.5,
+          0.460676
+        ],
+        [
+          0.75,
+          0.438675
+        ],
+        [
+          1,
+          0.415483
+        ]
+      ],
+      "meaning": "Pearl white, opalescent mint and lavender aurora with a restrained pastel spectrum over luminous midtones."
+    },
+    "global_temperature": -0.017062,
+    "global_tint": 0.027797,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.02992,
+          0.026792,
+          0.02035,
+          0.015462,
+          0.012611
+        ],
+        [
+          0.031133,
+          0.029419,
+          0.024883,
+          0.021158,
+          0.016184
+        ],
+        [
+          0.024943,
+          0.019559,
+          0.016205,
+          0.013371,
+          0.008668
+        ],
+        [
+          0.030515,
+          0.023177,
+          0.021982,
+          0.016131,
+          0.013099
+        ],
+        [
+          -0.002466,
+          -0.006849,
+          -0.01085,
+          -0.014034,
+          -0.019782
+        ],
+        [
+          0.020287,
+          0.015636,
+          0.012446,
+          0.008695,
+          0.002102
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.004085,
+          0.005092,
+          0.005882,
+          0.010345,
+          0.010869
+        ],
+        [
+          -0.002803,
+          -0.00112,
+          0.003572,
+          0.005066,
+          0.007404
+        ],
+        [
+          0.006163,
+          0.009246,
+          0.012403,
+          0.013879,
+          0.01603
+        ],
+        [
+          0.012275,
+          0.015956,
+          0.019152,
+          0.022063,
+          0.023744
+        ],
+        [
+          -0.016723,
+          -0.01273,
+          -0.009164,
+          -0.007997,
+          -0.006706
+        ],
+        [
+          0.007066,
+          0.007481,
+          0.010725,
+          0.013357,
+          0.014438
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.946004,
+          0.978099,
+          1.006683,
+          1.029517,
+          1.061786
+        ],
+        [
+          0.982346,
+          1.005624,
+          1.031562,
+          1.074589,
+          1.099932
+        ],
+        [
+          1.060635,
+          1.092336,
+          1.120312,
+          1.151948,
+          1.185005
+        ],
+        [
+          1.179127,
+          1.212093,
+          1.238763,
+          1.27831,
+          1.293674
+        ],
+        [
+          1.105157,
+          1.140968,
+          1.170471,
+          1.203966,
+          1.233938
+        ],
+        [
+          1.132827,
+          1.17038,
+          1.198994,
+          1.221891,
+          1.256028
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.027148,
+          -0.024179,
+          -0.019266,
+          -0.015298,
+          -0.011741
+        ],
+        [
+          -0.021592,
+          -0.013768,
+          -0.012139,
+          -0.007411,
+          -0.004874
+        ],
+        [
+          -0.014638,
+          -0.010319,
+          -0.010756,
+          -0.004551,
+          -0.000713
+        ],
+        [
+          0.015527,
+          0.019655,
+          0.021217,
+          0.023477,
+          0.029855
+        ],
+        [
+          0.01687,
+          0.019817,
+          0.026168,
+          0.02746,
+          0.029025
+        ],
+        [
+          -0.000209,
+          0.006889,
+          0.010423,
+          0.014762,
+          0.013923
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.011175,
+          0.008981,
+          0.004878,
+          0.001468,
+          -1.8e-05
+        ],
+        [
+          0.012821,
+          0.010664,
+          0.011354,
+          0.006622,
+          0.003571
+        ],
+        [
+          0.009469,
+          0.006065,
+          0.002491,
+          -0.001882,
+          -0.000819
+        ],
+        [
+          0.015574,
+          0.011872,
+          0.012477,
+          0.007834,
+          0.004937
+        ],
+        [
+          -0.000385,
+          -0.004304,
+          -0.007414,
+          -0.010102,
+          -0.00865
+        ],
+        [
+          0.023423,
+          0.018228,
+          0.017172,
+          0.015914,
+          0.011226
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.03083,
+        "fade_end": 0.123455
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "03 Dystopia, surveillance and engineered societies",
+    "release_year": 2010,
+    "palette_family": "pearl_aurora",
+    "palette_direction": "Pearl white, opalescent mint and lavender aurora with a restrained pastel spectrum over luminous midtones.",
+    "tonal_family": "high_key_crisp",
+    "tonal_intent": "A very elevated tonal placement with a controlled white shoulder and a luminous overall impression.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.055412,
+    "tone_curve_deviation_max": 0.191559,
+    "tone_curve_deviation_span": 0.136147,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

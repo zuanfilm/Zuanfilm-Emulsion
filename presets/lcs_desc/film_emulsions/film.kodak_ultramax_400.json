@@ -1,0 +1,485 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.kodak_ultramax_400",
+    "name": "Kodak UltraMax 400",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 6
+  },
+  "description": "Everyday color-negative response with lively blues and reds, controlled green-yellow saturation, and moderate contrast.",
+  "tags": [
+    "Vivid",
+    "HDR"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.021898
+        ],
+        [
+          0.03,
+          0.048741
+        ],
+        [
+          0.07,
+          0.082483
+        ],
+        [
+          0.12,
+          0.126015
+        ],
+        [
+          0.18,
+          0.181289
+        ],
+        [
+          0.25,
+          0.248142
+        ],
+        [
+          0.34,
+          0.335829
+        ],
+        [
+          0.42,
+          0.416502
+        ],
+        [
+          0.5,
+          0.500493
+        ],
+        [
+          0.58,
+          0.594123
+        ],
+        [
+          0.66,
+          0.691875
+        ],
+        [
+          0.75,
+          0.785307
+        ],
+        [
+          0.83,
+          0.843346
+        ],
+        [
+          0.9,
+          0.890735
+        ],
+        [
+          0.96,
+          0.940184
+        ],
+        [
+          1.0,
+          0.977442
+        ]
+      ],
+      "meaning": "normalized input lightness to output lightness; stock-specific shadow toe, softened midtone transitions and gradual highlight shoulder"
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.89314
+        ],
+        [
+          0.03,
+          0.907535
+        ],
+        [
+          0.07,
+          0.923741
+        ],
+        [
+          0.12,
+          0.937506
+        ],
+        [
+          0.18,
+          0.950469
+        ],
+        [
+          0.25,
+          0.961652
+        ],
+        [
+          0.34,
+          0.973422
+        ],
+        [
+          0.42,
+          0.981739
+        ],
+        [
+          0.5,
+          0.985413
+        ],
+        [
+          0.58,
+          0.984587
+        ],
+        [
+          0.66,
+          0.983618
+        ],
+        [
+          0.75,
+          0.982465
+        ],
+        [
+          0.83,
+          0.972617
+        ],
+        [
+          0.9,
+          0.953986
+        ],
+        [
+          0.96,
+          0.929185
+        ],
+        [
+          1.0,
+          0.903567
+        ]
+      ],
+      "meaning": "stock chroma gain by resulting lightness, with deliberate shadow, midtone and highlight density and gradual tonal transitions"
+    },
+    "global_temperature": 0.015,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.006,
+          -0.0117,
+          -0.015,
+          -0.0114,
+          -0.0051
+        ],
+        [
+          -0.0016,
+          -0.00312,
+          -0.004,
+          -0.00304,
+          -0.00136
+        ],
+        [
+          -0.004,
+          -0.0078,
+          -0.01,
+          -0.0076,
+          -0.0034
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.98,
+          0.99,
+          0.99,
+          0.99,
+          0.98
+        ],
+        [
+          0.89836,
+          0.91836,
+          0.93836,
+          0.9492,
+          0.9618
+        ],
+        [
+          0.83678,
+          0.86573,
+          0.88408,
+          0.90585,
+          0.9212
+        ],
+        [
+          0.92782,
+          0.94737,
+          0.95632,
+          0.96725,
+          0.9806
+        ],
+        [
+          0.97022,
+          0.98977,
+          1.00552,
+          1.01455,
+          1.0086
+        ],
+        [
+          0.96508,
+          0.98568,
+          0.99568,
+          0.9958,
+          0.9862
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.85
+      },
+      "tint_bias": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "global_tint": 0.0
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response with AI-source bias compensation, informed by the supplied same-scene MiniMax H3 comparisons.",
+    "confidence": "experimental_h3_candidate",
+    "sources": [],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "0.6.2-alpha evaluation candidate: softened midtone response, moderated positive broad chroma gain, reduced global temperature displacement, and stock-specific hue crossovers. Not measured sensitometry."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "kodak_ultramax_400",
+    "film_family": "color_negative",
+    "stock_speed": "ISO 400",
+    "legacy_provenance": {
+      "kind": "approximate_h3_testable_creative_starting_point",
+      "basis": "Hand-authored tonal archetypes spanning neutral, cinematic, vivid, high/low key, warm/cool and desaturated response families; not derived from measured stock sensitometry.",
+      "not_measured_stock_profile": true,
+      "note": "Revised in Zuanfilm.Emulsion 0.4.0-alpha after comparing the supplied MiniMax H3 neutral, prior Portra 400 and external-reference outputs. Values are approximate creative starting points, not measured film-stock responses or manufacturer-certified emulations.",
+      "tonal_response_basis": "Hand-authored H3-oriented shadow-to-highlight response; Portra 400 was specifically revised toward a gentler toe, restrained midtones and compressed highlight shoulder after the supplied same-scene comparison. Not measured densitometry.",
+      "saturation_response_basis": "Previous stock chroma identity is retained in the tonal gain curve; old global saturation factor was folded into these gains so the new global Saturation slider can remain neutral by default. Not measured stock response.",
+      "h3_host_feedback_recalibration": {
+        "release": "0.5.2-alpha",
+        "basis": "User-provided MiniMax H3 same-scene comparison against a workflow with both LCS nodes bypassed (2026-11-11).",
+        "method": "Compress saturation-response gain deviations toward neutral: new_gain = 1 + 0.25 * (old_gain - 1).",
+        "temperature_adjustment": null,
+        "scope": "Conservative H3-specific creative retuning; not a measured physical film-stock profile.",
+        "note": "The relative tonal curve shape is preserved. Only the tested preset chroma gain and documented Gold 200 temperature offset are changed."
+      }
+    },
+    "ai_source_bias_compensation": {
+      "candidate_release": "0.6.1-alpha",
+      "observed_source_bias": [
+        "elevated green and yellow chroma",
+        "elevated red/orange chroma",
+        "hard contrast with deep lower tones"
+      ],
+      "approach": [
+        "lifted shadow toe",
+        "compressed highlight shoulder",
+        "reduced baseline chroma gain",
+        "hue-selective yellow/green restraint",
+        "neutral-axis fade and hue-based skin protection"
+      ],
+      "basis": "Same-scene MiniMax H3 comparisons supplied on 2026-11-11; creative calibration hypothesis, not measured stock sensitometry."
+    },
+    "h3_v062_recalibration": {
+      "release": "0.6.2-alpha",
+      "basis": "User feedback and same-scene MiniMax H3 preset comparisons from 2026-11-11.",
+      "changes": [
+        "local midtone response softened with a smooth bell-shaped easing around normalized lightness 0.5",
+        "positive broad chroma gains compressed toward unity while existing desaturation is preserved",
+        "global temperature displacement reduced to 75 percent of the prior value",
+        "stock-specific hue crossover added or refined for blue-to-cyan and green-to-yellow relationships",
+        "neutral-axis fade and hue-based skin protection enabled"
+      ],
+      "status": "candidate_pending_h3_host_validation",
+      "not_measured_stock_profile": true
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,151 @@
+sort_order,name,year,group,palette_family,tonal_family,preset_file,descriptor_id
+1,1984 (1984),1984,"03 Dystopia, surveillance and engineered societies",pearl_aurora,crystalline_linear,n_1984_1984.json,cinema.sci_fi.n_1984_1984
+2,"20,000 Leagues Under the Sea (1954)",1954,"01 Origins, silent visions and scientific wonders",ion_silver,hard_gamma_scurve,n_20_000_leagues_under_the_sea_1954.json,cinema.sci_fi.n_20_000_leagues_under_the_sea_1954
+3,2001: A Space Odyssey (1968),1968,"01 Origins, silent visions and scientific wonders",ion_silver,open_gamma,n_2001_a_space_odyssey_1968.json,cinema.sci_fi.n_2001_a_space_odyssey_1968
+4,2010: The Year We Make Contact (1984),1984,02 Space opera and interstellar voyages,neon_cyan_rose,crystalline_linear,n_2010_the_year_we_make_contact_1984.json,cinema.sci_fi.n_2010_the_year_we_make_contact_1984
+5,9 (2009),2009,10 Animation and global speculative cinema,desert_pastel,dense_print,n_9_2009.json,cinema.sci_fi.n_9_2009
+6,A Clockwork Orange (1971),1971,"03 Dystopia, surveillance and engineered societies",pearl_aurora,bleach_bypass,a_clockwork_orange_1971.json,cinema.sci_fi.a_clockwork_orange_1971
+7,A Scanner Darkly (2006),2006,"04 Cyberpunk, neon and networked realities",auric_oxidation,negative_print,a_scanner_darkly_2006.json,cinema.sci_fi.a_scanner_darkly_2006
+8,A.I. Artificial Intelligence (2001),2001,"07 Artificial minds, robots and synthetic life",clinical_ice,split_midpoint,a_i_artificial_intelligence_2001.json,cinema.sci_fi.a_i_artificial_intelligence_2001
+9,Aelita: Queen of Mars (1924),1924,"01 Origins, silent visions and scientific wonders",ion_silver,deep_void_crush,aelita_queen_of_mars_1924.json,cinema.sci_fi.aelita_queen_of_mars_1924
+10,After Blue (2021),2021,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,deep_gamma,after_blue_2021.json,cinema.sci_fi.after_blue_2021
+11,After Yang (2021),2021,"07 Artificial minds, robots and synthetic life",clinical_ice,soft_low_contrast,after_yang_2021.json,cinema.sci_fi.after_yang_2021
+12,Alita: Battle Angel (2019),2019,"04 Cyberpunk, neon and networked realities",prismatic_flux,deep_void_crush,alita_battle_angel_2019.json,cinema.sci_fi.alita_battle_angel_2019
+13,Altered States (1980),1980,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,steep_shoulder,altered_states_1980.json,cinema.sci_fi.altered_states_1980
+14,Aniara (2018),2018,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,luminous_high_key,aniara_2018.json,cinema.sci_fi.aniara_2018
+15,Annihilation (2018),2018,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,phosphor_glow,annihilation_2018.json,cinema.sci_fi.annihilation_2018
+16,Automata (2014),2014,"07 Artificial minds, robots and synthetic life",void_ultraviolet,solarized_separation,automata_2014.json,cinema.sci_fi.automata_2014
+17,Avalon (2001),2001,"04 Cyberpunk, neon and networked realities",prismatic_flux,open_gamma,avalon_2001.json,cinema.sci_fi.avalon_2001
+18,Back to the Future (1985),1985,"06 Time, memory and fractured realities",infrared_bloom,deep_gamma,back_to_the_future_1985.json,cinema.sci_fi.back_to_the_future_1985
+19,Beyond the Black Rainbow (2010),2010,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,split_midpoint,beyond_the_black_rainbow_2010.json,cinema.sci_fi.beyond_the_black_rainbow_2010
+20,Beyond the Infinite Two Minutes (2020),2020,"06 Time, memory and fractured realities",infrared_bloom,split_midpoint,beyond_the_infinite_two_minutes_2020.json,cinema.sci_fi.beyond_the_infinite_two_minutes_2020
+21,Bicentennial Man (1999),1999,"07 Artificial minds, robots and synthetic life",clinical_ice,dark_mids_bright_peaks,bicentennial_man_1999.json,cinema.sci_fi.bicentennial_man_1999
+22,Brazil (1985),1985,"03 Dystopia, surveillance and engineered societies",solar_amber,luminous_high_key,brazil_1985.json,cinema.sci_fi.brazil_1985
+23,Castle in the Sky (1986),1986,10 Animation and global speculative cinema,desert_pastel,deep_gamma,castle_in_the_sky_1986.json,cinema.sci_fi.castle_in_the_sky_1986
+24,Chappie (2015),2015,"07 Artificial minds, robots and synthetic life",clinical_ice,deep_gamma,chappie_2015.json,cinema.sci_fi.chappie_2015
+25,Children of Men (2006),2006,"03 Dystopia, surveillance and engineered societies",solar_amber,soft_low_contrast,children_of_men_2006.json,cinema.sci_fi.children_of_men_2006
+26,Close Encounters of the Third Kind (1977),1977,02 Space opera and interstellar voyages,violet_chrome,steep_shoulder,close_encounters_of_the_third_kind_1977.json,cinema.sci_fi.close_encounters_of_the_third_kind_1977
+27,Cocoon (1985),1985,05 Alien contact and unknown life,deep_ocean,bleach_bypass,cocoon_1985.json,cinema.sci_fi.cocoon_1985
+28,Coherence (2013),2013,"06 Time, memory and fractured realities",radioactive_lime,shadow_lift_fade,coherence_2013.json,cinema.sci_fi.coherence_2013
+29,Contact (1997),1997,05 Alien contact and unknown life,solar_white,phosphor_glow,contact_1997.json,cinema.sci_fi.contact_1997
+30,Demolition Man (1993),1993,"03 Dystopia, surveillance and engineered societies",solar_amber,deep_gamma,demolition_man_1993.json,cinema.sci_fi.demolition_man_1993
+31,Demon Seed (1977),1977,"07 Artificial minds, robots and synthetic life",void_ultraviolet,open_gamma,demon_seed_1977.json,cinema.sci_fi.demon_seed_1977
+32,District 9 (2009),2009,05 Alien contact and unknown life,solar_white,deep_gamma,district_9_2009.json,cinema.sci_fi.district_9_2009
+33,Donnie Darko (2001),2001,"06 Time, memory and fractured realities",infrared_bloom,soft_low_contrast,donnie_darko_2001.json,cinema.sci_fi.donnie_darko_2001
+34,E.T. the Extra-Terrestrial (1982),1982,02 Space opera and interstellar voyages,violet_chrome,split_midpoint,e_t_the_extra_terrestrial_1982.json,cinema.sci_fi.e_t_the_extra_terrestrial_1982
+35,Electric Dreams (1984),1984,"07 Artificial minds, robots and synthetic life",clinical_ice,negative_print,electric_dreams_1984.json,cinema.sci_fi.electric_dreams_1984
+36,Enemy Mine (1985),1985,02 Space opera and interstellar voyages,violet_chrome,luminous_high_key,enemy_mine_1985.json,cinema.sci_fi.enemy_mine_1985
+37,Eternal Sunshine of the Spotless Mind (2004),2004,"06 Time, memory and fractured realities",infrared_bloom,faded_matte,eternal_sunshine_of_the_spotless_mind_2004.json,cinema.sci_fi.eternal_sunshine_of_the_spotless_mind_2004
+38,Ex Machina (2014),2014,"07 Artificial minds, robots and synthetic life",clinical_ice,luminous_high_key,ex_machina_2014.json,cinema.sci_fi.ex_machina_2014
+39,eXistenZ (1999),1999,"04 Cyberpunk, neon and networked realities",prismatic_flux,positive_reversal,existenz_1999.json,cinema.sci_fi.existenz_1999
+40,Fantastic Planet (1973),1973,10 Animation and global speculative cinema,desert_pastel,phosphor_glow,fantastic_planet_1973.json,cinema.sci_fi.fantastic_planet_1973
+41,Fantastic Voyage (1966),1966,"01 Origins, silent visions and scientific wonders",graphite_mono,steep_shoulder,fantastic_voyage_1966.json,cinema.sci_fi.fantastic_voyage_1966
+42,Finch (2021),2021,"08 Apocalypse, ecology and survival futures",biolume_green,shadow_lift_fade,finch_2021.json,cinema.sci_fi.finch_2021
+43,Forbidden Planet (1956),1956,"01 Origins, silent visions and scientific wonders",graphite_mono,soft_low_contrast,forbidden_planet_1956.json,cinema.sci_fi.forbidden_planet_1956
+44,Frequency (2000),2000,"06 Time, memory and fractured realities",radioactive_lime,hard_gamma_scurve,frequency_2000.json,cinema.sci_fi.frequency_2000
+45,Galaxy Quest (1999),1999,10 Animation and global speculative cinema,desert_pastel,soft_low_contrast,galaxy_quest_1999.json,cinema.sci_fi.galaxy_quest_1999
+46,Hardware (1990),1990,"04 Cyberpunk, neon and networked realities",prismatic_flux,high_key_crisp,hardware_1990.json,cinema.sci_fi.hardware_1990
+47,High Life (2018),2018,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,crystalline_linear,high_life_2018.json,cinema.sci_fi.high_life_2018
+48,High-Rise (2015),2015,"03 Dystopia, surveillance and engineered societies",pearl_aurora,steel_midrange,high_rise_2015.json,cinema.sci_fi.high_rise_2015
+49,I Am Legend (2007),2007,"08 Apocalypse, ecology and survival futures",crimson_alarm,soft_low_contrast,i_am_legend_2007.json,cinema.sci_fi.i_am_legend_2007
+50,"I, Robot (2004)",2004,"07 Artificial minds, robots and synthetic life",void_ultraviolet,deep_void_crush,i_robot_2004.json,cinema.sci_fi.i_robot_2004
+51,Johnny Mnemonic (1995),1995,"04 Cyberpunk, neon and networked realities",prismatic_flux,steel_midrange,johnny_mnemonic_1995.json,cinema.sci_fi.johnny_mnemonic_1995
+52,La Jetée (1962),1962,"01 Origins, silent visions and scientific wonders",graphite_mono,dense_print,la_jetee_1962.json,cinema.sci_fi.la_jetee_1962
+53,Light of My Life (2019),2019,"08 Apocalypse, ecology and survival futures",crimson_alarm,negative_print,light_of_my_life_2019.json,cinema.sci_fi.light_of_my_life_2019
+54,Lilo & Stitch (2002),2002,05 Alien contact and unknown life,deep_ocean,solarized_separation,lilo_and_stitch_2002.json,cinema.sci_fi.lilo_and_stitch_2002
+55,Logan's Run (1976),1976,"03 Dystopia, surveillance and engineered societies",solar_amber,phosphor_glow,logan_s_run_1976.json,cinema.sci_fi.logan_s_run_1976
+56,Looper (2012),2012,"06 Time, memory and fractured realities",infrared_bloom,negative_print,looper_2012.json,cinema.sci_fi.looper_2012
+57,Marjorie Prime (2017),2017,"07 Artificial minds, robots and synthetic life",void_ultraviolet,hard_gamma_scurve,marjorie_prime_2017.json,cinema.sci_fi.marjorie_prime_2017
+58,Mars Attacks! (1996),1996,10 Animation and global speculative cinema,desert_ion,hard_gamma_scurve,mars_attacks_1996.json,cinema.sci_fi.mars_attacks_1996
+59,Memoria (2021),2021,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,solarized_separation,memoria_2021.json,cinema.sci_fi.memoria_2021
+60,Metropolis (1927),1927,"01 Origins, silent visions and scientific wonders",graphite_mono,phosphor_glow,metropolis_1927.json,cinema.sci_fi.metropolis_1927
+61,Monsters (2010),2010,05 Alien contact and unknown life,deep_ocean,hard_gamma_scurve,monsters_2010.json,cinema.sci_fi.monsters_2010
+62,Mute (2018),2018,"04 Cyberpunk, neon and networked realities",auric_oxidation,split_midpoint,mute_2018.json,cinema.sci_fi.mute_2018
+63,Nausicaä of the Valley of the Wind (1984),1984,10 Animation and global speculative cinema,desert_ion,solarized_separation,nausicaa_of_the_valley_of_the_wind_1984.json,cinema.sci_fi.nausicaa_of_the_valley_of_the_wind_1984
+64,Never Let Me Go (2010),2010,"03 Dystopia, surveillance and engineered societies",pearl_aurora,high_key_crisp,never_let_me_go_2010.json,cinema.sci_fi.never_let_me_go_2010
+65,Nirvana (1997),1997,"04 Cyberpunk, neon and networked realities",auric_oxidation,dense_print,nirvana_1997.json,cinema.sci_fi.nirvana_1997
+66,No Blade of Grass (1970),1970,"08 Apocalypse, ecology and survival futures",biolume_green,solarized_separation,no_blade_of_grass_1970.json,cinema.sci_fi.no_blade_of_grass_1970
+67,Nope (2022),2022,05 Alien contact and unknown life,deep_ocean,steel_midrange,nope_2022.json,cinema.sci_fi.nope_2022
+68,Paprika (2006),2006,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,dark_mids_bright_peaks,paprika_2006.json,cinema.sci_fi.paprika_2006
+69,Planet of the Apes (1968),1968,02 Space opera and interstellar voyages,violet_chrome,faded_matte,planet_of_the_apes_1968.json,cinema.sci_fi.planet_of_the_apes_1968
+70,Predestination (2014),2014,"06 Time, memory and fractured realities",infrared_bloom,dark_mids_bright_peaks,predestination_2014.json,cinema.sci_fi.predestination_2014
+71,Primer (2004),2004,"06 Time, memory and fractured realities",radioactive_lime,steel_midrange,primer_2004.json,cinema.sci_fi.primer_2004
+72,Robot & Frank (2012),2012,"07 Artificial minds, robots and synthetic life",clinical_ice,phosphor_glow,robot_and_frank_2012.json,cinema.sci_fi.robot_and_frank_2012
+73,Serenity (2005),2005,10 Animation and global speculative cinema,desert_ion,high_key_crisp,serenity_2005.json,cinema.sci_fi.serenity_2005
+74,Short Circuit (1986),1986,"07 Artificial minds, robots and synthetic life",void_ultraviolet,shadow_lift_fade,short_circuit_1986.json,cinema.sci_fi.short_circuit_1986
+75,Signs (2002),2002,05 Alien contact and unknown life,solar_white,luminous_high_key,signs_2002.json,cinema.sci_fi.signs_2002
+76,Silent Running (1972),1972,02 Space opera and interstellar voyages,neon_cyan_rose,steel_midrange,silent_running_1972.json,cinema.sci_fi.silent_running_1972
+77,Sleep Dealer (2008),2008,"04 Cyberpunk, neon and networked realities",prismatic_flux,shadow_lift_fade,sleep_dealer_2008.json,cinema.sci_fi.sleep_dealer_2008
+78,Snowpiercer (2013),2013,"03 Dystopia, surveillance and engineered societies",solar_amber,faded_matte,snowpiercer_2013.json,cinema.sci_fi.snowpiercer_2013
+79,Solaris (1972),1972,02 Space opera and interstellar voyages,violet_chrome,dense_print,solaris_1972.json,cinema.sci_fi.solaris_1972
+80,Sorry to Bother You (2018),2018,"03 Dystopia, surveillance and engineered societies",pearl_aurora,positive_reversal,sorry_to_bother_you_2018.json,cinema.sci_fi.sorry_to_bother_you_2018
+81,Source Code (2011),2011,"06 Time, memory and fractured realities",radioactive_lime,open_gamma,source_code_2011.json,cinema.sci_fi.source_code_2011
+82,Soylent Green (1973),1973,"03 Dystopia, surveillance and engineered societies",pearl_aurora,deep_void_crush,soylent_green_1973.json,cinema.sci_fi.soylent_green_1973
+83,Space Sweepers (2021),2021,10 Animation and global speculative cinema,desert_ion,open_gamma,space_sweepers_2021.json,cinema.sci_fi.space_sweepers_2021
+84,Stalker (1979),1979,02 Space opera and interstellar voyages,neon_cyan_rose,shadow_lift_fade,stalker_1979.json,cinema.sci_fi.stalker_1979
+85,Star Trek II: The Wrath of Khan (1982),1982,02 Space opera and interstellar voyages,neon_cyan_rose,bleach_bypass,star_trek_ii_the_wrath_of_khan_1982.json,cinema.sci_fi.star_trek_ii_the_wrath_of_khan_1982
+86,Star Trek: The Motion Picture (1979),1979,02 Space opera and interstellar voyages,neon_cyan_rose,open_gamma,star_trek_the_motion_picture_1979.json,cinema.sci_fi.star_trek_the_motion_picture_1979
+87,Star Wars: Episode IV – A New Hope (1977),1977,02 Space opera and interstellar voyages,neon_cyan_rose,positive_reversal,star_wars_episode_iv_a_new_hope_1977.json,cinema.sci_fi.star_wars_episode_iv_a_new_hope_1977
+88,Star Wars: Episode V – The Empire Strikes Back (1980),1980,02 Space opera and interstellar voyages,violet_chrome,dark_mids_bright_peaks,star_wars_episode_v_the_empire_strikes_back_1980.json,cinema.sci_fi.star_wars_episode_v_the_empire_strikes_back_1980
+89,Star Wars: Episode VI – Return of the Jedi (1983),1983,02 Space opera and interstellar voyages,neon_cyan_rose,deep_void_crush,star_wars_episode_vi_return_of_the_jedi_1983.json,cinema.sci_fi.star_wars_episode_vi_return_of_the_jedi_1983
+90,Starman (1984),1984,05 Alien contact and unknown life,solar_white,dark_mids_bright_peaks,starman_1984.json,cinema.sci_fi.starman_1984
+91,Strange Days (1995),1995,"04 Cyberpunk, neon and networked realities",auric_oxidation,faded_matte,strange_days_1995.json,cinema.sci_fi.strange_days_1995
+92,Summer Wars (2009),2009,10 Animation and global speculative cinema,desert_ion,positive_reversal,summer_wars_2009.json,cinema.sci_fi.summer_wars_2009
+93,Super 8 (2011),2011,05 Alien contact and unknown life,solar_white,soft_low_contrast,super_8_2011.json,cinema.sci_fi.super_8_2011
+94,Tetsuo: The Iron Man (1989),1989,"04 Cyberpunk, neon and networked realities",auric_oxidation,soft_low_contrast,tetsuo_the_iron_man_1989.json,cinema.sci_fi.tetsuo_the_iron_man_1989
+95,The Abyss (1989),1989,05 Alien contact and unknown life,solar_white,split_midpoint,the_abyss_1989.json,cinema.sci_fi.the_abyss_1989
+96,The Adventures of Buckaroo Banzai Across the 8th Dimension (1984),1984,10 Animation and global speculative cinema,desert_pastel,luminous_high_key,the_adventures_of_buckaroo_banzai_across_the_8th_dimension_1984.json,cinema.sci_fi.the_adventures_of_buckaroo_banzai_across_the_8th_dimension_1984
+97,The Arrival (1996),1996,05 Alien contact and unknown life,deep_ocean,deep_void_crush,the_arrival_1996.json,cinema.sci_fi.the_arrival_1996
+98,The Artifice Girl (2022),2022,"07 Artificial minds, robots and synthetic life",void_ultraviolet,high_key_crisp,the_artifice_girl_2022.json,cinema.sci_fi.the_artifice_girl_2022
+99,The Bad Batch (2016),2016,"08 Apocalypse, ecology and survival futures",biolume_green,open_gamma,the_bad_batch_2016.json,cinema.sci_fi.the_bad_batch_2016
+100,The Beast (2023),2023,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,hard_gamma_scurve,the_beast_2023.json,cinema.sci_fi.the_beast_2023
+101,The Black Hole (1979),1979,02 Space opera and interstellar voyages,violet_chrome,negative_print,the_black_hole_1979.json,cinema.sci_fi.the_black_hole_1979
+102,The Book of Eli (2010),2010,"08 Apocalypse, ecology and survival futures",crimson_alarm,faded_matte,the_book_of_eli_2010.json,cinema.sci_fi.the_book_of_eli_2010
+103,The Bothersome Man (2006),2006,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,shadow_lift_fade,the_bothersome_man_2006.json,cinema.sci_fi.the_bothersome_man_2006
+104,The Butterfly Effect (2004),2004,"06 Time, memory and fractured realities",radioactive_lime,high_key_crisp,the_butterfly_effect_2004.json,cinema.sci_fi.the_butterfly_effect_2004
+105,The City of Lost Children (1995),1995,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,open_gamma,the_city_of_lost_children_1995.json,cinema.sci_fi.the_city_of_lost_children_1995
+106,The Congress (2013),2013,"04 Cyberpunk, neon and networked realities",prismatic_flux,bleach_bypass,the_congress_2013.json,cinema.sci_fi.the_congress_2013
+107,The Creator (2023),2023,"04 Cyberpunk, neon and networked realities",auric_oxidation,phosphor_glow,the_creator_2023.json,cinema.sci_fi.the_creator_2023
+108,The Day of the Triffids (1962),1962,"01 Origins, silent visions and scientific wonders",ion_silver,steel_midrange,the_day_of_the_triffids_1962.json,cinema.sci_fi.the_day_of_the_triffids_1962
+109,The Day the Earth Stood Still (1951),1951,"01 Origins, silent visions and scientific wonders",graphite_mono,luminous_high_key,the_day_the_earth_stood_still_1951.json,cinema.sci_fi.the_day_the_earth_stood_still_1951
+110,The Endless (2017),2017,"06 Time, memory and fractured realities",radioactive_lime,bleach_bypass,the_endless_2017.json,cinema.sci_fi.the_endless_2017
+111,The Faculty (1998),1998,05 Alien contact and unknown life,deep_ocean,crystalline_linear,the_faculty_1998.json,cinema.sci_fi.the_faculty_1998
+112,The First Men in the Moon (1964),1964,"01 Origins, silent visions and scientific wonders",ion_silver,positive_reversal,the_first_men_in_the_moon_1964.json,cinema.sci_fi.the_first_men_in_the_moon_1964
+113,The Girl Who Leapt Through Time (2006),2006,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,bleach_bypass,the_girl_who_leapt_through_time_2006.json,cinema.sci_fi.the_girl_who_leapt_through_time_2006
+114,The Girl with All the Gifts (2016),2016,"08 Apocalypse, ecology and survival futures",crimson_alarm,steep_shoulder,the_girl_with_all_the_gifts_2016.json,cinema.sci_fi.the_girl_with_all_the_gifts_2016
+115,The Hitchhiker's Guide to the Galaxy (2005),2005,10 Animation and global speculative cinema,desert_pastel,faded_matte,the_hitchhiker_s_guide_to_the_galaxy_2005.json,cinema.sci_fi.the_hitchhiker_s_guide_to_the_galaxy_2005
+116,The Incredible Shrinking Man (1957),1957,"01 Origins, silent visions and scientific wonders",ion_silver,high_key_crisp,the_incredible_shrinking_man_1957.json,cinema.sci_fi.the_incredible_shrinking_man_1957
+117,The Iron Giant (1999),1999,"07 Artificial minds, robots and synthetic life",void_ultraviolet,bleach_bypass,the_iron_giant_1999.json,cinema.sci_fi.the_iron_giant_1999
+118,The Island (2005),2005,"03 Dystopia, surveillance and engineered societies",pearl_aurora,hard_gamma_scurve,the_island_2005.json,cinema.sci_fi.the_island_2005
+119,The Jacket (2005),2005,"06 Time, memory and fractured realities",infrared_bloom,dense_print,the_jacket_2005.json,cinema.sci_fi.the_jacket_2005
+120,The Last Man on Earth (1964),1964,"08 Apocalypse, ecology and survival futures",crimson_alarm,luminous_high_key,the_last_man_on_earth_1964.json,cinema.sci_fi.the_last_man_on_earth_1964
+121,The Last Starfighter (1984),1984,02 Space opera and interstellar voyages,violet_chrome,phosphor_glow,the_last_starfighter_1984.json,cinema.sci_fi.the_last_starfighter_1984
+122,The Lobster (2015),2015,"03 Dystopia, surveillance and engineered societies",solar_amber,dense_print,the_lobster_2015.json,cinema.sci_fi.the_lobster_2015
+123,The Machine (2013),2013,"07 Artificial minds, robots and synthetic life",void_ultraviolet,crystalline_linear,the_machine_2013.json,cinema.sci_fi.the_machine_2013
+124,The Man Who Fell to Earth (1976),1976,05 Alien contact and unknown life,deep_ocean,shadow_lift_fade,the_man_who_fell_to_earth_1976.json,cinema.sci_fi.the_man_who_fell_to_earth_1976
+125,The Mitchells vs. the Machines (2021),2021,10 Animation and global speculative cinema,desert_pastel,negative_print,the_mitchells_vs_the_machines_2021.json,cinema.sci_fi.the_mitchells_vs_the_machines_2021
+126,The Quiet Earth (1985),1985,"08 Apocalypse, ecology and survival futures",biolume_green,hard_gamma_scurve,the_quiet_earth_1985.json,cinema.sci_fi.the_quiet_earth_1985
+127,The Road (2009),2009,"08 Apocalypse, ecology and survival futures",biolume_green,high_key_crisp,the_road_2009.json,cinema.sci_fi.the_road_2009
+128,The Running Man (1987),1987,"03 Dystopia, surveillance and engineered societies",pearl_aurora,solarized_separation,the_running_man_1987.json,cinema.sci_fi.the_running_man_1987
+129,The Super Inframan (1975),1975,10 Animation and global speculative cinema,desert_ion,crystalline_linear,the_super_inframan_1975.json,cinema.sci_fi.the_super_inframan_1975
+130,The Survivalist (2015),2015,"08 Apocalypse, ecology and survival futures",crimson_alarm,dense_print,the_survivalist_2015.json,cinema.sci_fi.the_survivalist_2015
+131,The Thirteenth Floor (1999),1999,"04 Cyberpunk, neon and networked realities",auric_oxidation,steep_shoulder,the_thirteenth_floor_1999.json,cinema.sci_fi.the_thirteenth_floor_1999
+132,The Time Machine (1960),1960,"01 Origins, silent visions and scientific wonders",graphite_mono,faded_matte,the_time_machine_1960.json,cinema.sci_fi.the_time_machine_1960
+133,The Vast of Night (2019),2019,05 Alien contact and unknown life,solar_white,faded_matte,the_vast_of_night_2019.json,cinema.sci_fi.the_vast_of_night_2019
+134,The Wandering Earth (2019),2019,"08 Apocalypse, ecology and survival futures",biolume_green,steel_midrange,the_wandering_earth_2019.json,cinema.sci_fi.the_wandering_earth_2019
+135,The Wandering Earth 2 (2023),2023,"08 Apocalypse, ecology and survival futures",crimson_alarm,dark_mids_bright_peaks,the_wandering_earth_2_2023.json,cinema.sci_fi.the_wandering_earth_2_2023
+136,The War of the Worlds (1953),1953,"01 Origins, silent visions and scientific wonders",graphite_mono,deep_gamma,the_war_of_the_worlds_1953.json,cinema.sci_fi.the_war_of_the_worlds_1953
+137,The Wild Blue Yonder (2005),2005,"09 Cosmic, metaphysical and psychedelic visions",plasma_magenta,negative_print,the_wild_blue_yonder_2005.json,cinema.sci_fi.the_wild_blue_yonder_2005
+138,Things to Come (1936),1936,"01 Origins, silent visions and scientific wonders",ion_silver,crystalline_linear,things_to_come_1936.json,cinema.sci_fi.things_to_come_1936
+139,Threads (1984),1984,"08 Apocalypse, ecology and survival futures",crimson_alarm,deep_gamma,threads_1984.json,cinema.sci_fi.threads_1984
+140,THX 1138 (1971),1971,"03 Dystopia, surveillance and engineered societies",solar_amber,split_midpoint,thx_1138_1971.json,cinema.sci_fi.thx_1138_1971
+141,Timecrimes (2007),2007,"06 Time, memory and fractured realities",radioactive_lime,positive_reversal,timecrimes_2007.json,cinema.sci_fi.timecrimes_2007
+142,Triangle (2009),2009,"06 Time, memory and fractured realities",infrared_bloom,steep_shoulder,triangle_2009.json,cinema.sci_fi.triangle_2009
+143,Tron: Legacy (2010),2010,"04 Cyberpunk, neon and networked realities",auric_oxidation,dark_mids_bright_peaks,tron_legacy_2010.json,cinema.sci_fi.tron_legacy_2010
+144,Under the Skin (2013),2013,05 Alien contact and unknown life,deep_ocean,high_key_crisp,under_the_skin_2013.json,cinema.sci_fi.under_the_skin_2013
+145,Upstream Color (2013),2013,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,deep_void_crush,upstream_color_2013.json,cinema.sci_fi.upstream_color_2013
+146,WALL·E (2008),2008,10 Animation and global speculative cinema,desert_ion,steel_midrange,walle_2008.json,cinema.sci_fi.walle_2008
+147,When Worlds Collide (1951),1951,"01 Origins, silent visions and scientific wonders",ion_silver,solarized_separation,when_worlds_collide_1951.json,cinema.sci_fi.when_worlds_collide_1951
+148,World on a Wire (1973),1973,"09 Cosmic, metaphysical and psychedelic visions",toxic_copper,positive_reversal,world_on_a_wire_1973.json,cinema.sci_fi.world_on_a_wire_1973
+149,Your Name (2016),2016,10 Animation and global speculative cinema,desert_pastel,steep_shoulder,your_name_2016.json,cinema.sci_fi.your_name_2016
+150,Z for Zachariah (2015),2015,"08 Apocalypse, ecology and survival futures",biolume_green,positive_reversal,z_for_zachariah_2015.json,cinema.sci_fi.z_for_zachariah_2015

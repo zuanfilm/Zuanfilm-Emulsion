@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.signs_2002",
+    "name": "Signs (2002)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 75
+  },
+  "description": "Blinding solar white, champagne gold and hard silver, with warm flare held above a dense black anchor. A dramatically lifted lower range and bright midtones that keep the image open and almost weightless. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "alien-contact-and-unknown-life",
+    "2002",
+    "solar_white",
+    "luminous_high_key",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.180996
+        ],
+        [
+          0.2,
+          0.350823
+        ],
+        [
+          0.3,
+          0.48472
+        ],
+        [
+          0.4,
+          0.593976
+        ],
+        [
+          0.5,
+          0.697093
+        ],
+        [
+          0.6,
+          0.777955
+        ],
+        [
+          0.7,
+          0.847429
+        ],
+        [
+          0.8,
+          0.905017
+        ],
+        [
+          0.9,
+          0.955279
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A dramatically lifted lower range and bright midtones that keep the image open and almost weightless."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.437393
+        ],
+        [
+          0.25,
+          0.650879
+        ],
+        [
+          0.5,
+          1.226339
+        ],
+        [
+          0.75,
+          1.538137
+        ],
+        [
+          1,
+          1.445748
+        ]
+      ],
+      "meaning": "Blinding solar white, champagne gold and hard silver, with warm flare held above a dense black anchor."
+    },
+    "global_temperature": 0.118094,
+    "global_tint": 0.010631,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.046268,
+          0.040444,
+          0.036157,
+          0.032276,
+          0.028552
+        ],
+        [
+          0.040324,
+          0.034724,
+          0.033422,
+          0.027959,
+          0.025763
+        ],
+        [
+          0.016748,
+          0.014471,
+          0.008551,
+          0.00436,
+          0.000592
+        ],
+        [
+          -0.005183,
+          -0.013168,
+          -0.012775,
+          -0.019859,
+          -0.021937
+        ],
+        [
+          -0.004388,
+          -0.008101,
+          -0.01372,
+          -0.016927,
+          -0.019022
+        ],
+        [
+          0.033072,
+          0.030014,
+          0.026044,
+          0.024751,
+          0.019511
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.009276,
+          0.012334,
+          0.015185,
+          0.016212,
+          0.020795
+        ],
+        [
+          0.00782,
+          0.007961,
+          0.010647,
+          0.013229,
+          0.016774
+        ],
+        [
+          -0.008285,
+          -0.00509,
+          -0.003343,
+          -0.001708,
+          0.002165
+        ],
+        [
+          -0.009715,
+          -0.009593,
+          -0.0051,
+          -0.00279,
+          -0.002126
+        ],
+        [
+          -0.016723,
+          -0.014153,
+          -0.01045,
+          -0.010091,
+          -0.008308
+        ],
+        [
+          0.006058,
+          0.00783,
+          0.013024,
+          0.014168,
+          0.016815
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.969672,
+          0.997712,
+          1.024809,
+          1.064082,
+          1.086303
+        ],
+        [
+          1.186972,
+          1.231453,
+          1.252109,
+          1.287692,
+          1.3
+        ],
+        [
+          0.985316,
+          1.023725,
+          1.048163,
+          1.079933,
+          1.11254
+        ],
+        [
+          0.825849,
+          0.869429,
+          0.886679,
+          0.91883,
+          0.952395
+        ],
+        [
+          0.9075,
+          0.938532,
+          0.965511,
+          0.996207,
+          1.03433
+        ],
+        [
+          1.004429,
+          1.028455,
+          1.055324,
+          1.095345,
+          1.120062
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.045875,
+          0.047225,
+          0.05332,
+          0.055171,
+          0.055978
+        ],
+        [
+          0.030598,
+          0.036514,
+          0.040922,
+          0.042476,
+          0.045913
+        ],
+        [
+          0.001504,
+          0.006746,
+          0.011032,
+          0.010699,
+          0.018467
+        ],
+        [
+          -0.029222,
+          -0.024535,
+          -0.019513,
+          -0.017951,
+          -0.015169
+        ],
+        [
+          -0.03039,
+          -0.027739,
+          -0.023917,
+          -0.020225,
+          -0.015433
+        ],
+        [
+          -0.004637,
+          0.00181,
+          0.003524,
+          0.004968,
+          0.011435
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.024437,
+          0.021875,
+          0.020047,
+          0.01325,
+          0.014155
+        ],
+        [
+          0.02374,
+          0.021625,
+          0.018991,
+          0.017049,
+          0.015639
+        ],
+        [
+          0.011751,
+          0.005796,
+          0.008032,
+          0.004483,
+          0.000269
+        ],
+        [
+          -0.007613,
+          -0.011304,
+          -0.011495,
+          -0.015632,
+          -0.018611
+        ],
+        [
+          -0.004655,
+          -0.008889,
+          -0.010462,
+          -0.011299,
+          -0.015349
+        ],
+        [
+          0.021035,
+          0.016096,
+          0.016304,
+          0.011943,
+          0.012272
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.019329,
+        "fade_end": 0.182806
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "05 Alien contact and unknown life",
+    "release_year": 2002,
+    "palette_family": "solar_white",
+    "palette_direction": "Blinding solar white, champagne gold and hard silver, with warm flare held above a dense black anchor.",
+    "tonal_family": "luminous_high_key",
+    "tonal_intent": "A dramatically lifted lower range and bright midtones that keep the image open and almost weightless.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.055279,
+    "tone_curve_deviation_max": 0.197093,
+    "tone_curve_deviation_span": 0.141814,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

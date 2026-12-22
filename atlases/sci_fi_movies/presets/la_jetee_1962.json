@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.la_jetee_1962",
+    "name": "La Jetée (1962)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 52
+  },
+  "description": "Graphite, silver halide grey and near-monochrome steel; color is nearly suppressed except for selective spectral residue. A very deep print toe, decisive midtone separation and a compressed, nearly metallic highlight roll-off. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "origins,-silent-visions-and-scientific-wonders",
+    "1962",
+    "graphite_mono",
+    "dense_print",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.042896
+        ],
+        [
+          0.2,
+          0.095527
+        ],
+        [
+          0.3,
+          0.170602
+        ],
+        [
+          0.4,
+          0.306221
+        ],
+        [
+          0.5,
+          0.508726
+        ],
+        [
+          0.6,
+          0.700028
+        ],
+        [
+          0.7,
+          0.831066
+        ],
+        [
+          0.8,
+          0.909018
+        ],
+        [
+          0.9,
+          0.95887
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A very deep print toe, decisive midtone separation and a compressed, nearly metallic highlight roll-off."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.952527
+        ],
+        [
+          0.25,
+          0.483966
+        ],
+        [
+          0.5,
+          0.780695
+        ],
+        [
+          0.75,
+          1.335713
+        ],
+        [
+          1,
+          1.574012
+        ]
+      ],
+      "meaning": "Graphite, silver halide grey and near-monochrome steel; color is nearly suppressed except for selective spectral residue."
+    },
+    "global_temperature": -0.008522,
+    "global_tint": -0.001282,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.015952,
+          0.007649,
+          0.006373,
+          0.002093,
+          -0.003772
+        ],
+        [
+          0.009526,
+          0.006751,
+          0.00328,
+          0.000499,
+          -0.006005
+        ],
+        [
+          0.003066,
+          -0.002753,
+          -0.004119,
+          -0.010366,
+          -0.011084
+        ],
+        [
+          0.005959,
+          0.000313,
+          -0.001915,
+          -0.007608,
+          -0.012017
+        ],
+        [
+          0.010066,
+          0.004907,
+          0.001394,
+          -0.001123,
+          -0.007766
+        ],
+        [
+          0.017902,
+          0.011015,
+          0.004954,
+          0.005344,
+          -0.001087
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.003698,
+          -0.00113,
+          0.000538,
+          0.004884,
+          0.007772
+        ],
+        [
+          -0.007598,
+          -0.006387,
+          -0.000961,
+          0.000428,
+          0.002334
+        ],
+        [
+          -0.005468,
+          -0.002753,
+          -0.002325,
+          0.001092,
+          0.004045
+        ],
+        [
+          -0.001977,
+          -0.000525,
+          0.002286,
+          0.004989,
+          0.008152
+        ],
+        [
+          -0.007231,
+          -0.007252,
+          -0.004919,
+          -0.000134,
+          0.002209
+        ],
+        [
+          -0.001649,
+          0.001153,
+          0.004008,
+          0.006416,
+          0.007665
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.7,
+          0.7,
+          0.701883,
+          0.737755,
+          0.765426
+        ],
+        [
+          0.7,
+          0.7,
+          0.71163,
+          0.738943,
+          0.777877
+        ],
+        [
+          0.7,
+          0.7,
+          0.705739,
+          0.730082,
+          0.757706
+        ],
+        [
+          0.7,
+          0.701838,
+          0.73095,
+          0.750607,
+          0.779895
+        ],
+        [
+          0.7,
+          0.7,
+          0.708921,
+          0.741567,
+          0.775348
+        ],
+        [
+          0.7,
+          0.7,
+          0.733022,
+          0.764285,
+          0.782904
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.024365,
+          -0.016746,
+          -0.015874,
+          -0.010133,
+          -0.006203
+        ],
+        [
+          -0.014711,
+          -0.011288,
+          -0.006652,
+          -0.000189,
+          0.002872
+        ],
+        [
+          -0.004357,
+          -0.002026,
+          0.002972,
+          0.00786,
+          0.010855
+        ],
+        [
+          0.003569,
+          0.006725,
+          0.010215,
+          0.016833,
+          0.018344
+        ],
+        [
+          0.006576,
+          0.011081,
+          0.014532,
+          0.017639,
+          0.021485
+        ],
+        [
+          -0.005172,
+          -6.8e-05,
+          0.002698,
+          0.005547,
+          0.008022
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.006577,
+          0.006854,
+          0.005164,
+          0.000614,
+          -0.000504
+        ],
+        [
+          0.002984,
+          0.001386,
+          -0.001351,
+          -0.006063,
+          -0.005884
+        ],
+        [
+          -0.001706,
+          -0.006053,
+          -0.007343,
+          -0.010585,
+          -0.013144
+        ],
+        [
+          0.008678,
+          0.006721,
+          0.003563,
+          -0.000134,
+          2.2e-05
+        ],
+        [
+          0.010255,
+          0.006757,
+          0.004358,
+          0.005275,
+          0.001256
+        ],
+        [
+          0.014078,
+          0.010385,
+          0.009598,
+          0.006789,
+          0.005799
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.028776,
+        "fade_end": 0.155953
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "01 Origins, silent visions and scientific wonders",
+    "release_year": 1962,
+    "palette_family": "graphite_mono",
+    "palette_direction": "Graphite, silver halide grey and near-monochrome steel; color is nearly suppressed except for selective spectral residue.",
+    "tonal_family": "dense_print",
+    "tonal_intent": "A very deep print toe, decisive midtone separation and a compressed, nearly metallic highlight roll-off.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.129398,
+    "tone_curve_deviation_max": 0.131066,
+    "tone_curve_deviation_span": 0.260464,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.the_last_starfighter_1984",
+    "name": "The Last Starfighter (1984)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 121
+  },
+  "description": "Chrome violet, orchid magenta and cold silver; polished highlights hover over rich indigo-black. A lifted phosphor floor and rising midrange that gives emissive elements room to glow without flattening the top end. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "space-opera-and-interstellar-voyages",
+    "1984",
+    "violet_chrome",
+    "phosphor_glow",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.075741
+        ],
+        [
+          0.2,
+          0.187242
+        ],
+        [
+          0.3,
+          0.337509
+        ],
+        [
+          0.4,
+          0.508906
+        ],
+        [
+          0.5,
+          0.653544
+        ],
+        [
+          0.6,
+          0.75806
+        ],
+        [
+          0.7,
+          0.840383
+        ],
+        [
+          0.8,
+          0.907069
+        ],
+        [
+          0.9,
+          0.957118
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A lifted phosphor floor and rising midrange that gives emissive elements room to glow without flattening the top end."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.777848
+        ],
+        [
+          0.25,
+          0.609337
+        ],
+        [
+          0.5,
+          0.517109
+        ],
+        [
+          0.75,
+          0.623654
+        ],
+        [
+          1,
+          0.776228
+        ]
+      ],
+      "meaning": "Chrome violet, orchid magenta and cold silver; polished highlights hover over rich indigo-black."
+    },
+    "global_temperature": -0.040803,
+    "global_tint": 0.069011,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.028697,
+          0.026343,
+          0.022578,
+          0.015764,
+          0.012615
+        ],
+        [
+          0.012277,
+          0.008912,
+          0.004501,
+          0.001021,
+          -0.007449
+        ],
+        [
+          -0.007876,
+          -0.012369,
+          -0.018506,
+          -0.022031,
+          -0.028516
+        ],
+        [
+          -0.007481,
+          -0.012315,
+          -0.015109,
+          -0.020729,
+          -0.023753
+        ],
+        [
+          0.02065,
+          0.017027,
+          0.012494,
+          0.008471,
+          0.002479
+        ],
+        [
+          0.049614,
+          0.043964,
+          0.038197,
+          0.035109,
+          0.030664
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.008653,
+          0.01106,
+          0.010811,
+          0.015793,
+          0.017558
+        ],
+        [
+          -0.017833,
+          -0.014465,
+          -0.011413,
+          -0.008431,
+          -0.007521
+        ],
+        [
+          -0.010513,
+          -0.009235,
+          -0.004982,
+          -0.003545,
+          -0.000275
+        ],
+        [
+          0.014823,
+          0.014951,
+          0.019652,
+          0.022055,
+          0.022256
+        ],
+        [
+          -0.020236,
+          -0.017963,
+          -0.016471,
+          -0.011091,
+          -0.010792
+        ],
+        [
+          0.023366,
+          0.02522,
+          0.026192,
+          0.027668,
+          0.030748
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.00971,
+          1.047512,
+          1.072044,
+          1.110051,
+          1.129766
+        ],
+        [
+          0.811403,
+          0.847714,
+          0.872589,
+          0.897716,
+          0.929299
+        ],
+        [
+          0.83521,
+          0.87029,
+          0.886931,
+          0.927735,
+          0.951849
+        ],
+        [
+          1.074815,
+          1.113244,
+          1.140254,
+          1.173443,
+          1.191733
+        ],
+        [
+          1.226541,
+          1.260513,
+          1.289944,
+          1.3,
+          1.3
+        ],
+        [
+          1.236343,
+          1.267227,
+          1.298577,
+          1.3,
+          1.3
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.042299,
+          -0.036969,
+          -0.033691,
+          -0.031479,
+          -0.029813
+        ],
+        [
+          -0.020803,
+          -0.016539,
+          -0.012607,
+          -0.010565,
+          -0.002894
+        ],
+        [
+          -0.027193,
+          -0.02488,
+          -0.020804,
+          -0.018482,
+          -0.016105
+        ],
+        [
+          0.029685,
+          0.03329,
+          0.034351,
+          0.040546,
+          0.045291
+        ],
+        [
+          0.040125,
+          0.044077,
+          0.049637,
+          0.053938,
+          0.054387
+        ],
+        [
+          0.008285,
+          0.011343,
+          0.012628,
+          0.020962,
+          0.023411
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.039842,
+          0.032851,
+          0.031054,
+          0.030209,
+          0.027011
+        ],
+        [
+          0.010198,
+          0.0058,
+          0.007178,
+          0.004331,
+          0.00043
+        ],
+        [
+          -0.019805,
+          -0.023211,
+          -0.025649,
+          -0.027225,
+          -0.033812
+        ],
+        [
+          -0.005701,
+          -0.008737,
+          -0.010459,
+          -0.012487,
+          -0.016103
+        ],
+        [
+          0.025326,
+          0.022586,
+          0.022468,
+          0.016815,
+          0.015571
+        ],
+        [
+          0.043313,
+          0.039504,
+          0.041241,
+          0.038546,
+          0.032752
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.037478,
+        "fade_end": 0.221233
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "02 Space opera and interstellar voyages",
+    "release_year": 1984,
+    "palette_family": "violet_chrome",
+    "palette_direction": "Chrome violet, orchid magenta and cold silver; polished highlights hover over rich indigo-black.",
+    "tonal_family": "phosphor_glow",
+    "tonal_intent": "A lifted phosphor floor and rising midrange that gives emissive elements room to glow without flattening the top end.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.024259,
+    "tone_curve_deviation_max": 0.15806,
+    "tone_curve_deviation_span": 0.182319,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

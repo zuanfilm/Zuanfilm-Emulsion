@@ -1,0 +1,437 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.300_2006",
+    "name": "300 (2006)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 2
+  },
+  "description": "Bronze skin, burnt amber, reduced chroma and steel-blue shadow with graphic contrast. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "06",
+    "bleach-bypass",
+    "bleach-bypass-inspired",
+    "desaturated",
+    "hard-contrast",
+    "graphic",
+    "bronze",
+    "high-contrast"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.078356
+        ],
+        [
+          0.2,
+          0.169636
+        ],
+        [
+          0.3,
+          0.270798
+        ],
+        [
+          0.4,
+          0.378797
+        ],
+        [
+          0.5,
+          0.490592
+        ],
+        [
+          0.6,
+          0.60314
+        ],
+        [
+          0.7,
+          0.713398
+        ],
+        [
+          0.8,
+          0.818322
+        ],
+        [
+          0.9,
+          0.91487
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.729492
+        ],
+        [
+          0.25,
+          0.772634
+        ],
+        [
+          0.5,
+          0.819698
+        ],
+        [
+          0.75,
+          0.80401
+        ],
+        [
+          1.0,
+          0.737336
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.0106,
+    "global_tint": -0.00848,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.004625,
+          -0.004737,
+          -0.004566,
+          -0.004625,
+          -0.004643
+        ],
+        [
+          -0.002617,
+          -0.002446,
+          -0.002505,
+          -0.002523,
+          -0.001588
+        ],
+        [
+          0.001794,
+          0.001735,
+          0.001717,
+          0.002652,
+          0.001735
+        ],
+        [
+          0.003855,
+          0.003837,
+          0.004772,
+          0.003855,
+          0.003743
+        ],
+        [
+          0.001717,
+          0.002652,
+          0.001735,
+          0.001623,
+          0.001794
+        ],
+        [
+          -0.001588,
+          -0.002505,
+          -0.002617,
+          -0.002446,
+          -0.002505
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.002891,
+          -0.003114,
+          -0.002773,
+          -0.002891,
+          -0.002926
+        ],
+        [
+          -0.005234,
+          -0.004893,
+          -0.005011,
+          -0.005046,
+          -0.003175
+        ],
+        [
+          0.001467,
+          0.001349,
+          0.001314,
+          0.003185,
+          0.001349
+        ],
+        [
+          0.003469,
+          0.003434,
+          0.005305,
+          0.003469,
+          0.003246
+        ],
+        [
+          0.005554,
+          0.007425,
+          0.005589,
+          0.005366,
+          0.005707
+        ],
+        [
+          0.003185,
+          0.001349,
+          0.001126,
+          0.001467,
+          0.001349
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.783164,
+          0.763167,
+          0.750056,
+          0.756346,
+          0.780621
+        ],
+        [
+          0.801115,
+          0.786202,
+          0.771716,
+          0.777865,
+          0.811348
+        ],
+        [
+          0.822454,
+          0.806484,
+          0.793871,
+          0.810818,
+          0.81984
+        ],
+        [
+          0.831394,
+          0.816767,
+          0.816277,
+          0.810671,
+          0.828251
+        ],
+        [
+          0.860121,
+          0.859472,
+          0.838814,
+          0.841925,
+          0.859554
+        ],
+        [
+          0.813468,
+          0.785496,
+          0.770375,
+          0.778782,
+          0.800336
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.002505,
+          -0.002617,
+          -0.002446,
+          -0.002505,
+          -0.002523
+        ],
+        [
+          -0.004737,
+          -0.004566,
+          -0.004625,
+          -0.004643,
+          -0.003708
+        ],
+        [
+          0.001794,
+          0.001735,
+          0.001717,
+          0.002652,
+          0.001735
+        ],
+        [
+          0.003855,
+          0.003837,
+          0.004772,
+          0.003855,
+          0.003743
+        ],
+        [
+          0.005957,
+          0.006892,
+          0.005975,
+          0.005863,
+          0.006034
+        ],
+        [
+          0.002652,
+          0.001735,
+          0.001623,
+          0.001794,
+          0.001735
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.001735,
+          -0.001623,
+          -0.001794,
+          -0.001735,
+          -0.001717
+        ],
+        [
+          -0.003743,
+          -0.003914,
+          -0.003855,
+          -0.003837,
+          -0.004772
+        ],
+        [
+          -0.001794,
+          -0.001735,
+          -0.001717,
+          -0.002652,
+          -0.001735
+        ],
+        [
+          0.002505,
+          0.002523,
+          0.001588,
+          0.002505,
+          0.002617
+        ],
+        [
+          0.004643,
+          0.003708,
+          0.004625,
+          0.004737,
+          0.004566
+        ],
+        [
+          0.001588,
+          0.002505,
+          0.002617,
+          0.002446,
+          0.002505
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.18
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2006,
+    "atlas_group": "06 2004–2009 visual worlds",
+    "palette_family": "bleach_bypass",
+    "palette_direction": "Bronze skin, burnt amber, reduced chroma and steel-blue shadow with graphic contrast.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

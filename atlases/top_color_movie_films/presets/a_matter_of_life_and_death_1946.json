@@ -1,0 +1,442 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.a_matter_of_life_and_death_1946",
+    "name": "A Matter of Life and Death (1946)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 3
+  },
+  "description": "Luminous, poised colour with rich but controlled primaries, set against a separate monochrome visual world. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "01",
+    "technicolor",
+    "classic-color",
+    "rich-dyes",
+    "theatrical",
+    "colour-contrast",
+    "poetic"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.09688
+        ],
+        [
+          0.2,
+          0.196591
+        ],
+        [
+          0.3,
+          0.298333
+        ],
+        [
+          0.4,
+          0.401304
+        ],
+        [
+          0.5,
+          0.5047
+        ],
+        [
+          0.6,
+          0.60772
+        ],
+        [
+          0.7,
+          0.709563
+        ],
+        [
+          0.8,
+          0.809425
+        ],
+        [
+          0.9,
+          0.906504
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.987846
+        ],
+        [
+          0.25,
+          1.046267
+        ],
+        [
+          0.5,
+          1.109999
+        ],
+        [
+          0.75,
+          1.088755
+        ],
+        [
+          1.0,
+          0.998468
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0235,
+    "global_tint": 0.0047,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.003251,
+          0.003016,
+          0.003504,
+          0.003851,
+          0.004334
+        ],
+        [
+          0.006776,
+          0.007264,
+          0.007611,
+          0.008094,
+          0.007994
+        ],
+        [
+          0.001624,
+          0.001971,
+          0.002454,
+          0.002354,
+          0.001371
+        ],
+        [
+          -0.002729,
+          -0.002246,
+          -0.002346,
+          -0.003329,
+          -0.003564
+        ],
+        [
+          -0.003186,
+          -0.003286,
+          -0.004269,
+          -0.004504,
+          -0.004016
+        ],
+        [
+          -0.001406,
+          -0.002389,
+          -0.002624,
+          -0.002136,
+          -0.001789
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.001802,
+          0.001332,
+          0.002308,
+          0.003002,
+          0.003967
+        ],
+        [
+          -0.001488,
+          -0.000512,
+          0.000182,
+          0.001147,
+          0.000947
+        ],
+        [
+          -0.006152,
+          -0.005458,
+          -0.004493,
+          -0.004693,
+          -0.006658
+        ],
+        [
+          -0.003578,
+          -0.002613,
+          -0.002813,
+          -0.004778,
+          -0.005248
+        ],
+        [
+          0.006787,
+          0.006587,
+          0.004622,
+          0.004152,
+          0.005128
+        ],
+        [
+          0.008467,
+          0.006502,
+          0.006032,
+          0.007008,
+          0.007702
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.233406,
+          1.251639,
+          1.274605,
+          1.270874,
+          1.249026
+        ],
+        [
+          1.281907,
+          1.313333,
+          1.338272,
+          1.334472,
+          1.299714
+        ],
+        [
+          1.150901,
+          1.168602,
+          1.185388,
+          1.179112,
+          1.149558
+        ],
+        [
+          1.103742,
+          1.118554,
+          1.124686,
+          1.109514,
+          1.094847
+        ],
+        [
+          1.177962,
+          1.191802,
+          1.192234,
+          1.183771,
+          1.169889
+        ],
+        [
+          1.219532,
+          1.226544,
+          1.238996,
+          1.237804,
+          1.217294
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.001371,
+          0.001136,
+          0.001624,
+          0.001971,
+          0.002454
+        ],
+        [
+          0.004896,
+          0.005384,
+          0.005731,
+          0.006214,
+          0.006114
+        ],
+        [
+          -0.004016,
+          -0.003669,
+          -0.003186,
+          -0.003286,
+          -0.004269
+        ],
+        [
+          -0.004609,
+          -0.004126,
+          -0.004226,
+          -0.005209,
+          -0.005444
+        ],
+        [
+          -0.005066,
+          -0.005166,
+          -0.006149,
+          -0.006384,
+          -0.005896
+        ],
+        [
+          0.000474,
+          -0.000509,
+          -0.000744,
+          -0.000256,
+          9.1e-05
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.000509,
+          0.000744,
+          0.000256,
+          -9.1e-05,
+          -0.000574
+        ],
+        [
+          0.002624,
+          0.002136,
+          0.001789,
+          0.001306,
+          0.001406
+        ],
+        [
+          -0.005384,
+          -0.005731,
+          -0.006214,
+          -0.006114,
+          -0.005131
+        ],
+        [
+          -0.001971,
+          -0.002454,
+          -0.002354,
+          -0.001371,
+          -0.001136
+        ],
+        [
+          0.003186,
+          0.003286,
+          0.004269,
+          0.004504,
+          0.004016
+        ],
+        [
+          0.005166,
+          0.006149,
+          0.006384,
+          0.005896,
+          0.005549
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "BFI — 10 great Technicolor films",
+        "url": "https://www.bfi.org.uk/lists/10-great-technicolor-films",
+        "role": "Historical context for three-strip Technicolor and selected classic examples; not a source of numeric grade values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1946,
+    "atlas_group": "01 Classic colour systems",
+    "palette_family": "technicolor",
+    "palette_direction": "Luminous, poised colour with rich but controlled primaries, set against a separate monochrome visual world.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

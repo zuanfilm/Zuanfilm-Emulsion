@@ -1,0 +1,508 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.kodak_ektachrome_e100vs",
+    "name": "Kodak Ektachrome E100VS",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 58
+  },
+  "description": "Ektachrome E100VS-inspired vivid slide look with strong blue/green color separation, saturated yet controlled primaries and a bright clean highlight shoulder.",
+  "tags": [
+    "Reversal",
+    "Vivid",
+    "Saturated",
+    "Slide"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.006
+        ],
+        [
+          0.03,
+          0.018974
+        ],
+        [
+          0.07,
+          0.038961
+        ],
+        [
+          0.12,
+          0.068802
+        ],
+        [
+          0.18,
+          0.112645
+        ],
+        [
+          0.25,
+          0.175989
+        ],
+        [
+          0.34,
+          0.27708
+        ],
+        [
+          0.42,
+          0.382756
+        ],
+        [
+          0.5,
+          0.497
+        ],
+        [
+          0.58,
+          0.611244
+        ],
+        [
+          0.66,
+          0.71692
+        ],
+        [
+          0.75,
+          0.818011
+        ],
+        [
+          0.83,
+          0.889311
+        ],
+        [
+          0.9,
+          0.937823
+        ],
+        [
+          0.96,
+          0.970329
+        ],
+        [
+          1.0,
+          0.988
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.224711
+        ],
+        [
+          0.03,
+          1.229827
+        ],
+        [
+          0.07,
+          1.238329
+        ],
+        [
+          0.12,
+          1.251182
+        ],
+        [
+          0.18,
+          1.268573
+        ],
+        [
+          0.25,
+          1.289163
+        ],
+        [
+          0.34,
+          1.312241
+        ],
+        [
+          0.42,
+          1.327274
+        ],
+        [
+          0.5,
+          1.336405
+        ],
+        [
+          0.58,
+          1.339668
+        ],
+        [
+          0.66,
+          1.337418
+        ],
+        [
+          0.75,
+          1.32911
+        ],
+        [
+          0.83,
+          1.317711
+        ],
+        [
+          0.9,
+          1.305701
+        ],
+        [
+          0.96,
+          1.294649
+        ],
+        [
+          1.0,
+          1.287196
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0,
+    "global_tint": 0.002,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0161,
+          0.01398,
+          0.0125,
+          0.01058,
+          0.0093
+        ],
+        [
+          0.02116,
+          0.01928,
+          0.018,
+          0.01568,
+          0.01396
+        ],
+        [
+          -0.01413,
+          -0.01385,
+          -0.0137,
+          -0.01237,
+          -0.01117
+        ],
+        [
+          -0.02726,
+          -0.02763,
+          -0.028,
+          -0.02563,
+          -0.02326
+        ],
+        [
+          -0.03231,
+          -0.03293,
+          -0.0335,
+          -0.03073,
+          -0.02791
+        ],
+        [
+          0.02419,
+          0.02246,
+          0.0213,
+          0.01874,
+          0.01675
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.205,
+          1.22,
+          1.235,
+          1.22,
+          1.22
+        ],
+        [
+          1.165,
+          1.18,
+          1.195,
+          1.18,
+          1.18
+        ],
+        [
+          1.225,
+          1.24,
+          1.255,
+          1.24,
+          1.24
+        ],
+        [
+          1.185,
+          1.2,
+          1.215,
+          1.2,
+          1.2
+        ],
+        [
+          1.305,
+          1.32,
+          1.335,
+          1.32,
+          1.32
+        ],
+        [
+          1.205,
+          1.22,
+          1.235,
+          1.22,
+          1.22
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.75
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Kodak Professional Ektachrome E100VS E-163 datasheet",
+        "url": "https://filmcolors.org/wp-content/uploads/2025/12/Kodak_Professional-Ektachrome-Film-E100VS_E-163.pdf",
+        "use": "Manufacturer datasheet supports ISO 100 daylight E-6 reversal and vivid saturation positioning."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "kodak_ektachrome_e100vs",
+    "film_family": "color_reversal",
+    "stock_speed": "ISO 100 · E-6 daylight reversal",
+    "authoring_intent": "Add a more saturated reversal option with stronger blues and greens than natural E100-style slide response.",
+    "scope_note": "E100VS is a discontinued historical variant; this profile should not be confused with the current Kodak Ektachrome E100.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation",
+    "max_strength": 1.0,
+    "strength_ceiling_note": "Effective emulsion response is capped at 1x; increasing the global Film Strength slider above this ceiling does not increase this look."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

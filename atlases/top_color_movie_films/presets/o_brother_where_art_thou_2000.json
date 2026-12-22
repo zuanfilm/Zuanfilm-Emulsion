@@ -1,0 +1,443 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.o_brother_where_art_thou_2000",
+    "name": "O Brother, Where Art Thou? (2000)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 47
+  },
+  "description": "Dry browns, dusty yellow-green and sun-bleached sepia with restrained chroma and warm mids. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "05",
+    "vintage-fade",
+    "faded-film",
+    "nostalgic",
+    "soft-highlight",
+    "digital-intermediate",
+    "dusty",
+    "sepia"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.098993
+        ],
+        [
+          0.2,
+          0.199477
+        ],
+        [
+          0.3,
+          0.300975
+        ],
+        [
+          0.4,
+          0.403014
+        ],
+        [
+          0.5,
+          0.505119
+        ],
+        [
+          0.6,
+          0.606814
+        ],
+        [
+          0.7,
+          0.707624
+        ],
+        [
+          0.8,
+          0.807075
+        ],
+        [
+          0.9,
+          0.904692
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.83979
+        ],
+        [
+          0.25,
+          0.889455
+        ],
+        [
+          0.5,
+          0.943635
+        ],
+        [
+          0.75,
+          0.925575
+        ],
+        [
+          1.0,
+          0.84882
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0315,
+    "global_tint": -0.0105,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.010285,
+          0.010956,
+          0.010097,
+          0.009903,
+          0.010374
+        ],
+        [
+          0.008856,
+          0.007997,
+          0.007803,
+          0.008274,
+          0.007762
+        ],
+        [
+          0.001697,
+          0.001503,
+          0.001974,
+          0.001462,
+          0.001885
+        ],
+        [
+          -0.002697,
+          -0.002226,
+          -0.002738,
+          -0.002315,
+          -0.001644
+        ],
+        [
+          -0.002226,
+          -0.002738,
+          -0.002315,
+          -0.001644,
+          -0.002503
+        ],
+        [
+          0.001462,
+          0.001885,
+          0.002556,
+          0.001697,
+          0.001503
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.001671,
+          0.003012,
+          0.001294,
+          0.000906,
+          0.001847
+        ],
+        [
+          0.003012,
+          0.001294,
+          0.000906,
+          0.001847,
+          0.000824
+        ],
+        [
+          -0.007106,
+          -0.007494,
+          -0.006553,
+          -0.007576,
+          -0.006729
+        ],
+        [
+          -0.005394,
+          -0.004453,
+          -0.005476,
+          -0.004629,
+          -0.003288
+        ],
+        [
+          0.001847,
+          0.000824,
+          0.001671,
+          0.003012,
+          0.001294
+        ],
+        [
+          0.002924,
+          0.003771,
+          0.005112,
+          0.003394,
+          0.003006
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.959204,
+          0.963891,
+          0.950855,
+          0.949785,
+          0.959842
+        ],
+        [
+          1.024581,
+          1.015955,
+          1.01499,
+          1.020007,
+          1.011661
+        ],
+        [
+          0.937835,
+          0.930465,
+          0.932017,
+          0.927766,
+          0.939464
+        ],
+        [
+          0.897285,
+          0.894532,
+          0.881566,
+          0.889799,
+          0.908871
+        ],
+        [
+          0.912487,
+          0.898786,
+          0.897726,
+          0.908608,
+          0.908225
+        ],
+        [
+          0.935011,
+          0.935054,
+          0.939006,
+          0.93059,
+          0.934875
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.003985,
+          0.004656,
+          0.003797,
+          0.003603,
+          0.004074
+        ],
+        [
+          0.006756,
+          0.005897,
+          0.005703,
+          0.006174,
+          0.005662
+        ],
+        [
+          -0.002503,
+          -0.002697,
+          -0.002226,
+          -0.002738,
+          -0.002315
+        ],
+        [
+          -0.004797,
+          -0.004326,
+          -0.004838,
+          -0.004415,
+          -0.003744
+        ],
+        [
+          -0.004326,
+          -0.004838,
+          -0.004415,
+          -0.003744,
+          -0.004603
+        ],
+        [
+          0.001462,
+          0.001885,
+          0.002556,
+          0.001697,
+          0.001503
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.000215,
+          -0.000456,
+          0.000403,
+          0.000597,
+          0.000126
+        ],
+        [
+          0.001644,
+          0.002503,
+          0.002697,
+          0.002226,
+          0.002738
+        ],
+        [
+          -0.003797,
+          -0.003603,
+          -0.004074,
+          -0.003562,
+          -0.003985
+        ],
+        [
+          -0.001503,
+          -0.001974,
+          -0.001462,
+          -0.001885,
+          -0.002556
+        ],
+        [
+          0.002226,
+          0.002738,
+          0.002315,
+          0.001644,
+          0.002503
+        ],
+        [
+          0.004838,
+          0.004415,
+          0.003744,
+          0.004603,
+          0.004797
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — Escaping From Chains: O Brother, Where Art Thou?",
+        "url": "https://theasc.com/article/escaping-from-chains-o-brother-where-art-thou/",
+        "role": "Production account of digital palette redesign."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2000,
+    "atlas_group": "05 Early-2000s color storytelling",
+    "palette_family": "vintage_fade",
+    "palette_direction": "Dry browns, dusty yellow-green and sun-bleached sepia with restrained chroma and warm mids.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

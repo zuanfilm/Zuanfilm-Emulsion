@@ -1,0 +1,502 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.cinestill_50d",
+    "name": "CineStill 50D",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 45
+  },
+  "description": "Clean daylight cinema-negative interpretation with fine, restrained chroma, crisp midtones and a gentle highlight shoulder.",
+  "tags": [
+    "Cinema",
+    "Daylight",
+    "Fine Grain"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.012
+        ],
+        [
+          0.03,
+          0.039788
+        ],
+        [
+          0.07,
+          0.077572
+        ],
+        [
+          0.12,
+          0.125629
+        ],
+        [
+          0.18,
+          0.184063
+        ],
+        [
+          0.25,
+          0.252818
+        ],
+        [
+          0.34,
+          0.341626
+        ],
+        [
+          0.42,
+          0.420674
+        ],
+        [
+          0.5,
+          0.499677
+        ],
+        [
+          0.58,
+          0.578508
+        ],
+        [
+          0.66,
+          0.656966
+        ],
+        [
+          0.75,
+          0.744263
+        ],
+        [
+          0.83,
+          0.820039
+        ],
+        [
+          0.9,
+          0.883545
+        ],
+        [
+          0.96,
+          0.934242
+        ],
+        [
+          1.0,
+          0.965
+        ]
+      ]
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.940004
+        ],
+        [
+          0.03,
+          0.947667
+        ],
+        [
+          0.07,
+          0.956018
+        ],
+        [
+          0.12,
+          0.964021
+        ],
+        [
+          0.18,
+          0.970906
+        ],
+        [
+          0.25,
+          0.976347
+        ],
+        [
+          0.34,
+          0.981087
+        ],
+        [
+          0.42,
+          0.984471
+        ],
+        [
+          0.5,
+          0.987098
+        ],
+        [
+          0.58,
+          0.987549
+        ],
+        [
+          0.66,
+          0.984297
+        ],
+        [
+          0.75,
+          0.976446
+        ],
+        [
+          0.83,
+          0.96778
+        ],
+        [
+          0.9,
+          0.960314
+        ],
+        [
+          0.96,
+          0.954296
+        ],
+        [
+          1.0,
+          0.950414
+        ]
+      ]
+    },
+    "global_temperature": 0.012,
+    "global_tint": 0.0,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.000741,
+          0.00114,
+          0.00114,
+          0.00114,
+          0.000741
+        ],
+        [
+          0.000858,
+          0.00132,
+          0.00132,
+          0.00132,
+          0.000858
+        ],
+        [
+          0.000624,
+          0.00096,
+          0.00096,
+          0.00096,
+          0.000624
+        ],
+        [
+          0.000273,
+          0.00042,
+          0.00042,
+          0.00042,
+          0.000273
+        ],
+        [
+          0.00039,
+          0.0006,
+          0.0006,
+          0.0006,
+          0.00039
+        ],
+        [
+          0.000624,
+          0.00096,
+          0.00096,
+          0.00096,
+          0.000624
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.00124,
+          0.00176,
+          0.002,
+          0.00176,
+          0.00124
+        ],
+        [
+          -0.00124,
+          -0.00176,
+          -0.002,
+          -0.00176,
+          -0.00124
+        ],
+        [
+          -0.00062,
+          -0.00088,
+          -0.001,
+          -0.00088,
+          -0.00062
+        ],
+        [
+          0.00124,
+          0.00176,
+          0.002,
+          0.00176,
+          0.00124
+        ],
+        [
+          0.00062,
+          0.00088,
+          0.001,
+          0.00088,
+          0.00062
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.03,
+          1.0348,
+          1.0372,
+          1.0264,
+          1.018
+        ],
+        [
+          1.04,
+          1.048,
+          1.052,
+          1.034,
+          1.02
+        ],
+        [
+          1.02,
+          1.028,
+          1.032,
+          1.014,
+          1.0
+        ],
+        [
+          0.99,
+          0.998,
+          1.002,
+          0.984,
+          0.97
+        ],
+        [
+          1.0,
+          1.008,
+          1.012,
+          0.994,
+          0.98
+        ],
+        [
+          1.02,
+          1.0248,
+          1.0272,
+          1.0164,
+          1.008
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.001188,
+          0.001836,
+          0.00216,
+          0.001771,
+          0.001123
+        ],
+        [
+          0.001188,
+          0.001836,
+          0.00216,
+          0.001771,
+          0.001123
+        ],
+        [
+          -0.00066,
+          -0.00102,
+          -0.0012,
+          -0.000984,
+          -0.000624
+        ],
+        [
+          -0.00066,
+          -0.00102,
+          -0.0012,
+          -0.000984,
+          -0.000624
+        ],
+        [
+          -0.00066,
+          -0.00102,
+          -0.0012,
+          -0.000984,
+          -0.000624
+        ],
+        [
+          0.001188,
+          0.001836,
+          0.00216,
+          0.001771,
+          0.001123
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.125,
+        "strength": 0.9
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone, chroma and relative-hue response approximation informed by published stock descriptions and technical references; not derived from measured sensitometry or dye-density curves.",
+    "confidence": "catalog_candidate_pending_visual_validation",
+    "sources": [
+      {
+        "title": "CineStill Film — current color film collection",
+        "url": "https://cinestillfilm.com/collections/cinestill",
+        "use": "50D/400D/800T product descriptions and daylight/tungsten character; not measured LCS response data."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE",
+        "Krea2 / connected VAE"
+      ],
+      "notes": "New catalog candidate. Validate skin, neutrals, saturated reds, yellow-green foliage, cyan/blue skies, shadow separation and highlight roll-off on multiple scenes. The source material informs the stock's broad character only; the numerical LCS response is an authored creative approximation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "cinestill_50d",
+    "film_family": "motion_picture_color_negative",
+    "stock_speed": "ISO 50 daylight",
+    "authoring_intent": "Approximate the stock's published photographic character within the VAE-calibrated LCS coordinate system; not a measured stock reconstruction.",
+    "heritage_status": "current product family",
+    "scope_note": "Color and tonal response only. Film grain, halation, bloom, lens behavior, film borders, chemical artifacts, scan response and stock-specific development effects are not simulated by this descriptor."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

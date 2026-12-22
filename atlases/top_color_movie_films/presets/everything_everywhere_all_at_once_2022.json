@@ -1,0 +1,437 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.everything_everywhere_all_at_once_2022",
+    "name": "Everything Everywhere All at Once (2022)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 32
+  },
+  "description": "A deliberately wide colour gamut of vivid red, violet, cyan and yellow with shifting tonal energy. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "10",
+    "acidic",
+    "acid-color",
+    "high-key",
+    "extreme-chroma",
+    "multiverse",
+    "surreal",
+    "high-saturation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.09339
+        ],
+        [
+          0.2,
+          0.192947
+        ],
+        [
+          0.3,
+          0.296909
+        ],
+        [
+          0.4,
+          0.403514
+        ],
+        [
+          0.5,
+          0.511
+        ],
+        [
+          0.6,
+          0.617606
+        ],
+        [
+          0.7,
+          0.721571
+        ],
+        [
+          0.8,
+          0.821133
+        ],
+        [
+          0.9,
+          0.91453
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.35036
+        ],
+        [
+          0.25,
+          1.43022
+        ],
+        [
+          0.5,
+          1.51734
+        ],
+        [
+          0.75,
+          1.4883
+        ],
+        [
+          1.0,
+          1.36488
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.0044,
+    "global_tint": 0.0198,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.006821,
+          0.006332,
+          0.007068,
+          0.006168,
+          0.00695
+        ],
+        [
+          0.008532,
+          0.009268,
+          0.008368,
+          0.00915,
+          0.008056
+        ],
+        [
+          0.004868,
+          0.003968,
+          0.00475,
+          0.003656,
+          0.004621
+        ],
+        [
+          -0.002632,
+          -0.00185,
+          -0.002944,
+          -0.001979,
+          -0.002468
+        ],
+        [
+          0.00255,
+          0.001456,
+          0.002421,
+          0.001932,
+          0.002668
+        ],
+        [
+          0.008056,
+          0.009021,
+          0.008532,
+          0.009268,
+          0.008368
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.011441,
+          0.010465,
+          0.011935,
+          0.010135,
+          0.0117
+        ],
+        [
+          0.003865,
+          0.005335,
+          0.003535,
+          0.0051,
+          0.002912
+        ],
+        [
+          -0.010065,
+          -0.011865,
+          -0.0103,
+          -0.012488,
+          -0.010559
+        ],
+        [
+          -0.009665,
+          -0.0081,
+          -0.010288,
+          -0.008359,
+          -0.009335
+        ],
+        [
+          0.0117,
+          0.009512,
+          0.011441,
+          0.010465,
+          0.011935
+        ],
+        [
+          0.018312,
+          0.020241,
+          0.019265,
+          0.020735,
+          0.018935
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.262907,
+          1.279928,
+          1.307342,
+          1.287962,
+          1.26732
+        ],
+        [
+          1.217008,
+          1.245192,
+          1.250122,
+          1.25225,
+          1.213711
+        ],
+        [
+          1.315922,
+          1.332402,
+          1.363955,
+          1.340596,
+          1.316367
+        ],
+        [
+          1.275092,
+          1.30912,
+          1.316011,
+          1.318347,
+          1.280148
+        ],
+        [
+          1.22442,
+          1.230651,
+          1.257957,
+          1.244838,
+          1.228252
+        ],
+        [
+          1.351431,
+          1.394687,
+          1.414568,
+          1.411512,
+          1.359132
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.004621,
+          0.004132,
+          0.004868,
+          0.003968,
+          0.00475
+        ],
+        [
+          0.006332,
+          0.007068,
+          0.006168,
+          0.00695,
+          0.005856
+        ],
+        [
+          -0.003932,
+          -0.004832,
+          -0.00405,
+          -0.005144,
+          -0.004179
+        ],
+        [
+          0.003968,
+          0.00475,
+          0.003656,
+          0.004621,
+          0.004132
+        ],
+        [
+          0.00915,
+          0.008056,
+          0.009021,
+          0.008532,
+          0.009268
+        ],
+        [
+          0.003656,
+          0.004621,
+          0.004132,
+          0.004868,
+          0.003968
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.004179,
+          0.004668,
+          0.003932,
+          0.004832,
+          0.00405
+        ],
+        [
+          0.004668,
+          0.003932,
+          0.004832,
+          0.00405,
+          0.005144
+        ],
+        [
+          -0.009268,
+          -0.008368,
+          -0.00915,
+          -0.008056,
+          -0.009021
+        ],
+        [
+          -0.003968,
+          -0.00475,
+          -0.003656,
+          -0.004621,
+          -0.004132
+        ],
+        [
+          0.00405,
+          0.005144,
+          0.004179,
+          0.004668,
+          0.003932
+        ],
+        [
+          0.011744,
+          0.010779,
+          0.011268,
+          0.010532,
+          0.011432
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.18
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2022,
+    "atlas_group": "10 New colour languages 2022–2024",
+    "palette_family": "acidic",
+    "palette_direction": "A deliberately wide colour gamut of vivid red, violet, cyan and yellow with shifting tonal energy.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

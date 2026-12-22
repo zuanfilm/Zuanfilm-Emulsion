@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.when_worlds_collide_1951",
+    "name": "When Worlds Collide (1951)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 147
+  },
+  "description": "Ionic silver, surgical cyan and a small amber warning accent; polished metal against near-black vacuum. An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "origins,-silent-visions-and-scientific-wonders",
+    "1951",
+    "ion_silver",
+    "solarized_separation",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.13208
+        ],
+        [
+          0.2,
+          0.234353
+        ],
+        [
+          0.3,
+          0.330526
+        ],
+        [
+          0.4,
+          0.43733
+        ],
+        [
+          0.5,
+          0.548666
+        ],
+        [
+          0.6,
+          0.654526
+        ],
+        [
+          0.7,
+          0.766404
+        ],
+        [
+          0.8,
+          0.857733
+        ],
+        [
+          0.9,
+          0.939808
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.441267
+        ],
+        [
+          0.25,
+          0.561082
+        ],
+        [
+          0.5,
+          1.528
+        ],
+        [
+          0.75,
+          1.567176
+        ],
+        [
+          1,
+          1.549458
+        ]
+      ],
+      "meaning": "Ionic silver, surgical cyan and a small amber warning accent; polished metal against near-black vacuum."
+    },
+    "global_temperature": -0.104819,
+    "global_tint": 0.005734,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.04295,
+          0.038387,
+          0.035837,
+          0.030689,
+          0.029676
+        ],
+        [
+          0.025717,
+          0.018301,
+          0.012806,
+          0.009468,
+          0.00477
+        ],
+        [
+          -0.00331,
+          -0.007923,
+          -0.009583,
+          -0.015619,
+          -0.020473
+        ],
+        [
+          -0.027055,
+          -0.034717,
+          -0.037139,
+          -0.039829,
+          -0.043859
+        ],
+        [
+          -0.005201,
+          -0.013483,
+          -0.014387,
+          -0.016996,
+          -0.024548
+        ],
+        [
+          0.022002,
+          0.013286,
+          0.010292,
+          0.006291,
+          0.005674
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.004333,
+          0.009902,
+          0.009283,
+          0.012728,
+          0.013931
+        ],
+        [
+          -0.015922,
+          -0.014614,
+          -0.012394,
+          -0.0091,
+          -0.008763
+        ],
+        [
+          -0.009039,
+          -0.00817,
+          -0.007164,
+          -0.002227,
+          0.000267
+        ],
+        [
+          0.012292,
+          0.01332,
+          0.015121,
+          0.020533,
+          0.021021
+        ],
+        [
+          -0.023117,
+          -0.020422,
+          -0.018835,
+          -0.017216,
+          -0.013355
+        ],
+        [
+          0.002689,
+          0.003879,
+          0.008557,
+          0.011171,
+          0.013748
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.764889,
+          0.799091,
+          0.83453,
+          0.861737,
+          0.886856
+        ],
+        [
+          0.729178,
+          0.765694,
+          0.792291,
+          0.824011,
+          0.85921
+        ],
+        [
+          0.765836,
+          0.801991,
+          0.830803,
+          0.863584,
+          0.892813
+        ],
+        [
+          1.141428,
+          1.176602,
+          1.207939,
+          1.233956,
+          1.262119
+        ],
+        [
+          1.244249,
+          1.278435,
+          1.29932,
+          1.3,
+          1.3
+        ],
+        [
+          0.962876,
+          0.98631,
+          1.024593,
+          1.050222,
+          1.076663
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.05131,
+          -0.048317,
+          -0.04302,
+          -0.040045,
+          -0.037516
+        ],
+        [
+          -0.027501,
+          -0.023476,
+          -0.022071,
+          -0.01675,
+          -0.012241
+        ],
+        [
+          -0.019801,
+          -0.01528,
+          -0.014329,
+          -0.006934,
+          -0.003185
+        ],
+        [
+          0.032719,
+          0.037148,
+          0.039866,
+          0.041143,
+          0.04788
+        ],
+        [
+          0.040178,
+          0.043861,
+          0.048167,
+          0.049234,
+          0.055204
+        ],
+        [
+          0.003011,
+          0.006481,
+          0.010729,
+          0.011559,
+          0.014924
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.017959,
+          0.015029,
+          0.010286,
+          0.007585,
+          0.008597
+        ],
+        [
+          0.000754,
+          -0.005697,
+          -0.00787,
+          -0.01009,
+          -0.011992
+        ],
+        [
+          -0.008086,
+          -0.010301,
+          -0.01045,
+          -0.014523,
+          -0.016392
+        ],
+        [
+          0.012903,
+          0.013405,
+          0.007849,
+          0.005204,
+          0.00181
+        ],
+        [
+          0.019972,
+          0.015863,
+          0.017367,
+          0.013649,
+          0.00766
+        ],
+        [
+          0.025661,
+          0.024441,
+          0.019061,
+          0.018038,
+          0.017938
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.03567,
+        "fade_end": 0.215764
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "01 Origins, silent visions and scientific wonders",
+    "release_year": 1951,
+    "palette_family": "ion_silver",
+    "palette_direction": "Ionic silver, surgical cyan and a small amber warning accent; polished metal against near-black vacuum.",
+    "tonal_family": "solarized_separation",
+    "tonal_intent": "An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.030526,
+    "tone_curve_deviation_max": 0.066404,
+    "tone_curve_deviation_span": 0.035878,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

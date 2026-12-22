@@ -1,0 +1,40 @@
+# Maintainer-only engineering records
+Internal/
+tests/
+tools/
+examples/
+.github/
+
+# Repository-only project pitch (linked from README; not needed in the install pack).
+pitch.md
+
+# workflows/ is intentionally published as a user-facing ComfyUI workflow baseline.
+# pyproject.toml [tool.comfy].includes also force-includes this directory.
+
+# Local user data and generated artifacts
+data/cache/
+data/research/
+reports/
+testlog/
+
+# Build and Python caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Development metadata and local migration utilities
+pytest.ini
+MANIFEST.in
+.gitignore
+.comfyignore
+CONTRIBUTING.md
+Dev_context.md
+CHANGELOG.md
+LOCAL_TESTING.md

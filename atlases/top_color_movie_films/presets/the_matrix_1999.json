@@ -1,0 +1,452 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_matrix_1999",
+    "name": "The Matrix (1999)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 81
+  },
+  "description": "A green-tinted simulated world, blue-cool reality cues and strong blacks with controlled chroma. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "04",
+    "green-sodium",
+    "green-cast",
+    "sodium-vapor",
+    "urban",
+    "cyberpunk",
+    "steel"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.082949
+        ],
+        [
+          0.2,
+          0.176503
+        ],
+        [
+          0.3,
+          0.278106
+        ],
+        [
+          0.4,
+          0.385203
+        ],
+        [
+          0.5,
+          0.495236
+        ],
+        [
+          0.6,
+          0.605651
+        ],
+        [
+          0.7,
+          0.713891
+        ],
+        [
+          0.8,
+          0.8174
+        ],
+        [
+          0.9,
+          0.913621
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.919584
+        ],
+        [
+          0.25,
+          0.973968
+        ],
+        [
+          0.5,
+          1.033296
+        ],
+        [
+          0.75,
+          1.01352
+        ],
+        [
+          1.0,
+          0.929472
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.02678,
+    "global_tint": -0.0412,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.002245,
+          -0.002457,
+          -0.001975,
+          -0.001839,
+          -0.002575
+        ],
+        [
+          0.003723,
+          0.004205,
+          0.004341,
+          0.003605,
+          0.003488
+        ],
+        [
+          0.006265,
+          0.006401,
+          0.005665,
+          0.005548,
+          0.005995
+        ],
+        [
+          0.002281,
+          0.001545,
+          0.001428,
+          0.001875,
+          0.001663
+        ],
+        [
+          -0.004635,
+          -0.004752,
+          -0.004305,
+          -0.004517,
+          -0.004035
+        ],
+        [
+          -0.003722,
+          -0.003275,
+          -0.003487,
+          -0.003005,
+          -0.002869
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.002431,
+          -0.002854,
+          -0.001889,
+          -0.001619,
+          -0.003089
+        ],
+        [
+          -0.006974,
+          -0.006009,
+          -0.005739,
+          -0.007209,
+          -0.007445
+        ],
+        [
+          0.010471,
+          0.010741,
+          0.009271,
+          0.009035,
+          0.009929
+        ],
+        [
+          0.006621,
+          0.005151,
+          0.004915,
+          0.005809,
+          0.005386
+        ],
+        [
+          -0.009269,
+          -0.009505,
+          -0.008611,
+          -0.009034,
+          -0.008069
+        ],
+        [
+          -0.007445,
+          -0.006551,
+          -0.006974,
+          -0.006009,
+          -0.005739
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.932165,
+          0.923856,
+          0.924958,
+          0.928745,
+          0.927492
+        ],
+        [
+          1.032727,
+          1.041812,
+          1.046113,
+          1.036054,
+          1.030316
+        ],
+        [
+          1.263468,
+          1.288163,
+          1.298086,
+          1.288022,
+          1.263104
+        ],
+        [
+          1.161988,
+          1.167173,
+          1.177142,
+          1.177254,
+          1.156327
+        ],
+        [
+          0.881348,
+          0.870048,
+          0.867378,
+          0.868545,
+          0.887312
+        ],
+        [
+          0.908055,
+          0.906003,
+          0.897437,
+          0.906006,
+          0.917363
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.002245,
+          -0.002457,
+          -0.001975,
+          -0.001839,
+          -0.002575
+        ],
+        [
+          -0.004517,
+          -0.004035,
+          -0.003899,
+          -0.004635,
+          -0.004752
+        ],
+        [
+          -0.006095,
+          -0.005959,
+          -0.006695,
+          -0.006812,
+          -0.006365
+        ],
+        [
+          0.004341,
+          0.003605,
+          0.003488,
+          0.003935,
+          0.003723
+        ],
+        [
+          0.003605,
+          0.003488,
+          0.003935,
+          0.003723,
+          0.004205
+        ],
+        [
+          -0.000632,
+          -0.000185,
+          -0.000397,
+          8.5e-05,
+          0.000221
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.001875,
+          -0.001663,
+          -0.002145,
+          -0.002281,
+          -0.001545
+        ],
+        [
+          -0.003723,
+          -0.004205,
+          -0.004341,
+          -0.003605,
+          -0.003488
+        ],
+        [
+          -0.008325,
+          -0.008461,
+          -0.007725,
+          -0.007608,
+          -0.008055
+        ],
+        [
+          -0.002281,
+          -0.001545,
+          -0.001428,
+          -0.001875,
+          -0.001663
+        ],
+        [
+          0.002575,
+          0.002692,
+          0.002245,
+          0.002457,
+          0.001975
+        ],
+        [
+          0.004752,
+          0.004305,
+          0.004517,
+          0.004035,
+          0.003899
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.18
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — The Matrix: Welcome to the Machine",
+        "url": "https://theasc.com/article/flashback-the-matrix-cinematography/",
+        "role": "Cinematographer interview describing green filters and green colour timing in simulated-world scenes."
+      },
+      {
+        "title": "ASC — 100 Milestone Films in Cinematography of the 20th Century",
+        "url": "https://theasc.com/news/asc-unveils-list-of-100-milestone-films-in-cinematography-of-the-20th-century/",
+        "role": "Cinematography-selection context; not a ranking of colour grades."
+      },
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1999,
+    "atlas_group": "04 Noir, sci-fi and experiments",
+    "palette_family": "green_sodium",
+    "palette_direction": "A green-tinted simulated world, blue-cool reality cues and strong blacks with controlled chroma.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.anscochrome_5210",
+    "name": "Anscochrome Type 5210",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 60
+  },
+  "description": "Anscochrome Type 5210-inspired historical reversal look with warm red/magenta mids, gently cool shadows and a compact highlight scale.",
+  "tags": [
+    "Historical",
+    "Reversal",
+    "Vintage",
+    "Color"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.016
+        ],
+        [
+          0.03,
+          0.030965
+        ],
+        [
+          0.07,
+          0.053397
+        ],
+        [
+          0.12,
+          0.085748
+        ],
+        [
+          0.18,
+          0.131368
+        ],
+        [
+          0.25,
+          0.194359
+        ],
+        [
+          0.34,
+          0.290164
+        ],
+        [
+          0.42,
+          0.386632
+        ],
+        [
+          0.5,
+          0.489
+        ],
+        [
+          0.58,
+          0.591368
+        ],
+        [
+          0.66,
+          0.687836
+        ],
+        [
+          0.75,
+          0.783641
+        ],
+        [
+          0.83,
+          0.854768
+        ],
+        [
+          0.9,
+          0.90579
+        ],
+        [
+          0.96,
+          0.941701
+        ],
+        [
+          1.0,
+          0.962
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.032304
+        ],
+        [
+          0.03,
+          1.03542
+        ],
+        [
+          0.07,
+          1.040991
+        ],
+        [
+          0.12,
+          1.049792
+        ],
+        [
+          0.18,
+          1.061863
+        ],
+        [
+          0.25,
+          1.075887
+        ],
+        [
+          0.34,
+          1.09065
+        ],
+        [
+          0.42,
+          1.099234
+        ],
+        [
+          0.5,
+          1.103594
+        ],
+        [
+          0.58,
+          1.10436
+        ],
+        [
+          0.66,
+          1.102191
+        ],
+        [
+          0.75,
+          1.096995
+        ],
+        [
+          0.83,
+          1.090612
+        ],
+        [
+          0.9,
+          1.084207
+        ],
+        [
+          0.96,
+          1.078463
+        ],
+        [
+          1.0,
+          1.07464
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.006,
+    "global_tint": 0.009,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.03126,
+          0.02988,
+          0.029,
+          0.02588,
+          0.02326
+        ],
+        [
+          0.0161,
+          0.01398,
+          0.0125,
+          0.01058,
+          0.0093
+        ],
+        [
+          -0.02221,
+          -0.02233,
+          -0.0225,
+          -0.02053,
+          -0.01861
+        ],
+        [
+          -0.02019,
+          -0.02021,
+          -0.0203,
+          -0.01849,
+          -0.01675
+        ],
+        [
+          0.00608,
+          0.00736,
+          0.0083,
+          0.00804,
+          0.00744
+        ],
+        [
+          0.03227,
+          0.03094,
+          0.0301,
+          0.0269,
+          0.02419
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.145,
+          1.16,
+          1.175,
+          1.16,
+          1.16
+        ],
+        [
+          1.035,
+          1.05,
+          1.065,
+          1.05,
+          1.05
+        ],
+        [
+          0.935,
+          0.95,
+          0.965,
+          0.95,
+          0.95
+        ],
+        [
+          0.945,
+          0.96,
+          0.975,
+          0.96,
+          0.96
+        ],
+        [
+          1.035,
+          1.05,
+          1.065,
+          1.05,
+          1.05
+        ],
+        [
+          1.165,
+          1.18,
+          1.195,
+          1.18,
+          1.18
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ],
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ],
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ],
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ],
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ],
+        [
+          0.0029,
+          0.00353,
+          0.00427,
+          0.00308,
+          0.002
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.13,
+        "strength": 0.73
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Anscochrome Type 5210 technical process paper",
+        "url": "https://filmcolors.org/timeline-entry/1437/",
+        "use": "Technical paper supports Anscochrome as an integral color reversal process; response values are authored."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "anscochrome_5210",
+    "film_family": "color_reversal",
+    "stock_speed": "ASA 100 · historical daylight reversal",
+    "authoring_intent": "Add a separate historical reversal color identity with warm magenta-red character and softer vintage tonal behavior.",
+    "scope_note": "Historical Anscochrome formulations and processes varied. This is a broad Type 5210-inspired color response, not a chemical or measured stock reconstruction.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation"
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_grand_budapest_hotel_2014",
+    "name": "The Grand Budapest Hotel (2014)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 74
+  },
+  "description": "Dusty rose, mauve, lavender, mint and cream with crisp, carefully staged colour separation. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "07",
+    "pastel-storybook",
+    "pastel",
+    "storybook",
+    "soft-contrast",
+    "pink"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.102938
+        ],
+        [
+          0.2,
+          0.206067
+        ],
+        [
+          0.3,
+          0.309072
+        ],
+        [
+          0.4,
+          0.411635
+        ],
+        [
+          0.5,
+          0.51344
+        ],
+        [
+          0.6,
+          0.61417
+        ],
+        [
+          0.7,
+          0.713507
+        ],
+        [
+          0.8,
+          0.811136
+        ],
+        [
+          0.9,
+          0.906739
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.062432
+        ],
+        [
+          0.25,
+          1.125264
+        ],
+        [
+          0.5,
+          1.193808
+        ],
+        [
+          0.75,
+          1.17096
+        ],
+        [
+          1.0,
+          1.073856
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.028,
+    "global_tint": 0.00224,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.014078,
+          0.014131,
+          0.013114,
+          0.013072,
+          0.013831
+        ],
+        [
+          0.009651,
+          0.008634,
+          0.008592,
+          0.009351,
+          0.008686
+        ],
+        [
+          0.004154,
+          0.004112,
+          0.004871,
+          0.004206,
+          0.005118
+        ],
+        [
+          -0.000368,
+          0.000391,
+          -0.000274,
+          0.000638,
+          0.000691
+        ],
+        [
+          -0.001849,
+          -0.002514,
+          -0.001602,
+          -0.001549,
+          -0.002566
+        ],
+        [
+          0.001966,
+          0.002878,
+          0.002931,
+          0.001914,
+          0.001872
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.003516,
+          0.003622,
+          0.001587,
+          0.001505,
+          0.003022
+        ],
+        [
+          -0.000858,
+          -0.002893,
+          -0.002975,
+          -0.001458,
+          -0.002787
+        ],
+        [
+          -0.005133,
+          -0.005215,
+          -0.003698,
+          -0.005027,
+          -0.003204
+        ],
+        [
+          0.003745,
+          0.005262,
+          0.003933,
+          0.005756,
+          0.005862
+        ],
+        [
+          0.007502,
+          0.006173,
+          0.007996,
+          0.008102,
+          0.006067
+        ],
+        [
+          0.006173,
+          0.007996,
+          0.008102,
+          0.006067,
+          0.005985
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.089195,
+          1.096998,
+          1.09061,
+          1.087428,
+          1.087126
+        ],
+        [
+          1.100022,
+          1.095874,
+          1.101932,
+          1.108014,
+          1.089454
+        ],
+        [
+          1.067426,
+          1.073204,
+          1.087406,
+          1.077078,
+          1.079787
+        ],
+        [
+          1.077124,
+          1.093398,
+          1.091246,
+          1.099499,
+          1.090726
+        ],
+        [
+          1.13719,
+          1.140862,
+          1.161267,
+          1.157534,
+          1.130034
+        ],
+        [
+          1.098638,
+          1.118539,
+          1.126454,
+          1.110882,
+          1.098628
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.007358,
+          0.007411,
+          0.006394,
+          0.006352,
+          0.007111
+        ],
+        [
+          0.007411,
+          0.006394,
+          0.006352,
+          0.007111,
+          0.006446
+        ],
+        [
+          -0.002566,
+          -0.002608,
+          -0.001849,
+          -0.002514,
+          -0.001602
+        ],
+        [
+          -0.004848,
+          -0.004089,
+          -0.004754,
+          -0.003842,
+          -0.003789
+        ],
+        [
+          -0.004089,
+          -0.004754,
+          -0.003842,
+          -0.003789,
+          -0.004806
+        ],
+        [
+          0.001966,
+          0.002878,
+          0.002931,
+          0.001914,
+          0.001872
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.001602,
+          0.001549,
+          0.002566,
+          0.002608,
+          0.001849
+        ],
+        [
+          0.001549,
+          0.002566,
+          0.002608,
+          0.001849,
+          0.002514
+        ],
+        [
+          -0.003034,
+          -0.002992,
+          -0.003751,
+          -0.003086,
+          -0.003998
+        ],
+        [
+          -0.001872,
+          -0.002631,
+          -0.001966,
+          -0.002878,
+          -0.002931
+        ],
+        [
+          0.002969,
+          0.003634,
+          0.002722,
+          0.002669,
+          0.003686
+        ],
+        [
+          0.005874,
+          0.004962,
+          0.004909,
+          0.005926,
+          0.005968
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "Sherwin-Williams STIR — Lights, Camera, Color with Wes Anderson’s Colorist",
+        "url": "https://www.sherwin-williams.com/architects-specifiers-designers/inspiration/color-conversation/SW-ART-STIR-WES-ANDERSON",
+        "role": "Colorist discussion of the film’s palette and narrative colour shifts."
+      },
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2014,
+    "atlas_group": "07 2010s auteur palettes I",
+    "palette_family": "pastel_storybook",
+    "palette_direction": "Dusty rose, mauve, lavender, mint and cream with crisp, carefully staged colour separation.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

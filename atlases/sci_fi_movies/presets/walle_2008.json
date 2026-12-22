@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.walle_2008",
+    "name": "WALL·E (2008)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 146
+  },
+  "description": "Dusty Mars ochre, iron oxide and pale solar yellow, balanced by cold atmospheric blue and mineral grey. A concentrated midtone response with a firm toe and clear upper-mid separation. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "animation-and-global-speculative-cinema",
+    "2008",
+    "desert_ion",
+    "steel_midrange",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.052674
+        ],
+        [
+          0.2,
+          0.138626
+        ],
+        [
+          0.3,
+          0.254303
+        ],
+        [
+          0.4,
+          0.406122
+        ],
+        [
+          0.5,
+          0.565535
+        ],
+        [
+          0.6,
+          0.707129
+        ],
+        [
+          0.7,
+          0.822339
+        ],
+        [
+          0.8,
+          0.905185
+        ],
+        [
+          0.9,
+          0.957422
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A concentrated midtone response with a firm toe and clear upper-mid separation."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.004667
+        ],
+        [
+          0.25,
+          1.290281
+        ],
+        [
+          0.5,
+          1.563278
+        ],
+        [
+          0.75,
+          1.288997
+        ],
+        [
+          1,
+          1.004374
+        ]
+      ],
+      "meaning": "Dusty Mars ochre, iron oxide and pale solar yellow, balanced by cold atmospheric blue and mineral grey."
+    },
+    "global_temperature": 0.102729,
+    "global_tint": -0.004983,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.047789,
+          0.04062,
+          0.038897,
+          0.033702,
+          0.029902
+        ],
+        [
+          0.042269,
+          0.039544,
+          0.034497,
+          0.030098,
+          0.02972
+        ],
+        [
+          0.019064,
+          0.014023,
+          0.008263,
+          0.004664,
+          0.001715
+        ],
+        [
+          -0.018849,
+          -0.021991,
+          -0.025841,
+          -0.028859,
+          -0.034392
+        ],
+        [
+          -0.020492,
+          -0.025436,
+          -0.030713,
+          -0.034122,
+          -0.037796
+        ],
+        [
+          0.002215,
+          -0.00478,
+          -0.003872,
+          -0.011366,
+          -0.012722
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.011334,
+          0.012771,
+          0.015713,
+          0.019048,
+          0.020947
+        ],
+        [
+          0.007073,
+          0.008212,
+          0.012575,
+          0.011538,
+          0.015889
+        ],
+        [
+          -0.021085,
+          -0.016715,
+          -0.016703,
+          -0.010847,
+          -0.009788
+        ],
+        [
+          -0.026818,
+          -0.023232,
+          -0.021661,
+          -0.017354,
+          -0.015995
+        ],
+        [
+          -0.016107,
+          -0.01515,
+          -0.011392,
+          -0.011037,
+          -0.008985
+        ],
+        [
+          0.00139,
+          0.005342,
+          0.005191,
+          0.008395,
+          0.010321
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.075461,
+          1.108914,
+          1.129388,
+          1.168181,
+          1.192299
+        ],
+        [
+          1.222677,
+          1.246991,
+          1.283111,
+          1.3,
+          1.3
+        ],
+        [
+          0.866342,
+          0.904637,
+          0.925807,
+          0.958681,
+          0.989798
+        ],
+        [
+          0.718899,
+          0.744684,
+          0.767601,
+          0.805499,
+          0.828434
+        ],
+        [
+          0.77267,
+          0.806099,
+          0.826443,
+          0.865641,
+          0.890843
+        ],
+        [
+          0.839134,
+          0.87224,
+          0.906613,
+          0.935194,
+          0.961941
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.036784,
+          0.04094,
+          0.040054,
+          0.047167,
+          0.050666
+        ],
+        [
+          0.026197,
+          0.031266,
+          0.033179,
+          0.036034,
+          0.039255
+        ],
+        [
+          -0.003404,
+          -0.000295,
+          0.001432,
+          0.007127,
+          0.011206
+        ],
+        [
+          -0.044123,
+          -0.040642,
+          -0.034935,
+          -0.031702,
+          -0.026932
+        ],
+        [
+          -0.03639,
+          -0.031621,
+          -0.027595,
+          -0.023731,
+          -0.021239
+        ],
+        [
+          -0.021248,
+          -0.015953,
+          -0.012384,
+          -0.007041,
+          -0.005434
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.020964,
+          0.014952,
+          0.013993,
+          0.014714,
+          0.009658
+        ],
+        [
+          0.026713,
+          0.02654,
+          0.021925,
+          0.021718,
+          0.018454
+        ],
+        [
+          -0.002366,
+          -0.00484,
+          -0.007748,
+          -0.010885,
+          -0.012697
+        ],
+        [
+          -0.024123,
+          -0.02605,
+          -0.027915,
+          -0.032179,
+          -0.032692
+        ],
+        [
+          -0.013883,
+          -0.017964,
+          -0.015981,
+          -0.020657,
+          -0.02203
+        ],
+        [
+          0.010514,
+          0.010063,
+          0.00555,
+          0.003235,
+          0.000636
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.024206,
+        "fade_end": 0.14576
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "10 Animation and global speculative cinema",
+    "release_year": 2008,
+    "palette_family": "desert_ion",
+    "palette_direction": "Dusty Mars ochre, iron oxide and pale solar yellow, balanced by cold atmospheric blue and mineral grey.",
+    "tonal_family": "steel_midrange",
+    "tonal_intent": "A concentrated midtone response with a firm toe and clear upper-mid separation.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.061374,
+    "tone_curve_deviation_max": 0.122339,
+    "tone_curve_deviation_span": 0.183713,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

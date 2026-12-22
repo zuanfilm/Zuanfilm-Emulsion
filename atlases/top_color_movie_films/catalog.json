@@ -1,0 +1,902 @@
+[
+  {
+    "label": "001 · 2046 (2004)",
+    "id": "cinema.2046_2004",
+    "file": "2046_2004.json",
+    "name": "2046 (2004)",
+    "year": 2004,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Deep red, amber, magenta neon and teal shadows in a hazy, futuristic romantic palette."
+  },
+  {
+    "label": "002 · 300 (2006)",
+    "id": "cinema.300_2006",
+    "file": "300_2006.json",
+    "name": "300 (2006)",
+    "year": 2006,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Bronze skin, burnt amber, reduced chroma and steel-blue shadow with graphic contrast."
+  },
+  {
+    "label": "003 · A Matter of Life and Death (1946)",
+    "id": "cinema.a_matter_of_life_and_death_1946",
+    "file": "a_matter_of_life_and_death_1946.json",
+    "name": "A Matter of Life and Death (1946)",
+    "year": 1946,
+    "group": "01 Classic colour systems",
+    "description": "Luminous, poised colour with rich but controlled primaries, set against a separate monochrome visual world."
+  },
+  {
+    "label": "004 · Aftersun (2022)",
+    "id": "cinema.aftersun_2022",
+    "file": "aftersun_2022.json",
+    "name": "Aftersun (2022)",
+    "year": 2022,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Sun-faded pastel, warm analogue beige and pale cyan with soft, remembered-home-video tonality."
+  },
+  {
+    "label": "005 · Amélie (2001)",
+    "id": "cinema.am_lie_2001",
+    "file": "am_lie_2001.json",
+    "name": "Amélie (2001)",
+    "year": 2001,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Warm amber, moss green and saturated reds with a gentle golden glow and soft shadow colour."
+  },
+  {
+    "label": "006 · Apocalypse Now (1979)",
+    "id": "cinema.apocalypse_now_1979",
+    "file": "apocalypse_now_1979.json",
+    "name": "Apocalypse Now (1979)",
+    "year": 1979,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Sickly jungle greens, bronze skin, smoky amber and deep shadow with unstable warm-cool tension."
+  },
+  {
+    "label": "007 · Arrival (2016)",
+    "id": "cinema.arrival_2016",
+    "file": "arrival_2016.json",
+    "name": "Arrival (2016)",
+    "year": 2016,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Mist-grey, muted blue and soft amber with low chroma and atmospheric tonal continuity."
+  },
+  {
+    "label": "008 · Asteroid City (2023)",
+    "id": "cinema.asteroid_city_2023",
+    "file": "asteroid_city_2023.json",
+    "name": "Asteroid City (2023)",
+    "year": 2023,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Dusty peach, pastel teal, mustard and lavender in a sun-bleached, stage-like palette."
+  },
+  {
+    "label": "009 · Avatar (2009)",
+    "id": "cinema.avatar_2009",
+    "file": "avatar_2009.json",
+    "name": "Avatar (2009)",
+    "year": 2009,
+    "group": "07 2010s auteur palettes I",
+    "description": "Bioluminescent cyan and cobalt, violet night colour and warm organic accents."
+  },
+  {
+    "label": "010 · Barbie (2023)",
+    "id": "cinema.barbie_2023",
+    "file": "barbie_2023.json",
+    "name": "Barbie (2023)",
+    "year": 2023,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Hot pink, bubblegum, lavender and cyan with bright, polished, high-chroma colour separation."
+  },
+  {
+    "label": "011 · Barry Lyndon (1975)",
+    "id": "cinema.barry_lyndon_1975",
+    "file": "barry_lyndon_1975.json",
+    "name": "Barry Lyndon (1975)",
+    "year": 1975,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Candlelit amber, muted greens and deep brown shadows with delicate highlights and painterly restraint."
+  },
+  {
+    "label": "012 · Being John Malkovich (1999)",
+    "id": "cinema.being_john_malkovich_1999",
+    "file": "being_john_malkovich_1999.json",
+    "name": "Being John Malkovich (1999)",
+    "year": 1999,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Muted olive, khaki and tobacco tones with a slightly cool, offbeat interior atmosphere."
+  },
+  {
+    "label": "013 · Black Narcissus (1947)",
+    "id": "cinema.black_narcissus_1947",
+    "file": "black_narcissus_1947.json",
+    "name": "Black Narcissus (1947)",
+    "year": 1947,
+    "group": "01 Classic colour systems",
+    "description": "Saturated reds, violets and deep greens with luminous studio colour and dramatic tonal separation."
+  },
+  {
+    "label": "014 · Blade Runner (1982)",
+    "id": "cinema.blade_runner_1982",
+    "file": "blade_runner_1982.json",
+    "name": "Blade Runner (1982)",
+    "year": 1982,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Rainy neon-noir colour: cyan-blue shadows, magenta signage, amber haze and deep urban blacks."
+  },
+  {
+    "label": "015 · Blade Runner 2049 (2017)",
+    "id": "cinema.blade_runner_2049_2017",
+    "file": "blade_runner_2049_2017.json",
+    "name": "Blade Runner 2049 (2017)",
+    "year": 2017,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Amber-orange haze, cold grey-blue city shadows and pale yellow atmosphere with controlled density."
+  },
+  {
+    "label": "016 · Blue Velvet (1986)",
+    "id": "cinema.blue_velvet_1986",
+    "file": "blue_velvet_1986.json",
+    "name": "Blue Velvet (1986)",
+    "year": 1986,
+    "group": "03 European and urban colour design",
+    "description": "Velvet cobalt, saturated crimson and dense garden greens with unsettling, high-contrast tonal depth."
+  },
+  {
+    "label": "017 · Burning (2018)",
+    "id": "cinema.burning_2018",
+    "file": "burning_2018.json",
+    "name": "Burning (2018)",
+    "year": 2018,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Quiet natural greens, dusty golden dusk and muted cool shadows with contemplative restraint."
+  },
+  {
+    "label": "018 · Call Me by Your Name (2017)",
+    "id": "cinema.call_me_by_your_name_2017",
+    "file": "call_me_by_your_name_2017.json",
+    "name": "Call Me by Your Name (2017)",
+    "year": 2017,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Sun-warmed amber, rich foliage green and muted sky blue with relaxed, natural contrast."
+  },
+  {
+    "label": "019 · Chungking Express (1994)",
+    "id": "cinema.chungking_express_1994",
+    "file": "chungking_express_1994.json",
+    "name": "Chungking Express (1994)",
+    "year": 1994,
+    "group": "03 European and urban colour design",
+    "description": "Fluorescent green, tungsten amber and urban cyan with loose, expressive colour separation."
+  },
+  {
+    "label": "020 · City of God (2002)",
+    "id": "cinema.city_of_god_2002",
+    "file": "city_of_god_2002.json",
+    "name": "City of God (2002)",
+    "year": 2002,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Sun-struck yellow, warm skin, saturated red and dense urban green with energetic contrast."
+  },
+  {
+    "label": "021 · Crouching Tiger, Hidden Dragon (2000)",
+    "id": "cinema.crouching_tiger_hidden_dragon_2000",
+    "file": "crouching_tiger_hidden_dragon_2000.json",
+    "name": "Crouching Tiger, Hidden Dragon (2000)",
+    "year": 2000,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Jade greens, misty whites, autumn gold and restrained blue with graceful tonal separation."
+  },
+  {
+    "label": "022 · Days of Heaven (1978)",
+    "id": "cinema.days_of_heaven_1978",
+    "file": "days_of_heaven_1978.json",
+    "name": "Days of Heaven (1978)",
+    "year": 1978,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Magic-hour amber, pale sky, wheat gold and soft green with luminous, low-contrast transitions."
+  },
+  {
+    "label": "023 · Decision to Leave (2022)",
+    "id": "cinema.decision_to_leave_2022",
+    "file": "decision_to_leave_2022.json",
+    "name": "Decision to Leave (2022)",
+    "year": 2022,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Cool green-blue, muted magenta and polished low-key shadows with controlled skin warmth."
+  },
+  {
+    "label": "024 · Devdas (2002)",
+    "id": "cinema.devdas_2002",
+    "file": "devdas_2002.json",
+    "name": "Devdas (2002)",
+    "year": 2002,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Lavish ruby, gold, emerald and sapphire colour with rich fabric hues and warm interior light."
+  },
+  {
+    "label": "025 · Dick Tracy (1990)",
+    "id": "cinema.dick_tracy_1990",
+    "file": "dick_tracy_1990.json",
+    "name": "Dick Tracy (1990)",
+    "year": 1990,
+    "group": "03 European and urban colour design",
+    "description": "Comic-book primaries, flat bold colour zones and controlled black separation in a highly stylized world."
+  },
+  {
+    "label": "026 · Do the Right Thing (1989)",
+    "id": "cinema.do_the_right_thing_1989",
+    "file": "do_the_right_thing_1989.json",
+    "name": "Do the Right Thing (1989)",
+    "year": 1989,
+    "group": "03 European and urban colour design",
+    "description": "Oppressive summer colour with hot reds, yellows and oranges offset by vivid blue and green accents."
+  },
+  {
+    "label": "027 · Drive (2011)",
+    "id": "cinema.drive_2011",
+    "file": "drive_2011.json",
+    "name": "Drive (2011)",
+    "year": 2011,
+    "group": "07 2010s auteur palettes I",
+    "description": "Nighttime magenta, cobalt blue and amber streetlight with clean neon separation and deep blacks."
+  },
+  {
+    "label": "028 · Dune (2021)",
+    "id": "cinema.dune_2021",
+    "file": "dune_2021.json",
+    "name": "Dune (2021)",
+    "year": 2021,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Sand, bone-white highlights, bronze skin and faint cool-blue shadow with restrained saturation."
+  },
+  {
+    "label": "029 · Dune: Part Two (2024)",
+    "id": "cinema.dune_part_two_2024",
+    "file": "dune_part_two_2024.json",
+    "name": "Dune: Part Two (2024)",
+    "year": 2024,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Pale sand, ash-white highlights, cool blue-grey shade and restrained, sculptural colour."
+  },
+  {
+    "label": "030 · Edward Scissorhands (1990)",
+    "id": "cinema.edward_scissorhands_1990",
+    "file": "edward_scissorhands_1990.json",
+    "name": "Edward Scissorhands (1990)",
+    "year": 1990,
+    "group": "03 European and urban colour design",
+    "description": "Cool blue-greys and lavender shadows contrasted with pastel suburbia and muted warm skin."
+  },
+  {
+    "label": "031 · Enter the Void (2009)",
+    "id": "cinema.enter_the_void_2009",
+    "file": "enter_the_void_2009.json",
+    "name": "Enter the Void (2009)",
+    "year": 2009,
+    "group": "07 2010s auteur palettes I",
+    "description": "Ultraviolet magenta, electric cyan, acid green and deep black in an immersive neon palette."
+  },
+  {
+    "label": "032 · Everything Everywhere All at Once (2022)",
+    "id": "cinema.everything_everywhere_all_at_once_2022",
+    "file": "everything_everywhere_all_at_once_2022.json",
+    "name": "Everything Everywhere All at Once (2022)",
+    "year": 2022,
+    "group": "10 New colour languages 2022–2024",
+    "description": "A deliberately wide colour gamut of vivid red, violet, cyan and yellow with shifting tonal energy."
+  },
+  {
+    "label": "033 · Fallen Angels (1995)",
+    "id": "cinema.fallen_angels_1995",
+    "file": "fallen_angels_1995.json",
+    "name": "Fallen Angels (1995)",
+    "year": 1995,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Sodium yellow, magenta neon and cyan-green night colour with dense blacks and expressive contrast."
+  },
+  {
+    "label": "034 · Ghost in the Shell (1995)",
+    "id": "cinema.ghost_in_the_shell_1995",
+    "file": "ghost_in_the_shell_1995.json",
+    "name": "Ghost in the Shell (1995)",
+    "year": 1995,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Rain-soaked cyan, teal and muted magenta signs in a cool, reflective urban palette."
+  },
+  {
+    "label": "035 · Gone with the Wind (1939)",
+    "id": "cinema.gone_with_the_wind_1939",
+    "file": "gone_with_the_wind_1939.json",
+    "name": "Gone with the Wind (1939)",
+    "year": 1939,
+    "group": "01 Classic colour systems",
+    "description": "Warm flesh and amber interiors balanced against deep greens, crimson accents and smoky highlights."
+  },
+  {
+    "label": "036 · Her (2013)",
+    "id": "cinema.her_2013",
+    "file": "her_2013.json",
+    "name": "Her (2013)",
+    "year": 2013,
+    "group": "07 2010s auteur palettes I",
+    "description": "Coral red, dusty peach, warm cream and muted blue with lifted shadows and soft contrast."
+  },
+  {
+    "label": "037 · Hero (2002)",
+    "id": "cinema.hero_2002",
+    "file": "hero_2002.json",
+    "name": "Hero (2002)",
+    "year": 2002,
+    "group": "05 Early-2000s color storytelling",
+    "description": "A narrative colour-block interpretation built around red, blue, white, green and golden-yellow chapters."
+  },
+  {
+    "label": "038 · In the Mood for Love (2000)",
+    "id": "cinema.in_the_mood_for_love_2000",
+    "file": "in_the_mood_for_love_2000.json",
+    "name": "In the Mood for Love (2000)",
+    "year": 2000,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Dense tungsten reds, jade-green walls, warm amber skin and dark, carefully contained shadows."
+  },
+  {
+    "label": "039 · La La Land (2016)",
+    "id": "cinema.la_la_land_2016",
+    "file": "la_la_land_2016.json",
+    "name": "La La Land (2016)",
+    "year": 2016,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Vivid blue twilight, magenta, yellow and red with theatrical colour inspired by classic musicals."
+  },
+  {
+    "label": "040 · Lawrence of Arabia (1962)",
+    "id": "cinema.lawrence_of_arabia_1962",
+    "file": "lawrence_of_arabia_1962.json",
+    "name": "Lawrence of Arabia (1962)",
+    "year": 1962,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Vast desert golds and sun-bleached ochres against deep blue skies and restrained shadow colour."
+  },
+  {
+    "label": "041 · Mad Max: Fury Road (2015)",
+    "id": "cinema.mad_max_fury_road_2015",
+    "file": "mad_max_fury_road_2015.json",
+    "name": "Mad Max: Fury Road (2015)",
+    "year": 2015,
+    "group": "07 2010s auteur palettes I",
+    "description": "Burnt orange desert against cyan-blue sky, dark blue night and emphatic complementary contrast."
+  },
+  {
+    "label": "042 · Minority Report (2002)",
+    "id": "cinema.minority_report_2002",
+    "file": "minority_report_2002.json",
+    "name": "Minority Report (2002)",
+    "year": 2002,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Clinical blue-grey, cool silver and muted green with a restrained, high-tech tonal curve."
+  },
+  {
+    "label": "043 · Moonlight (2016)",
+    "id": "cinema.moonlight_2016",
+    "file": "moonlight_2016.json",
+    "name": "Moonlight (2016)",
+    "year": 2016,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Cyan-blue atmosphere, rich and warm skin, emerald undertones and gently lifted shadow separation."
+  },
+  {
+    "label": "044 · Moulin Rouge (1952)",
+    "id": "cinema.moulin_rouge_1952",
+    "file": "moulin_rouge_1952.json",
+    "name": "Moulin Rouge (1952)",
+    "year": 1952,
+    "group": "01 Classic colour systems",
+    "description": "Painterly vermilion, tobacco brown, warm ochre and softened teal inspired by post-impressionist colour."
+  },
+  {
+    "label": "045 · Moulin Rouge! (2001)",
+    "id": "cinema.moulin_rouge_2001",
+    "file": "moulin_rouge_2001.json",
+    "name": "Moulin Rouge! (2001)",
+    "year": 2001,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Ruby red, theatrical gold, emerald and electric cyan in a high-energy cabaret palette."
+  },
+  {
+    "label": "046 · No Country for Old Men (2007)",
+    "id": "cinema.no_country_for_old_men_2007",
+    "file": "no_country_for_old_men_2007.json",
+    "name": "No Country for Old Men (2007)",
+    "year": 2007,
+    "group": "07 2010s auteur palettes I",
+    "description": "Sun-bleached tan, restrained olive and neutral grey with dry highlights and understated colour."
+  },
+  {
+    "label": "047 · O Brother, Where Art Thou? (2000)",
+    "id": "cinema.o_brother_where_art_thou_2000",
+    "file": "o_brother_where_art_thou_2000.json",
+    "name": "O Brother, Where Art Thou? (2000)",
+    "year": 2000,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Dry browns, dusty yellow-green and sun-bleached sepia with restrained chroma and warm mids."
+  },
+  {
+    "label": "048 · Only God Forgives (2013)",
+    "id": "cinema.only_god_forgives_2013",
+    "file": "only_god_forgives_2013.json",
+    "name": "Only God Forgives (2013)",
+    "year": 2013,
+    "group": "07 2010s auteur palettes I",
+    "description": "Blood red, magenta and cyan-green in a low-key, stylized nocturnal palette."
+  },
+  {
+    "label": "049 · Pan's Labyrinth (2006)",
+    "id": "cinema.pans_labyrinth_2006",
+    "file": "pans_labyrinth_2006.json",
+    "name": "Pan's Labyrinth (2006)",
+    "year": 2006,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Cold blue-green shadows opposed by warm amber candlelight and muted earth tones."
+  },
+  {
+    "label": "050 · Parasite (2019)",
+    "id": "cinema.parasite_2019",
+    "file": "parasite_2019.json",
+    "name": "Parasite (2019)",
+    "year": 2019,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Restrained olive-green exteriors, warm interior tungsten and cool blue-grey shadow separation."
+  },
+  {
+    "label": "051 · Pleasantville (1998)",
+    "id": "cinema.pleasantville_1998",
+    "file": "pleasantville_1998.json",
+    "name": "Pleasantville (1998)",
+    "year": 1998,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "A monochrome foundation with restrained colour emergence, clean primaries and clear tonal separation."
+  },
+  {
+    "label": "052 · Poor Things (2023)",
+    "id": "cinema.poor_things_2023",
+    "file": "poor_things_2023.json",
+    "name": "Poor Things (2023)",
+    "year": 2023,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Surreal pastel teal, blush pink, butter yellow and luminous cream with heightened colour contrast."
+  },
+  {
+    "label": "053 · Portrait of a Lady on Fire (2019)",
+    "id": "cinema.portrait_of_a_lady_on_fire_2019",
+    "file": "portrait_of_a_lady_on_fire_2019.json",
+    "name": "Portrait of a Lady on Fire (2019)",
+    "year": 2019,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Candlelit amber, muted red, sea blue and natural skin with gentle, painterly separation."
+  },
+  {
+    "label": "054 · Raise the Red Lantern (1991)",
+    "id": "cinema.raise_the_red_lantern_1991",
+    "file": "raise_the_red_lantern_1991.json",
+    "name": "Raise the Red Lantern (1991)",
+    "year": 1991,
+    "group": "03 European and urban colour design",
+    "description": "Deep crimson lantern light, lacquered red, warm amber and dark green-black interiors."
+  },
+  {
+    "label": "055 · Ran (1985)",
+    "id": "cinema.ran_1985",
+    "file": "ran_1985.json",
+    "name": "Ran (1985)",
+    "year": 1985,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Vast, deliberate fields of red, yellow and blue costume colour against muted landscapes and grey atmosphere."
+  },
+  {
+    "label": "056 · Roma (2018)",
+    "id": "cinema.roma_2018",
+    "file": "roma_2018.json",
+    "name": "Roma (2018)",
+    "year": 2018,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Naturalistic digital monochrome with silvery highlights, rich greys and open shadow detail."
+  },
+  {
+    "label": "057 · RRR (2022)",
+    "id": "cinema.rrr_2022",
+    "file": "rrr_2022.json",
+    "name": "RRR (2022)",
+    "year": 2022,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Vivid red, gold, cobalt and lush green with muscular contrast and expressive warm-cool separation."
+  },
+  {
+    "label": "058 · Se7en (1995)",
+    "id": "cinema.se7en_1995",
+    "file": "se7en_1995.json",
+    "name": "Se7en (1995)",
+    "year": 1995,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Sickly olive-yellow, dirty amber and cold fluorescent blue with reduced chroma and hard shadow density."
+  },
+  {
+    "label": "059 · Sin City (2005)",
+    "id": "cinema.sin_city_2005",
+    "file": "sin_city_2005.json",
+    "name": "Sin City (2005)",
+    "year": 2005,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Graphic silver monochrome with near-black shadows and a restrained channel for isolated colour accents."
+  },
+  {
+    "label": "060 · Slumdog Millionaire (2008)",
+    "id": "cinema.slumdog_millionaire_2008",
+    "file": "slumdog_millionaire_2008.json",
+    "name": "Slumdog Millionaire (2008)",
+    "year": 2008,
+    "group": "07 2010s auteur palettes I",
+    "description": "Vivid warm city colour, turmeric yellow, saturated green and bright cyan with energetic density."
+  },
+  {
+    "label": "061 · Suspiria (1977)",
+    "id": "cinema.suspiria_1977",
+    "file": "suspiria_1977.json",
+    "name": "Suspiria (1977)",
+    "year": 1977,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Aggressive red, electric blue and acidic yellow-green in a deliberately unreal colour environment."
+  },
+  {
+    "label": "062 · Suspiria (2018)",
+    "id": "cinema.suspiria_2018",
+    "file": "suspiria_2018.json",
+    "name": "Suspiria (2018)",
+    "year": 2018,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Muted earth and bruised green interrupted by controlled crimson, with subdued, unsettling colour."
+  },
+  {
+    "label": "063 · The Adventures of Robin Hood (1938)",
+    "id": "cinema.the_adventures_of_robin_hood_1938",
+    "file": "the_adventures_of_robin_hood_1938.json",
+    "name": "The Adventures of Robin Hood (1938)",
+    "year": 1938,
+    "group": "01 Classic colour systems",
+    "description": "Emerald foliage, heraldic crimson and golden storybook highlights in a lavish early three-strip colour idiom."
+  },
+  {
+    "label": "064 · The Assassination of Jesse James by the Coward Robert Ford (2007)",
+    "id": "cinema.the_assassination_of_jesse_james_by_the_coward_robert_ford_2007",
+    "file": "the_assassination_of_jesse_james_by_the_coward_robert_ford_2007.json",
+    "name": "The Assassination of Jesse James by the Coward Robert Ford (2007)",
+    "year": 2007,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Soft tobacco, antique gold and muted brown with delicate highlights and a subdued photographic atmosphere."
+  },
+  {
+    "label": "065 · The Batman (2022)",
+    "id": "cinema.the_batman_2022",
+    "file": "the_batman_2022.json",
+    "name": "The Batman (2022)",
+    "year": 2022,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Cold blue-black rain, smoke-grey city tones and isolated orange firelight with heavy contrast."
+  },
+  {
+    "label": "066 · The Conformist (1970)",
+    "id": "cinema.the_conformist_1970",
+    "file": "the_conformist_1970.json",
+    "name": "The Conformist (1970)",
+    "year": 1970,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Architectural coolness, muted stone, winter blue and deliberate pockets of warm interior colour."
+  },
+  {
+    "label": "067 · The Cook, the Thief, His Wife & Her Lover (1989)",
+    "id": "cinema.the_cook_the_thief_his_wife_and_her_lover_1989",
+    "file": "the_cook_the_thief_his_wife_and_her_lover_1989.json",
+    "name": "The Cook, the Thief, His Wife & Her Lover (1989)",
+    "year": 1989,
+    "group": "03 European and urban colour design",
+    "description": "Baroque blood-red, emerald, cobalt and amber spaces with deliberate colour changes between environments."
+  },
+  {
+    "label": "068 · The Double Life of Véronique (1991)",
+    "id": "cinema.the_double_life_of_v_ronique_1991",
+    "file": "the_double_life_of_v_ronique_1991.json",
+    "name": "The Double Life of Véronique (1991)",
+    "year": 1991,
+    "group": "03 European and urban colour design",
+    "description": "Soft golden-green atmosphere, translucent amber highlights and delicate red warmth with gentle contrast."
+  },
+  {
+    "label": "069 · The Fall (2006)",
+    "id": "cinema.the_fall_2006",
+    "file": "the_fall_2006.json",
+    "name": "The Fall (2006)",
+    "year": 2006,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Vivid cobalt, ruby, saffron and turquoise with bold location colour and fantasy-like separation."
+  },
+  {
+    "label": "070 · The Favourite (2018)",
+    "id": "cinema.the_favourite_2018",
+    "file": "the_favourite_2018.json",
+    "name": "The Favourite (2018)",
+    "year": 2018,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Cool olive, grey-blue and smoky brown with candlelit warmth and restrained saturation."
+  },
+  {
+    "label": "071 · The Florida Project (2017)",
+    "id": "cinema.the_florida_project_2017",
+    "file": "the_florida_project_2017.json",
+    "name": "The Florida Project (2017)",
+    "year": 2017,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Sunlit pastel pink, turquoise, lavender and warm concrete with bright, open colour."
+  },
+  {
+    "label": "072 · The Fountain (2006)",
+    "id": "cinema.the_fountain_2006",
+    "file": "the_fountain_2006.json",
+    "name": "The Fountain (2006)",
+    "year": 2006,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Antique gold, sepia, deep brown and restrained cool-green accents with a luminous, meditative tone."
+  },
+  {
+    "label": "073 · The Godfather (1972)",
+    "id": "cinema.the_godfather_1972",
+    "file": "the_godfather_1972.json",
+    "name": "The Godfather (1972)",
+    "year": 1972,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Low-key brown-black density, translucent amber skin and occasional blue-black shadows; deliberately restrained colour."
+  },
+  {
+    "label": "074 · The Grand Budapest Hotel (2014)",
+    "id": "cinema.the_grand_budapest_hotel_2014",
+    "file": "the_grand_budapest_hotel_2014.json",
+    "name": "The Grand Budapest Hotel (2014)",
+    "year": 2014,
+    "group": "07 2010s auteur palettes I",
+    "description": "Dusty rose, mauve, lavender, mint and cream with crisp, carefully staged colour separation."
+  },
+  {
+    "label": "075 · The Green Knight (2021)",
+    "id": "cinema.the_green_knight_2021",
+    "file": "the_green_knight_2021.json",
+    "name": "The Green Knight (2021)",
+    "year": 2021,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Emerald and moss-green atmosphere, dark earth and muted antique gold in a low-lit fantasy palette."
+  },
+  {
+    "label": "076 · The Handmaiden (2016)",
+    "id": "cinema.the_handmaiden_2016",
+    "file": "the_handmaiden_2016.json",
+    "name": "The Handmaiden (2016)",
+    "year": 2016,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Deep forest green, warm red, antique gold and rich interior shadows with elegant saturation."
+  },
+  {
+    "label": "077 · The House of Flying Daggers (2004)",
+    "id": "cinema.the_house_of_flying_daggers_2004",
+    "file": "the_house_of_flying_daggers_2004.json",
+    "name": "The House of Flying Daggers (2004)",
+    "year": 2004,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Lush forest green, autumn yellow, vermilion and icy blue arranged in bold, lyrical colour fields."
+  },
+  {
+    "label": "078 · The Last Emperor (1987)",
+    "id": "cinema.the_last_emperor_1987",
+    "file": "the_last_emperor_1987.json",
+    "name": "The Last Emperor (1987)",
+    "year": 1987,
+    "group": "03 European and urban colour design",
+    "description": "Imperial scarlet, antique gold, jade green and cool ceremonial shadows in richly layered interiors."
+  },
+  {
+    "label": "079 · The Lighthouse (2019)",
+    "id": "cinema.the_lighthouse_2019",
+    "file": "the_lighthouse_2019.json",
+    "name": "The Lighthouse (2019)",
+    "year": 2019,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Hard silver monochrome, heavy blacks and compressed highlights with a rough, weathered tonal response."
+  },
+  {
+    "label": "080 · The Lord of the Rings: The Fellowship of the Ring (2001)",
+    "id": "cinema.the_lord_of_the_rings_the_fellowship_of_the_ring_2001",
+    "file": "the_lord_of_the_rings_the_fellowship_of_the_ring_2001.json",
+    "name": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+    "year": 2001,
+    "group": "05 Early-2000s color storytelling",
+    "description": "Earthy greens, warm gold, natural skin and restrained cool shadows in an organic fantasy palette."
+  },
+  {
+    "label": "081 · The Matrix (1999)",
+    "id": "cinema.the_matrix_1999",
+    "file": "the_matrix_1999.json",
+    "name": "The Matrix (1999)",
+    "year": 1999,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "A green-tinted simulated world, blue-cool reality cues and strong blacks with controlled chroma."
+  },
+  {
+    "label": "082 · The Neon Demon (2016)",
+    "id": "cinema.the_neon_demon_2016",
+    "file": "the_neon_demon_2016.json",
+    "name": "The Neon Demon (2016)",
+    "year": 2016,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "High-fashion magenta, violet and electric blue with glossy blacks and sharp colour separation."
+  },
+  {
+    "label": "083 · The New World (2005)",
+    "id": "cinema.the_new_world_2005",
+    "file": "the_new_world_2005.json",
+    "name": "The New World (2005)",
+    "year": 2005,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Soft natural greens, silver-blue skies and warm sunlight with restrained, airy tonal transitions."
+  },
+  {
+    "label": "084 · The Red Shoes (1948)",
+    "id": "cinema.the_red_shoes_1948",
+    "file": "the_red_shoes_1948.json",
+    "name": "The Red Shoes (1948)",
+    "year": 1948,
+    "group": "01 Classic colour systems",
+    "description": "Theatrical ruby, vermilion and emerald hues with heightened stage colour and luminous highlights."
+  },
+  {
+    "label": "085 · The Revenant (2015)",
+    "id": "cinema.the_revenant_2015",
+    "file": "the_revenant_2015.json",
+    "name": "The Revenant (2015)",
+    "year": 2015,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Cold blue-grey wilderness, pale green and natural skin with subdued chroma and soft highlights."
+  },
+  {
+    "label": "086 · The River (1951)",
+    "id": "cinema.the_river_1951",
+    "file": "the_river_1951.json",
+    "name": "The River (1951)",
+    "year": 1951,
+    "group": "01 Classic colour systems",
+    "description": "Gentle, sunlit greens, soft earth and pastel river colours in a restrained naturalistic colour interpretation."
+  },
+  {
+    "label": "087 · The Road Home (1999)",
+    "id": "cinema.the_road_home_1999",
+    "file": "the_road_home_1999.json",
+    "name": "The Road Home (1999)",
+    "year": 1999,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Nostalgic amber and soft red warmth over gentle rural greens, with a faded, remembered-summer quality."
+  },
+  {
+    "label": "088 · The Shape of Water (2017)",
+    "id": "cinema.the_shape_of_water_2017",
+    "file": "the_shape_of_water_2017.json",
+    "name": "The Shape of Water (2017)",
+    "year": 2017,
+    "group": "08 Modern colour design 2015–2017",
+    "description": "Deep teal-green, muted amber and carefully placed red accents with a soft vintage atmosphere."
+  },
+  {
+    "label": "089 · The Shining (1980)",
+    "id": "cinema.the_shining_1980",
+    "file": "the_shining_1980.json",
+    "name": "The Shining (1980)",
+    "year": 1980,
+    "group": "02 Photochemical auteur cinema",
+    "description": "Cold institutional cream and cyan balanced against tungsten corridors and restrained blood-red accents."
+  },
+  {
+    "label": "090 · The Substance (2024)",
+    "id": "cinema.the_substance_2024",
+    "file": "the_substance_2024.json",
+    "name": "The Substance (2024)",
+    "year": 2024,
+    "group": "10 New colour languages 2022–2024",
+    "description": "Acidic cyan, hot magenta, surgical white and red accents with aggressive, high-contrast colour."
+  },
+  {
+    "label": "091 · The Thin Red Line (1998)",
+    "id": "cinema.the_thin_red_line_1998",
+    "file": "the_thin_red_line_1998.json",
+    "name": "The Thin Red Line (1998)",
+    "year": 1998,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Layered tropical greens, sunlit gold and quiet earth tones with soft atmospheric contrast."
+  },
+  {
+    "label": "092 · The Tree of Life (2011)",
+    "id": "cinema.the_tree_of_life_2011",
+    "file": "the_tree_of_life_2011.json",
+    "name": "The Tree of Life (2011)",
+    "year": 2011,
+    "group": "07 2010s auteur palettes I",
+    "description": "Golden natural light, pale green and cream highlights with gentle, low-contrast transitions."
+  },
+  {
+    "label": "093 · The Umbrellas of Cherbourg (1964)",
+    "id": "cinema.the_umbrellas_of_cherbourg_1964",
+    "file": "the_umbrellas_of_cherbourg_1964.json",
+    "name": "The Umbrellas of Cherbourg (1964)",
+    "year": 1964,
+    "group": "01 Classic colour systems",
+    "description": "Pastel pink, powder blue, mint and butter-yellow with unusually even, candy-coloured separation."
+  },
+  {
+    "label": "094 · The Wizard of Oz (1939)",
+    "id": "cinema.the_wizard_of_oz_1939",
+    "file": "the_wizard_of_oz_1939.json",
+    "name": "The Wizard of Oz (1939)",
+    "year": 1939,
+    "group": "01 Classic colour systems",
+    "description": "Ruby reds, saturated yellows and emerald greens with luminous, clean colour separation."
+  },
+  {
+    "label": "095 · There Will Be Blood (2007)",
+    "id": "cinema.there_will_be_blood_2007",
+    "file": "there_will_be_blood_2007.json",
+    "name": "There Will Be Blood (2007)",
+    "year": 2007,
+    "group": "06 2004–2009 visual worlds",
+    "description": "Dry ochre, oil-black, amber and dusty earth with compressed chroma and severe tonal weight."
+  },
+  {
+    "label": "096 · Three Colors: Blue (1993)",
+    "id": "cinema.three_colors_blue_1993",
+    "file": "three_colors_blue_1993.json",
+    "name": "Three Colors: Blue (1993)",
+    "year": 1993,
+    "group": "03 European and urban colour design",
+    "description": "A concentrated blue and cyan world with cool shadow depth and selectively luminous highlights."
+  },
+  {
+    "label": "097 · Traffic (2000)",
+    "id": "cinema.traffic_2000",
+    "file": "traffic_2000.json",
+    "name": "Traffic (2000)",
+    "year": 2000,
+    "group": "05 Early-2000s color storytelling",
+    "description": "A layered, restrained composite of warm amber, cool blue-grey and greenish urban tones."
+  },
+  {
+    "label": "098 · Trainspotting (1996)",
+    "id": "cinema.trainspotting_1996",
+    "file": "trainspotting_1996.json",
+    "name": "Trainspotting (1996)",
+    "year": 1996,
+    "group": "04 Noir, sci-fi and experiments",
+    "description": "Nicotine amber, sour green, rust and cyan with deliberately abrasive colour transitions."
+  },
+  {
+    "label": "099 · Tumbbad (2018)",
+    "id": "cinema.tumbbad_2018",
+    "file": "tumbbad_2018.json",
+    "name": "Tumbbad (2018)",
+    "year": 2018,
+    "group": "09 Contemporary atmospheres 2018–2021",
+    "description": "Rust, antique gold, damp green and near-black earth with dense, atmospheric shadows."
+  },
+  {
+    "label": "100 · Vertigo (1958)",
+    "id": "cinema.vertigo_1958",
+    "file": "vertigo_1958.json",
+    "name": "Vertigo (1958)",
+    "year": 1958,
+    "group": "01 Classic colour systems",
+    "description": "Dreamlike emerald greens and crimson accents against cool, shadowed blue-grey tones."
+  }
+]

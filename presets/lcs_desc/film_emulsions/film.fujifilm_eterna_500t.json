@@ -1,0 +1,507 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.fujifilm_eterna_500t",
+    "name": "Fujifilm Eterna 500T",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 47
+  },
+  "description": "High-speed tungsten cinema negative interpretation with restrained chroma, warm interior light and cool blue-cyan separation.",
+  "tags": [
+    "Cinema",
+    "Tungsten",
+    "Low Light"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.032
+        ],
+        [
+          0.03,
+          0.058202
+        ],
+        [
+          0.07,
+          0.094495
+        ],
+        [
+          0.12,
+          0.141184
+        ],
+        [
+          0.18,
+          0.198108
+        ],
+        [
+          0.25,
+          0.264759
+        ],
+        [
+          0.34,
+          0.349967
+        ],
+        [
+          0.42,
+          0.425047
+        ],
+        [
+          0.5,
+          0.499677
+        ],
+        [
+          0.58,
+          0.574135
+        ],
+        [
+          0.66,
+          0.648625
+        ],
+        [
+          0.75,
+          0.732321
+        ],
+        [
+          0.83,
+          0.805732
+        ],
+        [
+          0.9,
+          0.867478
+        ],
+        [
+          0.96,
+          0.916254
+        ],
+        [
+          1.0,
+          0.945
+        ]
+      ]
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.870004
+        ],
+        [
+          0.03,
+          0.879193
+        ],
+        [
+          0.07,
+          0.889182
+        ],
+        [
+          0.12,
+          0.898698
+        ],
+        [
+          0.18,
+          0.906767
+        ],
+        [
+          0.25,
+          0.912906
+        ],
+        [
+          0.34,
+          0.917711
+        ],
+        [
+          0.42,
+          0.920535
+        ],
+        [
+          0.5,
+          0.922123
+        ],
+        [
+          0.58,
+          0.921117
+        ],
+        [
+          0.66,
+          0.916024
+        ],
+        [
+          0.75,
+          0.90567
+        ],
+        [
+          0.83,
+          0.894406
+        ],
+        [
+          0.9,
+          0.884384
+        ],
+        [
+          0.96,
+          0.875965
+        ],
+        [
+          1.0,
+          0.870375
+        ]
+      ]
+    },
+    "global_temperature": -0.07,
+    "global_tint": 0.002,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.002158,
+          -0.00332,
+          -0.00332,
+          -0.00332,
+          -0.002158
+        ],
+        [
+          -0.002041,
+          -0.00314,
+          -0.00314,
+          -0.00314,
+          -0.002041
+        ],
+        [
+          -0.002977,
+          -0.00458,
+          -0.00458,
+          -0.00458,
+          -0.002977
+        ],
+        [
+          -0.002977,
+          -0.00458,
+          -0.00458,
+          -0.00458,
+          -0.002977
+        ],
+        [
+          -0.001339,
+          -0.00206,
+          -0.00206,
+          -0.00206,
+          -0.001339
+        ],
+        [
+          -0.00169,
+          -0.0026,
+          -0.0026,
+          -0.0026,
+          -0.00169
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.00062,
+          0.00088,
+          0.001,
+          0.00088,
+          0.00062
+        ],
+        [
+          -0.00248,
+          -0.00352,
+          -0.004,
+          -0.00352,
+          -0.00248
+        ],
+        [
+          -0.00062,
+          -0.00088,
+          -0.001,
+          -0.00088,
+          -0.00062
+        ],
+        [
+          0.0031,
+          0.0044,
+          0.005,
+          0.0044,
+          0.0031
+        ],
+        [
+          0.00186,
+          0.00264,
+          0.003,
+          0.00264,
+          0.00186
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.01,
+          1.0148,
+          1.0172,
+          1.0064,
+          0.998
+        ],
+        [
+          1.02,
+          1.028,
+          1.032,
+          1.014,
+          1.0
+        ],
+        [
+          0.94,
+          0.948,
+          0.952,
+          0.934,
+          0.92
+        ],
+        [
+          0.94,
+          0.948,
+          0.952,
+          0.934,
+          0.92
+        ],
+        [
+          1.08,
+          1.088,
+          1.092,
+          1.074,
+          1.06
+        ],
+        [
+          1.05,
+          1.0548,
+          1.0572,
+          1.0464,
+          1.038
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.00693,
+          -0.01071,
+          -0.0126,
+          -0.010332,
+          -0.006552
+        ],
+        [
+          -0.00693,
+          -0.01071,
+          -0.0126,
+          -0.010332,
+          -0.006552
+        ],
+        [
+          0.00385,
+          0.00595,
+          0.007,
+          0.00574,
+          0.00364
+        ],
+        [
+          0.00385,
+          0.00595,
+          0.007,
+          0.00574,
+          0.00364
+        ],
+        [
+          0.00385,
+          0.00595,
+          0.007,
+          0.00574,
+          0.00364
+        ],
+        [
+          -0.00693,
+          -0.01071,
+          -0.0126,
+          -0.010332,
+          -0.006552
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.000275,
+          -0.000425,
+          -0.0005,
+          -0.00041,
+          -0.00026
+        ],
+        [
+          0.000495,
+          0.000765,
+          0.0009,
+          0.000738,
+          0.000468
+        ],
+        [
+          0.000495,
+          0.000765,
+          0.0009,
+          0.000738,
+          0.000468
+        ],
+        [
+          0.000495,
+          0.000765,
+          0.0009,
+          0.000738,
+          0.000468
+        ],
+        [
+          -0.000275,
+          -0.000425,
+          -0.0005,
+          -0.00041,
+          -0.00026
+        ],
+        [
+          -0.000275,
+          -0.000425,
+          -0.0005,
+          -0.00041,
+          -0.00026
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.125,
+        "strength": 0.9
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone, chroma and relative-hue response approximation informed by published stock descriptions and technical references; not derived from measured sensitometry or dye-density curves.",
+    "confidence": "catalog_candidate_pending_visual_validation",
+    "sources": [
+      {
+        "title": "FUJIFILM ETERNA 250D technical data",
+        "url": "https://static1.squarespace.com/static/5790488dbe65943e37169f37/t/57ab935629687fe8209142f5/1470862168187/eterna250d.pdf",
+        "use": "Wide latitude, smooth gradation balance, natural skin-tone reproduction and fine-grain cinema stock character; interpretive reference only."
+      },
+      {
+        "title": "Fujifilm Exposure — Fujicolor motion-picture film stocks, ETERNA 500T 8573/8673",
+        "url": "https://online.flipbuilder.com/ojob/vamv/files/basic-html/page19.html",
+        "use": "Fujifilm Exposure identifies ETERNA 500T 8573/8673 as a tungsten-balanced motion-picture color-negative stock and describes its fine grain and consistent grey balance. Used for stock identity and broad creative intent only; the numeric LCS response is authored and not measured from the publication."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE",
+        "Krea2 / connected VAE"
+      ],
+      "notes": "New catalog candidate. Validate skin, neutrals, saturated reds, yellow-green foliage, cyan/blue skies, shadow separation and highlight roll-off on multiple scenes. The source material informs the stock's broad character only; the numerical LCS response is an authored creative approximation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "fujifilm_eterna_500t",
+    "film_family": "motion_picture_color_negative",
+    "stock_speed": "500T / tungsten",
+    "authoring_intent": "Approximate the stock's published photographic character within the VAE-calibrated LCS coordinate system; not a measured stock reconstruction.",
+    "heritage_status": "classic/discontinued family",
+    "scope_note": "Color and tonal response only. Film grain, halation, bloom, lens behavior, film borders, chemical artifacts, scan response and stock-specific development effects are not simulated by this descriptor."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

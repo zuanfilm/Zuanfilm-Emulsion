@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zuanfilm.github.io/Zuanfilm-Emulsion/schemas/lcs_report_1.0.0.schema.json",
+  "title": "Zuanfilm Emulsion Configuration Snapshot",
+  "description": "Configuration snapshot returned by the Zuanfilm Emulsion lcs_report STRING output before sampler execution. Runtime observations may be collected internally but are not persisted or returned through a finalizer.",
+  "type": "object",
+  "required": [
+    "schema",
+    "package_version",
+    "status",
+    "configuration",
+    "calibration",
+    "runtime"
+  ],
+  "properties": {
+    "schema": {
+      "const": "LCS_REPORT@1.0.0"
+    },
+    "package_version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "configured",
+        "running",
+        "complete",
+        "error",
+        "bypassed",
+        "passthrough",
+        "not_observed",
+        "no_active_steps_observed"
+      ]
+    },
+    "configuration": {
+      "type": "object",
+      "required": [
+        "mode",
+        "film_stock",
+        "sampling_window",
+        "anti_ai_lcs",
+        "lcs_vae_space"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "film_stock": {
+          "type": "string"
+        },
+        "film_strength": {
+          "type": "number"
+        },
+        "manual_controls": {
+          "type": "object"
+        },
+        "sampling_window": {
+          "type": "object",
+          "required": [
+            "start_step",
+            "end_step"
+          ],
+          "properties": {
+            "start_step": {
+              "type": "integer"
+            },
+            "end_step": {
+              "type": "integer"
+            }
+          }
+        },
+        "anti_ai_lcs": {
+          "type": "object",
+          "required": [
+            "strength",
+            "active",
+            "execution_path"
+          ],
+          "properties": {
+            "strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "active": {
+              "type": "boolean"
+            },
+            "execution_path": {
+              "type": "string"
+            }
+          }
+        },
+        "lcs_vae_space": {
+          "type": "object",
+          "required": [
+            "key",
+            "label",
+            "patch_size",
+            "stride",
+            "overlap",
+            "legacy_embedded_path"
+          ],
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            },
+            "patch_size": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "stride": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "overlap": {
+              "type": "boolean"
+            },
+            "legacy_embedded_path": {
+              "type": "boolean"
+            }
+          }
+        },
+        "control_scale_version": {
+          "type": "integer",
+          "const": 1,
+          "description": "Version of the normalized Zuanfilm Emulsion control mapping."
+        },
+        "ui_controls": {
+          "type": "object",
+          "description": "Normalized user-facing control values before parameter-specific resolution.",
+          "properties": {
+            "film_strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "contrast": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "brightness": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "tint": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "saturation": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "sharpness": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "anti_ai_lcs": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "calibration": {
+      "type": "object",
+      "required": [
+        "profile_schema",
+        "vae_fingerprint",
+        "latent_channels",
+        "canonical_film_profile",
+        "compensation_bundle",
+        "selected_compensation_basis"
+      ],
+      "properties": {
+        "profile_schema": {
+          "type": "string"
+        },
+        "vae_fingerprint": {
+          "type": "string"
+        },
+        "latent_channels": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "canonical_film_profile": {
+          "type": "object"
+        },
+        "compensation_bundle": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "selected_compensation_basis": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "status",
+        "callback_count",
+        "active_step_count",
+        "failed_step_count",
+        "active_steps",
+        "skipped_steps",
+        "latent",
+        "finite_checks",
+        "timing_ms",
+        "errors"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "callback_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "active_step_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed_step_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "active_steps": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "skipped_steps": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "latent": {
+          "type": "object"
+        },
+        "window_layout": {
+          "type": "object"
+        },
+        "finite_checks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "timing_ms": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "step",
+              "stage",
+              "type",
+              "message"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,437 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.suspiria_2018",
+    "name": "Suspiria (2018)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 62
+  },
+  "description": "Muted earth and bruised green interrupted by controlled crimson, with subdued, unsettling colour. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "09",
+    "moss-mystery",
+    "moss-green",
+    "mysterious",
+    "low-key",
+    "horror",
+    "muted",
+    "crimson"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.087772
+        ],
+        [
+          0.2,
+          0.182735
+        ],
+        [
+          0.3,
+          0.283213
+        ],
+        [
+          0.4,
+          0.387528
+        ],
+        [
+          0.5,
+          0.494
+        ],
+        [
+          0.6,
+          0.600952
+        ],
+        [
+          0.7,
+          0.706707
+        ],
+        [
+          0.8,
+          0.809585
+        ],
+        [
+          0.9,
+          0.907908
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.874944
+        ],
+        [
+          0.25,
+          0.926688
+        ],
+        [
+          0.5,
+          0.983136
+        ],
+        [
+          0.75,
+          0.96432
+        ],
+        [
+          1.0,
+          0.884352
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.01152,
+    "global_tint": -0.01728,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.002176,
+          -0.001323,
+          -0.001417,
+          -0.002535,
+          -0.001205
+        ],
+        [
+          0.002517,
+          0.002423,
+          0.001305,
+          0.002635,
+          0.002252
+        ],
+        [
+          0.006263,
+          0.005145,
+          0.006475,
+          0.006092,
+          0.005504
+        ],
+        [
+          0.003225,
+          0.004555,
+          0.004172,
+          0.003584,
+          0.004437
+        ],
+        [
+          -0.001205,
+          -0.001588,
+          -0.002176,
+          -0.001323,
+          -0.001417
+        ],
+        [
+          0.000332,
+          -0.000256,
+          0.000597,
+          0.000503,
+          -0.000615
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.000512,
+          0.001194,
+          0.001006,
+          -0.001229,
+          0.001429
+        ],
+        [
+          -0.002646,
+          -0.002834,
+          -0.005069,
+          -0.002411,
+          -0.003175
+        ],
+        [
+          0.008686,
+          0.006451,
+          0.009109,
+          0.008345,
+          0.007168
+        ],
+        [
+          0.004531,
+          0.007189,
+          0.006425,
+          0.005248,
+          0.006954
+        ],
+        [
+          -0.002411,
+          -0.003175,
+          -0.004352,
+          -0.002646,
+          -0.002834
+        ],
+        [
+          0.002585,
+          0.001408,
+          0.003114,
+          0.002926,
+          0.000691
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.961985,
+          0.969149,
+          0.965523,
+          0.953264,
+          0.973248
+        ],
+        [
+          1.042109,
+          1.044051,
+          1.033136,
+          1.047936,
+          1.039316
+        ],
+        [
+          1.215699,
+          1.22072,
+          1.251648,
+          1.240148,
+          1.208897
+        ],
+        [
+          1.141136,
+          1.170144,
+          1.176164,
+          1.164209,
+          1.157309
+        ],
+        [
+          0.991104,
+          0.98498,
+          0.976673,
+          0.987485,
+          0.988371
+        ],
+        [
+          1.02146,
+          1.015937,
+          1.027421,
+          1.025715,
+          1.010288
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.000256,
+          0.000597,
+          0.000503,
+          -0.000615,
+          0.000715
+        ],
+        [
+          -0.003243,
+          -0.003337,
+          -0.004455,
+          -0.003125,
+          -0.003508
+        ],
+        [
+          -0.003337,
+          -0.004455,
+          -0.003125,
+          -0.003508,
+          -0.004096
+        ],
+        [
+          0.003225,
+          0.004555,
+          0.004172,
+          0.003584,
+          0.004437
+        ],
+        [
+          0.004555,
+          0.004172,
+          0.003584,
+          0.004437,
+          0.004343
+        ],
+        [
+          0.000332,
+          -0.000256,
+          0.000597,
+          0.000503,
+          -0.000615
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.001664,
+          -0.002517,
+          -0.002423,
+          -0.001305,
+          -0.002635
+        ],
+        [
+          -0.004437,
+          -0.004343,
+          -0.003225,
+          -0.004555,
+          -0.004172
+        ],
+        [
+          -0.006263,
+          -0.005145,
+          -0.006475,
+          -0.006092,
+          -0.005504
+        ],
+        [
+          0.002535,
+          0.001205,
+          0.001588,
+          0.002176,
+          0.001323
+        ],
+        [
+          0.001205,
+          0.001588,
+          0.002176,
+          0.001323,
+          0.001417
+        ],
+        [
+          0.003508,
+          0.004096,
+          0.003243,
+          0.003337,
+          0.004455
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2018,
+    "atlas_group": "09 Contemporary atmospheres 2018–2021",
+    "palette_family": "moss_mystery",
+    "palette_direction": "Muted earth and bruised green interrupted by controlled crimson, with subdued, unsettling colour.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

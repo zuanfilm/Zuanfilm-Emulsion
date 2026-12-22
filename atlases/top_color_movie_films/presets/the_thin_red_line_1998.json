@@ -1,0 +1,448 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_thin_red_line_1998",
+    "name": "The Thin Red Line (1998)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 91
+  },
+  "description": "Layered tropical greens, sunlit gold and quiet earth tones with soft atmospheric contrast. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "04",
+    "moss-mystery",
+    "moss-green",
+    "mysterious",
+    "low-key",
+    "jungle",
+    "naturalistic",
+    "war"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.101452
+        ],
+        [
+          0.2,
+          0.200975
+        ],
+        [
+          0.3,
+          0.299173
+        ],
+        [
+          0.4,
+          0.396648
+        ],
+        [
+          0.5,
+          0.494
+        ],
+        [
+          0.6,
+          0.591832
+        ],
+        [
+          0.7,
+          0.690747
+        ],
+        [
+          0.8,
+          0.791345
+        ],
+        [
+          0.9,
+          0.894228
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.874944
+        ],
+        [
+          0.25,
+          0.926688
+        ],
+        [
+          0.5,
+          0.983136
+        ],
+        [
+          0.75,
+          0.96432
+        ],
+        [
+          1.0,
+          0.884352
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.01152,
+    "global_tint": -0.01728,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.001205,
+          -0.001229,
+          -0.002594,
+          -0.001658,
+          -0.002546
+        ],
+        [
+          0.002611,
+          0.001246,
+          0.002182,
+          0.001294,
+          0.001282
+        ],
+        [
+          0.005086,
+          0.006022,
+          0.005134,
+          0.005122,
+          0.006475
+        ],
+        [
+          0.004102,
+          0.003214,
+          0.003202,
+          0.004555,
+          0.004531
+        ],
+        [
+          -0.002546,
+          -0.002558,
+          -0.001205,
+          -0.001229,
+          -0.002594
+        ],
+        [
+          -0.000638,
+          0.000715,
+          0.000691,
+          -0.000674,
+          0.000262
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.001429,
+          0.001382,
+          -0.001347,
+          0.000524,
+          -0.001253
+        ],
+        [
+          -0.002458,
+          -0.005187,
+          -0.003316,
+          -0.005093,
+          -0.005116
+        ],
+        [
+          0.006333,
+          0.008204,
+          0.006427,
+          0.006404,
+          0.009109
+        ],
+        [
+          0.006284,
+          0.004507,
+          0.004484,
+          0.007189,
+          0.007142
+        ],
+        [
+          -0.005093,
+          -0.005116,
+          -0.002411,
+          -0.002458,
+          -0.005187
+        ],
+        [
+          0.000644,
+          0.003349,
+          0.003302,
+          0.000573,
+          0.002444
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.973632,
+          0.970278,
+          0.951406,
+          0.963781,
+          0.957154
+        ],
+        [
+          1.043238,
+          1.029934,
+          1.043653,
+          1.031842,
+          1.027669
+        ],
+        [
+          1.201582,
+          1.231237,
+          1.235554,
+          1.228501,
+          1.220544
+        ],
+        [
+          1.151653,
+          1.15405,
+          1.164517,
+          1.175856,
+          1.158438
+        ],
+        [
+          0.97501,
+          0.973333,
+          0.98832,
+          0.988614,
+          0.974254
+        ],
+        [
+          1.009813,
+          1.027584,
+          1.02855,
+          1.011598,
+          1.020805
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.000715,
+          0.000691,
+          -0.000674,
+          0.000262,
+          -0.000626
+        ],
+        [
+          -0.003149,
+          -0.004514,
+          -0.003578,
+          -0.004466,
+          -0.004478
+        ],
+        [
+          -0.004514,
+          -0.003578,
+          -0.004466,
+          -0.004478,
+          -0.003125
+        ],
+        [
+          0.004102,
+          0.003214,
+          0.003202,
+          0.004555,
+          0.004531
+        ],
+        [
+          0.003214,
+          0.003202,
+          0.004555,
+          0.004531,
+          0.003166
+        ],
+        [
+          -0.000638,
+          0.000715,
+          0.000691,
+          -0.000674,
+          0.000262
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.002635,
+          -0.002611,
+          -0.001246,
+          -0.002182,
+          -0.001294
+        ],
+        [
+          -0.004531,
+          -0.003166,
+          -0.004102,
+          -0.003214,
+          -0.003202
+        ],
+        [
+          -0.005086,
+          -0.006022,
+          -0.005134,
+          -0.005122,
+          -0.006475
+        ],
+        [
+          0.001658,
+          0.002546,
+          0.002558,
+          0.001205,
+          0.001229
+        ],
+        [
+          0.002546,
+          0.002558,
+          0.001205,
+          0.001229,
+          0.002594
+        ],
+        [
+          0.004478,
+          0.003125,
+          0.003149,
+          0.004514,
+          0.003578
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — 100 Milestone Films in Cinematography of the 20th Century",
+        "url": "https://theasc.com/news/asc-unveils-list-of-100-milestone-films-in-cinematography-of-the-20th-century/",
+        "role": "Cinematography-selection context; not a ranking of colour grades."
+      },
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1998,
+    "atlas_group": "04 Noir, sci-fi and experiments",
+    "palette_family": "moss_mystery",
+    "palette_direction": "Layered tropical greens, sunlit gold and quiet earth tones with soft atmospheric contrast.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

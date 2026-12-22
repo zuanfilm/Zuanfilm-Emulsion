@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.timecrimes_2007",
+    "name": "Timecrimes (2007)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 141
+  },
+  "description": "Radioactive chartreuse, sickly phosphor green and cyan haze against dense industrial charcoal. A crisp reversal-like response with a restrained toe, clean mids and a bright, defined shoulder. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "time,-memory-and-fractured-realities",
+    "2007",
+    "radioactive_lime",
+    "positive_reversal",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.062448
+        ],
+        [
+          0.2,
+          0.149581
+        ],
+        [
+          0.3,
+          0.270483
+        ],
+        [
+          0.4,
+          0.404389
+        ],
+        [
+          0.5,
+          0.52507
+        ],
+        [
+          0.6,
+          0.645071
+        ],
+        [
+          0.7,
+          0.770631
+        ],
+        [
+          0.8,
+          0.866421
+        ],
+        [
+          0.9,
+          0.943971
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A crisp reversal-like response with a restrained toe, clean mids and a bright, defined shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.490561
+        ],
+        [
+          0.25,
+          1.056522
+        ],
+        [
+          0.5,
+          0.622266
+        ],
+        [
+          0.75,
+          1.047863
+        ],
+        [
+          1,
+          1.486006
+        ]
+      ],
+      "meaning": "Radioactive chartreuse, sickly phosphor green and cyan haze against dense industrial charcoal."
+    },
+    "global_temperature": -0.06997,
+    "global_tint": -0.082148,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.022332,
+          -0.030663,
+          -0.03275,
+          -0.038786,
+          -0.043552
+        ],
+        [
+          -0.005887,
+          -0.009913,
+          -0.013333,
+          -0.018969,
+          -0.025512
+        ],
+        [
+          0.049157,
+          0.047826,
+          0.04039,
+          0.039788,
+          0.035983
+        ],
+        [
+          0.02944,
+          0.0257,
+          0.018613,
+          0.018911,
+          0.014926
+        ],
+        [
+          -0.023015,
+          -0.027315,
+          -0.03388,
+          -0.03449,
+          -0.043448
+        ],
+        [
+          9.7e-05,
+          -0.007034,
+          -0.009966,
+          -0.013759,
+          -0.017227
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.012313,
+          -0.007923,
+          -0.008312,
+          -0.003156,
+          -0.003439
+        ],
+        [
+          -0.013817,
+          -0.01262,
+          -0.009883,
+          -0.005608,
+          -0.004144
+        ],
+        [
+          0.023701,
+          0.024077,
+          0.027892,
+          0.028391,
+          0.032633
+        ],
+        [
+          0.008936,
+          0.011186,
+          0.012716,
+          0.015953,
+          0.016615
+        ],
+        [
+          -0.019882,
+          -0.019049,
+          -0.015709,
+          -0.01372,
+          -0.011392
+        ],
+        [
+          0.001933,
+          0.002818,
+          0.004948,
+          0.008218,
+          0.009193
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.760706,
+          0.790085,
+          0.821439,
+          0.85271,
+          0.883564
+        ],
+        [
+          0.86708,
+          0.895257,
+          0.929696,
+          0.965703,
+          0.982098
+        ],
+        [
+          1.245731,
+          1.272873,
+          1.297598,
+          1.3,
+          1.3
+        ],
+        [
+          1.15577,
+          1.180626,
+          1.21597,
+          1.236582,
+          1.271888
+        ],
+        [
+          0.746916,
+          0.779508,
+          0.810699,
+          0.836479,
+          0.862173
+        ],
+        [
+          0.898455,
+          0.91959,
+          0.957823,
+          0.991944,
+          1.011612
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.039641,
+          -0.03529,
+          -0.032797,
+          -0.027089,
+          -0.027601
+        ],
+        [
+          -0.021995,
+          -0.016797,
+          -0.013964,
+          -0.011953,
+          -0.00666
+        ],
+        [
+          -0.041915,
+          -0.040997,
+          -0.037768,
+          -0.033587,
+          -0.027725
+        ],
+        [
+          0.018796,
+          0.02059,
+          0.022529,
+          0.02764,
+          0.031298
+        ],
+        [
+          0.045028,
+          0.047494,
+          0.05285,
+          0.055489,
+          0.059359
+        ],
+        [
+          -0.00153,
+          0.002345,
+          0.007645,
+          0.009365,
+          0.015046
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.019693,
+          -0.026627,
+          -0.026296,
+          -0.031495,
+          -0.031292
+        ],
+        [
+          0.008999,
+          0.007406,
+          0.005237,
+          0.002311,
+          -0.002635
+        ],
+        [
+          0.043223,
+          0.040709,
+          0.039754,
+          0.037489,
+          0.031621
+        ],
+        [
+          0.013614,
+          0.011262,
+          0.010869,
+          0.007037,
+          0.005209
+        ],
+        [
+          -0.02194,
+          -0.026369,
+          -0.024854,
+          -0.030635,
+          -0.032438
+        ],
+        [
+          -0.004487,
+          -0.0089,
+          -0.009404,
+          -0.011231,
+          -0.015545
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.01618,
+        "fade_end": 0.173537
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "06 Time, memory and fractured realities",
+    "release_year": 2007,
+    "palette_family": "radioactive_lime",
+    "palette_direction": "Radioactive chartreuse, sickly phosphor green and cyan haze against dense industrial charcoal.",
+    "tonal_family": "positive_reversal",
+    "tonal_intent": "A crisp reversal-like response with a restrained toe, clean mids and a bright, defined shoulder.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.050419,
+    "tone_curve_deviation_max": 0.070631,
+    "tone_curve_deviation_span": 0.12105,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

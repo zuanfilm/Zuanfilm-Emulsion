@@ -1,0 +1,504 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.kodak_vision3_200t",
+    "name": "Kodak Vision3 200T",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 48
+  },
+  "description": "Tungsten cinema negative interpretation with broad tonal latitude, warm practical-light intent and cool daylight crossover.",
+  "tags": [
+    "Cinema",
+    "Tungsten",
+    "Low Light"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.032
+        ],
+        [
+          0.03,
+          0.057809
+        ],
+        [
+          0.07,
+          0.093689
+        ],
+        [
+          0.12,
+          0.140029
+        ],
+        [
+          0.18,
+          0.196751
+        ],
+        [
+          0.25,
+          0.263418
+        ],
+        [
+          0.34,
+          0.348954
+        ],
+        [
+          0.42,
+          0.424533
+        ],
+        [
+          0.5,
+          0.499775
+        ],
+        [
+          0.58,
+          0.574899
+        ],
+        [
+          0.66,
+          0.650066
+        ],
+        [
+          0.75,
+          0.734551
+        ],
+        [
+          0.83,
+          0.808798
+        ],
+        [
+          0.9,
+          0.871599
+        ],
+        [
+          0.96,
+          0.921812
+        ],
+        [
+          1.0,
+          0.952
+        ]
+      ]
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.890004
+        ],
+        [
+          0.03,
+          0.900733
+        ],
+        [
+          0.07,
+          0.912433
+        ],
+        [
+          0.12,
+          0.923658
+        ],
+        [
+          0.18,
+          0.933319
+        ],
+        [
+          0.25,
+          0.940886
+        ],
+        [
+          0.34,
+          0.94713
+        ],
+        [
+          0.42,
+          0.951048
+        ],
+        [
+          0.5,
+          0.953678
+        ],
+        [
+          0.58,
+          0.953735
+        ],
+        [
+          0.66,
+          0.949777
+        ],
+        [
+          0.75,
+          0.940826
+        ],
+        [
+          0.83,
+          0.930944
+        ],
+        [
+          0.9,
+          0.922248
+        ],
+        [
+          0.96,
+          0.915058
+        ],
+        [
+          1.0,
+          0.910337
+        ]
+      ]
+    },
+    "global_temperature": -0.082,
+    "global_tint": 0.001,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.002431,
+          -0.00374,
+          -0.00374,
+          -0.00374,
+          -0.002431
+        ],
+        [
+          -0.002314,
+          -0.00356,
+          -0.00356,
+          -0.00356,
+          -0.002314
+        ],
+        [
+          -0.002899,
+          -0.00446,
+          -0.00446,
+          -0.00446,
+          -0.002899
+        ],
+        [
+          -0.003016,
+          -0.00464,
+          -0.00464,
+          -0.00464,
+          -0.003016
+        ],
+        [
+          -0.001495,
+          -0.0023,
+          -0.0023,
+          -0.0023,
+          -0.001495
+        ],
+        [
+          -0.001963,
+          -0.00302,
+          -0.00302,
+          -0.00302,
+          -0.001963
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.00062,
+          0.00088,
+          0.001,
+          0.00088,
+          0.00062
+        ],
+        [
+          -0.00124,
+          -0.00176,
+          -0.002,
+          -0.00176,
+          -0.00124
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0031,
+          0.0044,
+          0.005,
+          0.0044,
+          0.0031
+        ],
+        [
+          0.00186,
+          0.00264,
+          0.003,
+          0.00264,
+          0.00186
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.02,
+          1.0248,
+          1.0272,
+          1.0164,
+          1.008
+        ],
+        [
+          1.03,
+          1.038,
+          1.042,
+          1.024,
+          1.01
+        ],
+        [
+          0.98,
+          0.988,
+          0.992,
+          0.974,
+          0.96
+        ],
+        [
+          0.97,
+          0.978,
+          0.982,
+          0.964,
+          0.95
+        ],
+        [
+          1.1,
+          1.108,
+          1.112,
+          1.094,
+          1.08
+        ],
+        [
+          1.06,
+          1.0648,
+          1.0672,
+          1.0564,
+          1.048
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.008118,
+          -0.012546,
+          -0.01476,
+          -0.012103,
+          -0.007675
+        ],
+        [
+          -0.008118,
+          -0.012546,
+          -0.01476,
+          -0.012103,
+          -0.007675
+        ],
+        [
+          0.00451,
+          0.00697,
+          0.0082,
+          0.006724,
+          0.004264
+        ],
+        [
+          0.00451,
+          0.00697,
+          0.0082,
+          0.006724,
+          0.004264
+        ],
+        [
+          0.00451,
+          0.00697,
+          0.0082,
+          0.006724,
+          0.004264
+        ],
+        [
+          -0.008118,
+          -0.012546,
+          -0.01476,
+          -0.012103,
+          -0.007675
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.000138,
+          -0.000212,
+          -0.00025,
+          -0.000205,
+          -0.00013
+        ],
+        [
+          0.000248,
+          0.000383,
+          0.00045,
+          0.000369,
+          0.000234
+        ],
+        [
+          0.000248,
+          0.000383,
+          0.00045,
+          0.000369,
+          0.000234
+        ],
+        [
+          0.000248,
+          0.000383,
+          0.00045,
+          0.000369,
+          0.000234
+        ],
+        [
+          -0.000138,
+          -0.000212,
+          -0.00025,
+          -0.000205,
+          -0.00013
+        ],
+        [
+          -0.000138,
+          -0.000212,
+          -0.00025,
+          -0.000205,
+          -0.00013
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.125,
+        "strength": 0.88
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone, chroma and relative-hue response approximation informed by published stock descriptions and technical references; not derived from measured sensitometry or dye-density curves.",
+    "confidence": "catalog_candidate_pending_visual_validation",
+    "sources": [
+      {
+        "title": "Kodak VISION3 Motion Picture Camera Films",
+        "url": "https://www.kodak.com/en/motion/products/camera-films/?product-family=vision3",
+        "use": "Official current VISION3 50D/200T/250D/500T family identities and speed/balance grouping; not measured LCS response data."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE",
+        "Krea2 / connected VAE"
+      ],
+      "notes": "New catalog candidate. Validate skin, neutrals, saturated reds, yellow-green foliage, cyan/blue skies, shadow separation and highlight roll-off on multiple scenes. The source material informs the stock's broad character only; the numerical LCS response is an authored creative approximation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "kodak_vision3_200t",
+    "film_family": "motion_picture_color_negative",
+    "stock_speed": "200T / tungsten",
+    "authoring_intent": "Approximate the stock's published photographic character within the VAE-calibrated LCS coordinate system; not a measured stock reconstruction.",
+    "heritage_status": "motion-picture stock",
+    "scope_note": "Color and tonal response only. Film grain, halation, bloom, lens behavior, film borders, chemical artifacts, scan response and stock-specific development effects are not simulated by this descriptor.",
+    "max_strength": 2.0,
+    "strength_ceiling_note": "Effective emulsion response is capped at 2x; increasing the global Film Strength slider above this ceiling does not increase this look."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

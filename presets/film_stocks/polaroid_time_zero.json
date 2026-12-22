@@ -1,0 +1,483 @@
+{
+  "schema": "LCS_FILM_EMULSION_PRESET@1.3.0",
+  "id": "polaroid_time_zero",
+  "name": "Polaroid Time-Zero",
+  "sort_order": 16,
+  "film_family": "instant_integral_color",
+  "stock_speed": "SX-70 integral instant",
+  "description": "Warm, low-contrast integral instant-film interpretation with lifted shadows, muted pastel color, peach-biased highlights and a soft creamy shoulder.",
+  "approximation_basis": [
+    "Instant",
+    "Warm",
+    "Pastel",
+    "Soft Contrast",
+    "Portrait"
+  ],
+  "parameters": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "temperature": 0.02
+  },
+  "provenance": {
+    "kind": "approximate_h3_testable_creative_starting_point",
+    "basis": "Hand-authored LCS tone, chroma and hue/lightness response based on the requested warm-pastel Time-Zero character and published process/visual references; not measured sensitometry.",
+    "sources": [
+      {
+        "title": "Polaroid integral films — historical process reference",
+        "url": "https://filmcolors.org/timeline-entry/40134/",
+        "use": "Historical process context only; not colorimetric response data."
+      },
+      {
+        "title": "Polaroid SX-70 / Time-Zero — visual character reference",
+        "url": "https://visualsandbox.com/techniques/photography/slide-and-instant/polaroid-sx-70/",
+        "use": "Secondary visual description used as an interpretive reference, not measured stock data."
+      }
+    ],
+    "not_measured_stock_profile": true,
+    "note": "Candidate character: lifted soft toe, gentle midtone contrast, peach-warm creamy highlight shoulder, restrained pastel chroma and muted green/cyan/blue response. Requires visual H3 validation across skin tones, daylight, mixed light and foliage."
+  },
+  "tone_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.02709
+      ],
+      [
+        0.03,
+        0.062044
+      ],
+      [
+        0.07,
+        0.107154
+      ],
+      [
+        0.12,
+        0.158691
+      ],
+      [
+        0.18,
+        0.216724
+      ],
+      [
+        0.25,
+        0.28221
+      ],
+      [
+        0.34,
+        0.363192
+      ],
+      [
+        0.42,
+        0.433221
+      ],
+      [
+        0.5,
+        0.505121
+      ],
+      [
+        0.58,
+        0.581931
+      ],
+      [
+        0.66,
+        0.66088
+      ],
+      [
+        0.75,
+        0.744709
+      ],
+      [
+        0.83,
+        0.809008
+      ],
+      [
+        0.9,
+        0.862081
+      ],
+      [
+        0.96,
+        0.907959
+      ],
+      [
+        1.0,
+        0.939497
+      ]
+    ],
+    "meaning": "normalized input lightness to output lightness; stock-specific shadow toe, softened midtone transitions and gradual highlight shoulder"
+  },
+  "saturation_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.837821
+      ],
+      [
+        0.03,
+        0.848619
+      ],
+      [
+        0.07,
+        0.861778
+      ],
+      [
+        0.12,
+        0.876384
+      ],
+      [
+        0.18,
+        0.892561
+      ],
+      [
+        0.25,
+        0.905234
+      ],
+      [
+        0.34,
+        0.913948
+      ],
+      [
+        0.42,
+        0.91965
+      ],
+      [
+        0.5,
+        0.922638
+      ],
+      [
+        0.58,
+        0.917484
+      ],
+      [
+        0.66,
+        0.907493
+      ],
+      [
+        0.75,
+        0.893172
+      ],
+      [
+        0.83,
+        0.874492
+      ],
+      [
+        0.9,
+        0.850289
+      ],
+      [
+        0.96,
+        0.820772
+      ],
+      [
+        1.0,
+        0.7937
+      ]
+    ],
+    "meaning": "stock chroma gain by resulting lightness, with deliberate shadow, midtone and highlight density and gradual tonal transitions"
+  },
+  "hue_response": {
+    "schema": "LCS_HUE_RESPONSE@1.1.0",
+    "enabled": true,
+    "hue_order": [
+      "red",
+      "yellow",
+      "green",
+      "cyan",
+      "blue",
+      "magenta"
+    ],
+    "interpolation": "periodic_pchip_lightness_linear",
+    "lightness_anchors": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tone_offset": [
+      [
+        0.001,
+        0.002,
+        0.003,
+        0.004,
+        0.004
+      ],
+      [
+        0.002,
+        0.003,
+        0.004,
+        0.006,
+        0.007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -0.002,
+        -0.003
+      ],
+      [
+        -0.001,
+        -0.002,
+        -0.003,
+        -0.004,
+        -0.004
+      ],
+      [
+        -0.001,
+        -0.002,
+        -0.002,
+        -0.002,
+        -0.002
+      ],
+      [
+        0.0,
+        0.001,
+        0.002,
+        0.002,
+        0.002
+      ]
+    ],
+    "hue_shift": [
+      [
+        0.001,
+        0.001,
+        0.001,
+        0.001,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.001,
+        -0.001,
+        -0.001
+      ],
+      [
+        -0.003,
+        -0.004,
+        -0.004,
+        -0.003,
+        -0.002
+      ],
+      [
+        -0.002,
+        -0.002,
+        -0.003,
+        -0.003,
+        -0.002
+      ],
+      [
+        -0.003,
+        -0.004,
+        -0.004,
+        -0.003,
+        -0.002
+      ],
+      [
+        0.0,
+        0.0,
+        0.001,
+        0.001,
+        0.0
+      ]
+    ],
+    "chroma_gain": [
+      [
+        0.98,
+        0.98,
+        0.97,
+        0.96,
+        0.94
+      ],
+      [
+        0.94704,
+        0.95614,
+        0.95434,
+        0.9329,
+        0.9141
+      ],
+      [
+        0.89094,
+        0.87374,
+        0.85654,
+        0.836,
+        0.8138
+      ],
+      [
+        0.88316,
+        0.86656,
+        0.84996,
+        0.8402,
+        0.817
+      ],
+      [
+        0.8964,
+        0.88025,
+        0.8641,
+        0.85425,
+        0.8412
+      ],
+      [
+        0.93146,
+        0.91786,
+        0.90426,
+        0.8939,
+        0.8766
+      ]
+    ],
+    "temperature_bias": [
+      [
+        0.002,
+        0.003,
+        0.004,
+        0.006,
+        0.007
+      ],
+      [
+        0.002,
+        0.004,
+        0.006,
+        0.008,
+        0.009
+      ],
+      [
+        0.0,
+        0.001,
+        0.0,
+        -0.001,
+        -0.002
+      ],
+      [
+        -0.001,
+        -0.002,
+        -0.003,
+        -0.004,
+        -0.004
+      ],
+      [
+        -0.001,
+        -0.002,
+        -0.003,
+        -0.003,
+        -0.003
+      ],
+      [
+        0.001,
+        0.002,
+        0.002,
+        0.003,
+        0.003
+      ]
+    ],
+    "neutral_protection": {
+      "fade_start": 0.035,
+      "fade_end": 0.17
+    },
+    "skin_protection": {
+      "enabled": true,
+      "hue_center": 0.105,
+      "half_width": 0.13,
+      "strength": 0.92
+    },
+    "channel_interaction": {
+      "enabled": false,
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "tint_bias": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.action.mad_max",
+    "name": "Mad Max (1979)",
+    "category": "cinema_look",
+    "version": "1.1.0",
+    "sort_order": 47
+  },
+  "description": "Faded ochre, asphalt black, rust red and dusty blue; sunburned road realism with rough midtone contrast. This is an original Zuanfilm action-cinema interpretation with its own rebalanced tonal curve and title-specific hue/chroma response. The highlight shoulder is restrained and shadow gradation is more open; the look remains an editorial interpretation, not an exact scene grade, original studio LUT, frame-derived measurement or claim of affiliation.",
+  "tags": [
+    "cinema-look",
+    "top-action-movies",
+    "1979",
+    "action-tonal-variation",
+    "wasteland_hard",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.087581
+        ],
+        [
+          0.2,
+          0.18854
+        ],
+        [
+          0.3,
+          0.303957
+        ],
+        [
+          0.4,
+          0.423744
+        ],
+        [
+          0.5,
+          0.537093
+        ],
+        [
+          0.6,
+          0.642082
+        ],
+        [
+          0.7,
+          0.741019
+        ],
+        [
+          0.8,
+          0.833284
+        ],
+        [
+          0.9,
+          0.92
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Rebalanced 1.1 action-cinema lightness mapping for wasteland_hard: adaptive per-look blend toward identity reduces excessive upper-mid/highlight lift, opens compressed shadow gradation and restores a smoother, more progressive highlight shoulder. The individual source curve remains distinct; chroma and six-anchor hue response are unchanged."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.017183
+        ],
+        [
+          0.25,
+          1.080465
+        ],
+        [
+          0.5,
+          1.157159
+        ],
+        [
+          0.75,
+          1.099534
+        ],
+        [
+          1,
+          0.949709
+        ]
+      ],
+      "meaning": "Title-specific lightness-dependent chroma gain. Six-anchor hue response adds selective color identity; this is not a global saturation filter."
+    },
+    "global_temperature": 0.027145,
+    "global_tint": -0.021304,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.005969,
+          -0.005498,
+          -0.004503,
+          -0.003078,
+          -0.001361
+        ],
+        [
+          -0.004503,
+          -0.003078,
+          -0.001361,
+          0.000487,
+          0.002288
+        ],
+        [
+          -0.001361,
+          0.000487,
+          0.002288,
+          0.003871,
+          0.005085
+        ],
+        [
+          0.002288,
+          0.003871,
+          0.005085,
+          0.005814,
+          0.005989
+        ],
+        [
+          0.005085,
+          0.005814,
+          0.005989,
+          0.005593,
+          0.004664
+        ],
+        [
+          0.005989,
+          0.005593,
+          0.004664,
+          0.00329,
+          0.001602
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.000733,
+          -0.004327,
+          -0.008599,
+          -0.011305,
+          -0.011954
+        ],
+        [
+          -0.011305,
+          -0.011954,
+          -0.010425,
+          -0.006999,
+          -0.002299
+        ],
+        [
+          -0.006999,
+          -0.002299,
+          0.00282,
+          0.007426,
+          0.01068
+        ],
+        [
+          0.007426,
+          0.01068,
+          0.011989,
+          0.011115,
+          0.008218
+        ],
+        [
+          0.011115,
+          0.008218,
+          0.003824,
+          -0.001266,
+          -0.006125
+        ],
+        [
+          -0.001266,
+          -0.006125,
+          -0.009869,
+          -0.011816,
+          -0.011612
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.107978,
+          1.117367,
+          1.122648,
+          1.119127,
+          1.106804
+        ],
+        [
+          1.045656,
+          1.049626,
+          1.051859,
+          1.050371,
+          1.04516
+        ],
+        [
+          0.942906,
+          0.937942,
+          0.935149,
+          0.937011,
+          0.943527
+        ],
+        [
+          0.951994,
+          0.947819,
+          0.945471,
+          0.947037,
+          0.952516
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.017978,
+          1.019541,
+          1.02042,
+          1.019834,
+          1.017782
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.0056,
+          0.005972,
+          0.005911,
+          0.005421,
+          0.004539
+        ],
+        [
+          0.004539,
+          0.003328,
+          0.001876,
+          0.000288,
+          -0.001321
+        ],
+        [
+          -0.001321,
+          -0.002835,
+          -0.004142,
+          -0.00515,
+          -0.005785
+        ],
+        [
+          -0.005785,
+          -0.006,
+          -0.005781,
+          -0.005142,
+          -0.004132
+        ],
+        [
+          -0.004132,
+          -0.002821,
+          -0.001307,
+          0.000303,
+          0.00189
+        ],
+        [
+          0.00189,
+          0.00334,
+          0.004549,
+          0.005428,
+          0.005913
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.003351,
+          0.004109,
+          0.00465,
+          0.004947,
+          0.004983
+        ],
+        [
+          0.004756,
+          0.004279,
+          0.003577,
+          0.002686,
+          0.001654
+        ],
+        [
+          0.000535,
+          -0.000613,
+          -0.001728,
+          -0.002752,
+          -0.003631
+        ],
+        [
+          -0.004319,
+          -0.00478,
+          -0.004988,
+          -0.004935,
+          -0.004621
+        ],
+        [
+          -0.004063,
+          -0.003292,
+          -0.002348,
+          -0.001279,
+          -0.000144
+        ],
+        [
+          0.000999,
+          0.00209,
+          0.00307,
+          0.003889,
+          0.004503
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.028,
+        "fade_end": 0.146
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.076536,
+        "half_width": 0.123,
+        "strength": 0.172
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Artist-authored LCS lightness, chroma and six-anchor hue interpretation inspired by the title and its action-cinema visual language. Numeric response curves are original Zuanfilm creative parameters; they are not measured from release frames, original grading sessions or studio LUTs.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "BFI — A great action film for every year, 1924 to now",
+        "url": "https://www.bfi.org.uk/lists/great-action-film-every-year-1924-now",
+        "role": "Genre-history and action-cinema curation context; not a source for the numeric look values."
+      },
+      {
+        "title": "Time Out — The 101 best action movies ever made",
+        "url": "https://www.timeout.com/film/the-101-best-action-movies-ever-made",
+        "role": "Editorial title-selection context; not a source for the numeric look values."
+      },
+      {
+        "title": "IMDb — Top 100 Action Movies of All Time",
+        "url": "https://www.imdb.com/list/ls560177432/",
+        "role": "Community-curated action-film discovery and cross-checking; not a source for the numeric look values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "method": "descriptor_schema_and_CPU_regression_only"
+    }
+  },
+  "metadata": {
+    "atlas": "Top Action Movies",
+    "editorial_group": "06 Road, wasteland and relentless survival",
+    "release_year": 1979,
+    "tonal_family": "wasteland_hard",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_version": "1.1.0",
+    "tonal_rebalance": {
+      "schema": "ZUANFILM_ATLAS_TONAL_REBALANCE@1.0.0",
+      "method": "adaptive_per_descriptor_identity_blend",
+      "blend_to_identity": 0.772727,
+      "residual_target_envelope": {
+        "0.10": 0.022,
+        "0.20": 0.028,
+        "0.30": 0.035,
+        "0.40": 0.04,
+        "0.50": 0.05,
+        "0.60": 0.05,
+        "0.70": 0.05,
+        "0.80": 0.035,
+        "0.90": 0.02
+      },
+      "preserves_per_look_curve": true,
+      "chromatic_response_modified": false,
+      "vae_or_model_specific": false,
+      "host_status": "pending_owner_validation"
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

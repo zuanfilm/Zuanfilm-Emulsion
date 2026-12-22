@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: 2026 Zuanfilm
+# SPDX-License-Identifier: LicenseRef-APACHE-2.0NC-1.0
+# See LICENSE for the complete license terms and Anthropic-exclusion flow-down.
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-zuanfilm-emulsion"
+dynamic = ["version"]
+description = "VAE-calibrated latent photographic grading, 60 film looks, five built-in cinematic Atlas collections (550 references) and dynamic Atlas switching for ComfyUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-APACHE-2.0NC-1.0"
+license-files = ["LICENSE", "LICENSES/LicenseRef-APACHE-2.0NC-1.0.txt"]
+authors = [{ name = "zuanfilm" }]
+dependencies = ["safetensors>=0.4.2"]
+
+[tool.setuptools.dynamic]
+version = { attr = "emulsion.version.__version__" }
+
+[tool.setuptools]
+packages = ["emulsion", "nodes", "atlases", "atlases.top_color_movie_films", "atlases.nineties_movie_films", "atlases.top_horror_movies", "atlases.top_action_movies", "atlases.sci_fi_movies", "web", "web.js"]
+include-package-data = true
+
+[project.urls]
+Repository = "https://github.com/zuanfilm/Zuanfilm-Emulsion"
+Documentation = "https://github.com/zuanfilm/Zuanfilm-Emulsion#readme"
+"Bug Tracker" = "https://github.com/zuanfilm/Zuanfilm-Emulsion/issues"
+
+[tool.comfy]
+PublisherId = "zuanfilm"
+DisplayName = "Zuanfilm Emulsion"
+includes = ["workflows"]
+
+[tool.setuptools.package-data]
+atlases = ["top_color_movie_films/catalog.json", "top_color_movie_films/presets/*.json", "top_color_movie_films/schemas/*.json", "nineties_movie_films/catalog.json", "nineties_movie_films/presets/*.json", "top_horror_movies/catalog.json", "top_horror_movies/presets/*.json", "top_horror_movies/schemas/*.json", "top_action_movies/catalog.json", "top_action_movies/presets/*.json", "sci_fi_movies/catalog.json", "sci_fi_movies/presets/*.json"]
+"web.js" = ["*.js"]

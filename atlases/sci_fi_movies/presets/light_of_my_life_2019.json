@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.light_of_my_life_2019",
+    "name": "Light of My Life (2019)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 53
+  },
+  "description": "Signal red, hot scarlet and warning vermilion cut through desaturated graphite, smoke and steel blue. A soft negative-to-print response with generous shadow detail and rounded high-density highlights. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "apocalypse,-ecology-and-survival-futures",
+    "2019",
+    "crimson_alarm",
+    "negative_print",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.095279
+        ],
+        [
+          0.2,
+          0.195969
+        ],
+        [
+          0.3,
+          0.300579
+        ],
+        [
+          0.4,
+          0.406058
+        ],
+        [
+          0.5,
+          0.522849
+        ],
+        [
+          0.6,
+          0.629627
+        ],
+        [
+          0.7,
+          0.735117
+        ],
+        [
+          0.8,
+          0.836191
+        ],
+        [
+          0.9,
+          0.920383
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A soft negative-to-print response with generous shadow detail and rounded high-density highlights."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.436188
+        ],
+        [
+          0.25,
+          0.65658
+        ],
+        [
+          0.5,
+          1.23999
+        ],
+        [
+          0.75,
+          1.556196
+        ],
+        [
+          1,
+          1.438663
+        ]
+      ],
+      "meaning": "Signal red, hot scarlet and warning vermilion cut through desaturated graphite, smoke and steel blue."
+    },
+    "global_temperature": 0.052181,
+    "global_tint": 0.100721,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.06,
+          0.053992,
+          0.05302,
+          0.045497,
+          0.04193
+        ],
+        [
+          0.030982,
+          0.025655,
+          0.020355,
+          0.018584,
+          0.012205
+        ],
+        [
+          -0.014921,
+          -0.018146,
+          -0.019292,
+          -0.026795,
+          -0.031692
+        ],
+        [
+          -0.021533,
+          -0.028602,
+          -0.030379,
+          -0.031273,
+          -0.039185
+        ],
+        [
+          0.001519,
+          -0.007745,
+          -0.00881,
+          -0.013472,
+          -0.019277
+        ],
+        [
+          0.044472,
+          0.041587,
+          0.034999,
+          0.030129,
+          0.027171
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.031722,
+          0.033821,
+          0.036458,
+          0.039646,
+          0.040154
+        ],
+        [
+          0.004805,
+          0.00844,
+          0.01216,
+          0.012247,
+          0.014611
+        ],
+        [
+          -0.019213,
+          -0.015972,
+          -0.016105,
+          -0.011092,
+          -0.01046
+        ],
+        [
+          -0.014578,
+          -0.013967,
+          -0.010541,
+          -0.009559,
+          -0.007373
+        ],
+        [
+          -0.026691,
+          -0.023384,
+          -0.02052,
+          -0.018121,
+          -0.01688
+        ],
+        [
+          0.019226,
+          0.020387,
+          0.023474,
+          0.02795,
+          0.027431
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.246302,
+          1.266969,
+          1.298792,
+          1.3,
+          1.3
+        ],
+        [
+          1.003653,
+          1.035722,
+          1.05785,
+          1.090986,
+          1.118571
+        ],
+        [
+          0.775309,
+          0.806278,
+          0.82509,
+          0.861632,
+          0.898797
+        ],
+        [
+          0.74919,
+          0.787068,
+          0.801257,
+          0.836029,
+          0.875122
+        ],
+        [
+          0.885413,
+          0.910991,
+          0.945825,
+          0.979796,
+          0.998931
+        ],
+        [
+          1.093309,
+          1.129982,
+          1.156406,
+          1.183973,
+          1.215812
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.005971,
+          0.009508,
+          0.010933,
+          0.017048,
+          0.017772
+        ],
+        [
+          -0.002552,
+          -0.000576,
+          0.002696,
+          0.005689,
+          0.012143
+        ],
+        [
+          -0.029306,
+          -0.024766,
+          -0.020197,
+          -0.018647,
+          -0.013493
+        ],
+        [
+          -0.021315,
+          -0.018314,
+          -0.014084,
+          -0.012319,
+          -0.00604
+        ],
+        [
+          0.031991,
+          0.033667,
+          0.038889,
+          0.041677,
+          0.047966
+        ],
+        [
+          0.020096,
+          0.022266,
+          0.028981,
+          0.032512,
+          0.036197
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.041677,
+          0.03725,
+          0.033869,
+          0.03218,
+          0.028749
+        ],
+        [
+          0.017031,
+          0.013064,
+          0.01278,
+          0.011423,
+          0.004582
+        ],
+        [
+          -0.020381,
+          -0.026113,
+          -0.025136,
+          -0.029212,
+          -0.030949
+        ],
+        [
+          -0.007792,
+          -0.008973,
+          -0.010019,
+          -0.015025,
+          -0.017804
+        ],
+        [
+          0.022126,
+          0.017501,
+          0.014264,
+          0.010418,
+          0.011497
+        ],
+        [
+          0.045857,
+          0.046262,
+          0.042607,
+          0.040925,
+          0.035278
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.033345,
+        "fade_end": 0.204417
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "08 Apocalypse, ecology and survival futures",
+    "release_year": 2019,
+    "palette_family": "crimson_alarm",
+    "palette_direction": "Signal red, hot scarlet and warning vermilion cut through desaturated graphite, smoke and steel blue.",
+    "tonal_family": "negative_print",
+    "tonal_intent": "A soft negative-to-print response with generous shadow detail and rounded high-density highlights.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.004721,
+    "tone_curve_deviation_max": 0.036191,
+    "tone_curve_deviation_span": 0.040912,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

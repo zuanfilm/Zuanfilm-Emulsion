@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_FILM_EMULSION_PRESET@1.3.0",
+  "id": "technicolor_process_iv_three_strip",
+  "name": "Technicolor Process IV — Three-Strip",
+  "sort_order": 57,
+  "film_family": "historical_color_process",
+  "stock_speed": "N/A · three-strip camera separation and dye-transfer print process",
+  "description": "Technicolor Process IV-inspired three-strip dye-transfer print look with separated primary-color records, dense color layers, bold reds/yellows and deep cyan-blue shadows.",
+  "approximation_basis": [
+    "Historical Process",
+    "Three-Strip",
+    "Dye Transfer",
+    "Primary Separation"
+  ],
+  "parameters": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "temperature": 0.004
+  },
+  "provenance": {
+    "kind": "approximate",
+    "evidence": [
+      {
+        "title": "The Three Color Process — Technicolor camera and dye-transfer explanation",
+        "url": "https://www.eastman.org/sites/default/files/technicolor/pdfs/Three-ColorCamera_TheThreeColorProcess.pdf",
+        "use": "Describes simultaneous red/green/blue separation negatives and dye-transfer matrices."
+      }
+    ],
+    "not_measured_stock_profile": true,
+    "scope_note": "Technicolor Process IV is not a single film emulsion. It used three black-and-white separation records and dye-transfer printing. This is exposed as a process look in the selector, not represented as an actual emulsion or stock.",
+    "catalog_release": "0.9.2-alpha.2"
+  },
+  "tone_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.005
+      ],
+      [
+        0.03,
+        0.016741
+      ],
+      [
+        0.07,
+        0.035098
+      ],
+      [
+        0.12,
+        0.063029
+      ],
+      [
+        0.18,
+        0.105007
+      ],
+      [
+        0.25,
+        0.16722
+      ],
+      [
+        0.34,
+        0.269279
+      ],
+      [
+        0.42,
+        0.378319
+      ],
+      [
+        0.5,
+        0.4975
+      ],
+      [
+        0.58,
+        0.616681
+      ],
+      [
+        0.66,
+        0.725721
+      ],
+      [
+        0.75,
+        0.82778
+      ],
+      [
+        0.83,
+        0.897684
+      ],
+      [
+        0.9,
+        0.943858
+      ],
+      [
+        0.96,
+        0.973973
+      ],
+      [
+        1.0,
+        0.99
+      ]
+    ],
+    "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+  },
+  "saturation_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        1.241797
+      ],
+      [
+        0.03,
+        1.248059
+      ],
+      [
+        0.07,
+        1.258244
+      ],
+      [
+        0.12,
+        1.273421
+      ],
+      [
+        0.18,
+        1.293851
+      ],
+      [
+        0.25,
+        1.318152
+      ],
+      [
+        0.34,
+        1.345819
+      ],
+      [
+        0.42,
+        1.364235
+      ],
+      [
+        0.5,
+        1.375615
+      ],
+      [
+        0.58,
+        1.379668
+      ],
+      [
+        0.66,
+        1.376629
+      ],
+      [
+        0.75,
+        1.365702
+      ],
+      [
+        0.83,
+        1.350808
+      ],
+      [
+        0.9,
+        1.335221
+      ],
+      [
+        0.96,
+        1.320979
+      ],
+      [
+        1.0,
+        1.311437
+      ]
+    ],
+    "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+  },
+  "hue_response": {
+    "schema": "LCS_HUE_RESPONSE@1.1.0",
+    "enabled": true,
+    "hue_order": [
+      "red",
+      "yellow",
+      "green",
+      "cyan",
+      "blue",
+      "magenta"
+    ],
+    "interpolation": "periodic_pchip_lightness_linear",
+    "lightness_anchors": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tone_offset": [
+      [
+        0.008,
+        0.0045,
+        0.002,
+        0.0005,
+        0.0
+      ],
+      [
+        0.00878,
+        0.00939,
+        0.011,
+        0.00539,
+        0.00078
+      ],
+      [
+        -0.00322,
+        0.00264,
+        0.008,
+        0.00464,
+        0.00078
+      ],
+      [
+        -0.004,
+        -0.00225,
+        -0.001,
+        -0.00025,
+        0.0
+      ],
+      [
+        -0.004,
+        -0.00263,
+        -0.0025,
+        -0.00363,
+        -0.006
+      ],
+      [
+        -0.004,
+        -0.00263,
+        -0.0025,
+        -0.00363,
+        -0.006
+      ]
+    ],
+    "hue_shift": [
+      [
+        0.04137,
+        0.04048,
+        0.04,
+        0.03608,
+        0.03257
+      ],
+      [
+        0.02621,
+        0.02458,
+        0.0235,
+        0.02078,
+        0.01861
+      ],
+      [
+        -0.02221,
+        -0.02233,
+        -0.0225,
+        -0.02053,
+        -0.01861
+      ],
+      [
+        -0.03737,
+        -0.03823,
+        -0.039,
+        -0.03583,
+        -0.03257
+      ],
+      [
+        -0.03029,
+        -0.03081,
+        -0.0313,
+        -0.02869,
+        -0.02605
+      ],
+      [
+        0.02419,
+        0.02246,
+        0.0213,
+        0.01874,
+        0.01675
+      ]
+    ],
+    "chroma_gain": [
+      [
+        1.365,
+        1.38,
+        1.395,
+        1.38,
+        1.38
+      ],
+      [
+        1.325,
+        1.34,
+        1.355,
+        1.34,
+        1.34
+      ],
+      [
+        1.125,
+        1.14,
+        1.155,
+        1.14,
+        1.14
+      ],
+      [
+        1.205,
+        1.22,
+        1.235,
+        1.22,
+        1.22
+      ],
+      [
+        1.265,
+        1.28,
+        1.295,
+        1.28,
+        1.28
+      ],
+      [
+        1.285,
+        1.3,
+        1.315,
+        1.3,
+        1.3
+      ]
+    ],
+    "temperature_bias": [
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ],
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ],
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ],
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ],
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ],
+      [
+        0.00155,
+        0.00142,
+        0.00138,
+        0.00106,
+        0.00083
+      ]
+    ],
+    "tint_bias": [
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ],
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ],
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ],
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ],
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ],
+      [
+        0.00097,
+        0.00118,
+        0.00143,
+        0.00103,
+        0.00067
+      ]
+    ],
+    "neutral_protection": {
+      "fade_start": 0.022,
+      "fade_end": 0.14
+    },
+    "skin_protection": {
+      "enabled": true,
+      "hue_center": 0.095,
+      "half_width": 0.14,
+      "strength": 0.64
+    },
+    "channel_interaction": {
+      "enabled": false,
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "global_tint": 0.003,
+  "max_strength": 1.0
+}

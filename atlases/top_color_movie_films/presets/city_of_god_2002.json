@@ -1,0 +1,435 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.city_of_god_2002",
+    "name": "City of God (2002)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 20
+  },
+  "description": "Sun-struck yellow, warm skin, saturated red and dense urban green with energetic contrast. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "05",
+    "desert-gold",
+    "sun-baked",
+    "warm-highlights",
+    "Brazil",
+    "urban"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.087247
+        ],
+        [
+          0.2,
+          0.182996
+        ],
+        [
+          0.3,
+          0.285122
+        ],
+        [
+          0.4,
+          0.391498
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.6,
+          0.608502
+        ],
+        [
+          0.7,
+          0.714878
+        ],
+        [
+          0.8,
+          0.817004
+        ],
+        [
+          0.9,
+          0.912753
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.909168
+        ],
+        [
+          0.25,
+          0.962936
+        ],
+        [
+          0.5,
+          1.021592
+        ],
+        [
+          0.75,
+          1.00204
+        ],
+        [
+          1.0,
+          0.918944
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.08528,
+    "global_tint": 0.00208,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.004234,
+          0.004798,
+          0.004734,
+          0.004557,
+          0.004704
+        ],
+        [
+          0.008958,
+          0.008894,
+          0.008717,
+          0.008864,
+          0.007676
+        ],
+        [
+          0.003694,
+          0.003517,
+          0.003664,
+          0.002476,
+          0.003194
+        ],
+        [
+          -0.003763,
+          -0.003616,
+          -0.004804,
+          -0.004086,
+          -0.003522
+        ],
+        [
+          -0.005696,
+          -0.006884,
+          -0.006166,
+          -0.005602,
+          -0.005666
+        ],
+        [
+          -0.002724,
+          -0.002006,
+          -0.001442,
+          -0.001506,
+          -0.001683
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.004307,
+          0.005436,
+          0.005307,
+          0.004954,
+          0.005248
+        ],
+        [
+          0.007516,
+          0.007387,
+          0.007034,
+          0.007328,
+          0.004952
+        ],
+        [
+          -0.009253,
+          -0.009606,
+          -0.009312,
+          -0.011688,
+          -0.010253
+        ],
+        [
+          -0.007526,
+          -0.007232,
+          -0.009608,
+          -0.008173,
+          -0.007044
+        ],
+        [
+          -0.009312,
+          -0.011688,
+          -0.010253,
+          -0.009124,
+          -0.009253
+        ],
+        [
+          0.000792,
+          0.002227,
+          0.003356,
+          0.003227,
+          0.002874
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.029274,
+          1.038547,
+          1.039798,
+          1.036745,
+          1.035233
+        ],
+        [
+          1.272651,
+          1.29517,
+          1.311981,
+          1.305009,
+          1.260175
+        ],
+        [
+          0.987954,
+          0.984173,
+          0.984585,
+          0.970951,
+          0.981746
+        ],
+        [
+          0.834413,
+          0.821201,
+          0.794775,
+          0.809002,
+          0.835435
+        ],
+        [
+          0.788857,
+          0.755463,
+          0.748526,
+          0.762479,
+          0.786818
+        ],
+        [
+          0.878703,
+          0.87733,
+          0.875995,
+          0.878962,
+          0.889949
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.008394,
+          0.008958,
+          0.008894,
+          0.008717,
+          0.008864
+        ],
+        [
+          0.011038,
+          0.010974,
+          0.010797,
+          0.010944,
+          0.009756
+        ],
+        [
+          0.002654,
+          0.002477,
+          0.002624,
+          0.001436,
+          0.002154
+        ],
+        [
+          -0.005843,
+          -0.005696,
+          -0.006884,
+          -0.006166,
+          -0.005602
+        ],
+        [
+          -0.009856,
+          -0.011044,
+          -0.010326,
+          -0.009762,
+          -0.009826
+        ],
+        [
+          -0.002724,
+          -0.002006,
+          -0.001442,
+          -0.001506,
+          -0.001683
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.002006,
+          0.001442,
+          0.001506,
+          0.001683,
+          0.001536
+        ],
+        [
+          0.003522,
+          0.003586,
+          0.003763,
+          0.003616,
+          0.004804
+        ],
+        [
+          -0.004734,
+          -0.004557,
+          -0.004704,
+          -0.003516,
+          -0.004234
+        ],
+        [
+          -0.004557,
+          -0.004704,
+          -0.003516,
+          -0.004234,
+          -0.004798
+        ],
+        [
+          0.001536,
+          0.002724,
+          0.002006,
+          0.001442,
+          0.001506
+        ],
+        [
+          0.005844,
+          0.005126,
+          0.004562,
+          0.004626,
+          0.004803
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2002,
+    "atlas_group": "05 Early-2000s color storytelling",
+    "palette_family": "desert_gold",
+    "palette_direction": "Sun-struck yellow, warm skin, saturated red and dense urban green with energetic contrast.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

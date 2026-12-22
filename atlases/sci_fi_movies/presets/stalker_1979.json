@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.stalker_1979",
+    "name": "Stalker (1979)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 84
+  },
+  "description": "Neon cyan, electric rose and soft lavender, with a cool digital night balanced by warm analog practicals. A strongly lifted black floor and floating shadow scale, fading toward a restrained white point. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "space-opera-and-interstellar-voyages",
+    "1979",
+    "neon_cyan_rose",
+    "shadow_lift_fade",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.162891
+        ],
+        [
+          0.2,
+          0.266011
+        ],
+        [
+          0.3,
+          0.377933
+        ],
+        [
+          0.4,
+          0.498452
+        ],
+        [
+          0.5,
+          0.613627
+        ],
+        [
+          0.6,
+          0.703673
+        ],
+        [
+          0.7,
+          0.802833
+        ],
+        [
+          0.8,
+          0.877243
+        ],
+        [
+          0.9,
+          0.943406
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A strongly lifted black floor and floating shadow scale, fading toward a restrained white point."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.47844
+        ],
+        [
+          0.25,
+          1.056024
+        ],
+        [
+          0.5,
+          0.595985
+        ],
+        [
+          0.75,
+          1.071264
+        ],
+        [
+          1,
+          1.489786
+        ]
+      ],
+      "meaning": "Neon cyan, electric rose and soft lavender, with a cool digital night balanced by warm analog practicals."
+    },
+    "global_temperature": -0.017613,
+    "global_tint": 0.044492,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.034023,
+          0.031073,
+          0.027826,
+          0.021029,
+          0.020215
+        ],
+        [
+          0.018493,
+          0.01487,
+          0.012248,
+          0.009562,
+          0.002522
+        ],
+        [
+          0.000949,
+          -0.003314,
+          -0.007639,
+          -0.011464,
+          -0.014566
+        ],
+        [
+          0.042923,
+          0.036567,
+          0.031624,
+          0.029126,
+          0.024374
+        ],
+        [
+          -0.004462,
+          -0.010136,
+          -0.015706,
+          -0.017377,
+          -0.023014
+        ],
+        [
+          0.039504,
+          0.032708,
+          0.030248,
+          0.027203,
+          0.023834
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.016582,
+          0.02005,
+          0.022621,
+          0.021948,
+          0.025372
+        ],
+        [
+          -1.4e-05,
+          3.5e-05,
+          0.003057,
+          0.007069,
+          0.009316
+        ],
+        [
+          -0.011265,
+          -0.007289,
+          -0.007043,
+          -0.00464,
+          -0.00169
+        ],
+        [
+          0.022361,
+          0.025182,
+          0.02756,
+          0.029219,
+          0.033577
+        ],
+        [
+          -0.021275,
+          -0.01562,
+          -0.015455,
+          -0.014214,
+          -0.011447
+        ],
+        [
+          0.026561,
+          0.026177,
+          0.029562,
+          0.03371,
+          0.03324
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.061169,
+          1.096459,
+          1.124815,
+          1.158964,
+          1.18241
+        ],
+        [
+          0.892533,
+          0.927587,
+          0.945063,
+          0.980813,
+          1.013838
+        ],
+        [
+          0.905443,
+          0.946961,
+          0.966028,
+          0.99599,
+          1.024976
+        ],
+        [
+          1.247046,
+          1.266061,
+          1.29366,
+          1.3,
+          1.3
+        ],
+        [
+          1.156103,
+          1.184788,
+          1.223044,
+          1.246361,
+          1.271823
+        ],
+        [
+          1.225244,
+          1.26501,
+          1.286817,
+          1.3,
+          1.3
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.040411,
+          -0.03604,
+          -0.034772,
+          -0.027508,
+          -0.025598
+        ],
+        [
+          -0.021029,
+          -0.016019,
+          -0.011315,
+          -0.007039,
+          -0.006187
+        ],
+        [
+          -0.022875,
+          -0.018011,
+          -0.016322,
+          -0.009358,
+          -0.007693
+        ],
+        [
+          0.028146,
+          0.028008,
+          0.031733,
+          0.037176,
+          0.039784
+        ],
+        [
+          0.033746,
+          0.037261,
+          0.041306,
+          0.0443,
+          0.044997
+        ],
+        [
+          0.020977,
+          0.024862,
+          0.02504,
+          0.032363,
+          0.034115
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.027154,
+          0.021371,
+          0.02006,
+          0.019995,
+          0.015509
+        ],
+        [
+          0.009039,
+          0.00799,
+          0.006223,
+          0.003942,
+          -0.000824
+        ],
+        [
+          -0.009806,
+          -0.012238,
+          -0.015992,
+          -0.01514,
+          -0.021937
+        ],
+        [
+          0.024075,
+          0.021666,
+          0.019147,
+          0.018765,
+          0.018269
+        ],
+        [
+          0.021272,
+          0.019346,
+          0.017254,
+          0.01222,
+          0.00878
+        ],
+        [
+          0.045461,
+          0.039671,
+          0.036951,
+          0.03863,
+          0.032487
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025314,
+        "fade_end": 0.115837
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "02 Space opera and interstellar voyages",
+    "release_year": 1979,
+    "palette_family": "neon_cyan_rose",
+    "palette_direction": "Neon cyan, electric rose and soft lavender, with a cool digital night balanced by warm analog practicals.",
+    "tonal_family": "shadow_lift_fade",
+    "tonal_intent": "A strongly lifted black floor and floating shadow scale, fading toward a restrained white point.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.043406,
+    "tone_curve_deviation_max": 0.113627,
+    "tone_curve_deviation_span": 0.070221,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

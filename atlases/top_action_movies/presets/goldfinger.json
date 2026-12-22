@@ -1,0 +1,470 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.action.goldfinger",
+    "name": "Goldfinger (1964)",
+    "category": "cinema_look",
+    "version": "1.1.0",
+    "sort_order": 34
+  },
+  "description": "Champagne gold, British racing green, deep black and bright ivory; glossy studio color with a controlled highlight shoulder. This is an original Zuanfilm action-cinema interpretation with its own rebalanced tonal curve and title-specific hue/chroma response. The highlight shoulder is restrained and shadow gradation is more open; the look remains an editorial interpretation, not an exact scene grade, original studio LUT, frame-derived measurement or claim of affiliation.",
+  "tags": [
+    "cinema-look",
+    "top-action-movies",
+    "1964",
+    "action-tonal-variation",
+    "open_adventure",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.099608
+        ],
+        [
+          0.2,
+          0.205243
+        ],
+        [
+          0.3,
+          0.316746
+        ],
+        [
+          0.4,
+          0.425966
+        ],
+        [
+          0.5,
+          0.531787
+        ],
+        [
+          0.6,
+          0.633976
+        ],
+        [
+          0.7,
+          0.733145
+        ],
+        [
+          0.8,
+          0.82775
+        ],
+        [
+          0.9,
+          0.92
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Rebalanced 1.1 action-cinema lightness mapping for open_adventure: adaptive per-look blend toward identity reduces excessive upper-mid/highlight lift, opens compressed shadow gradation and restores a smoother, more progressive highlight shoulder. The individual source curve remains distinct; chroma and six-anchor hue response are unchanged."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.0
+        ],
+        [
+          0.25,
+          1.054682
+        ],
+        [
+          0.5,
+          1.094933
+        ],
+        [
+          0.75,
+          1.054112
+        ],
+        [
+          1,
+          0.977216
+        ]
+      ],
+      "meaning": "Title-specific lightness-dependent chroma gain. Six-anchor hue response adds selective color identity; this is not a global saturation filter."
+    },
+    "global_temperature": 0.05895,
+    "global_tint": -0.024962,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.005024,
+          -0.003784,
+          -0.002183,
+          -0.000374,
+          0.001471
+        ],
+        [
+          -0.002183,
+          -0.000374,
+          0.001471,
+          0.003175,
+          0.004577
+        ],
+        [
+          0.001471,
+          0.003175,
+          0.004577,
+          0.005542,
+          0.005979
+        ],
+        [
+          0.004577,
+          0.005542,
+          0.005979,
+          0.005846,
+          0.005156
+        ],
+        [
+          0.005979,
+          0.005846,
+          0.005156,
+          0.003974,
+          0.002414
+        ],
+        [
+          0.005156,
+          0.003974,
+          0.002414,
+          0.000623,
+          -0.001227
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.010818,
+          -0.007668,
+          -0.003122,
+          0.001993,
+          0.006744
+        ],
+        [
+          0.001993,
+          0.006744,
+          0.010268,
+          0.011922,
+          0.011406
+        ],
+        [
+          0.011922,
+          0.011406,
+          0.008813,
+          0.004615,
+          -0.000423
+        ],
+        [
+          0.004615,
+          -0.000423,
+          -0.005383,
+          -0.009364,
+          -0.01164
+        ],
+        [
+          -0.009364,
+          -0.01164,
+          -0.011797,
+          -0.009805,
+          -0.006029
+        ],
+        [
+          -0.009805,
+          -0.006029,
+          -0.001155,
+          0.00393,
+          0.008299
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.073838,
+          1.080259,
+          1.083871,
+          1.081463,
+          1.073036
+        ],
+        [
+          1.142971,
+          1.155403,
+          1.162397,
+          1.157735,
+          1.141417
+        ],
+        [
+          0.96243,
+          0.959163,
+          0.957326,
+          0.958551,
+          0.962839
+        ],
+        [
+          0.929443,
+          0.923308,
+          0.919857,
+          0.922157,
+          0.93021
+        ],
+        [
+          0.99055,
+          0.989728,
+          0.989266,
+          0.989574,
+          0.990653
+        ],
+        [
+          1.035305,
+          1.038374,
+          1.040101,
+          1.03895,
+          1.034921
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.000589,
+          -0.002161,
+          -0.003576,
+          -0.004731,
+          -0.005544
+        ],
+        [
+          -0.005544,
+          -0.005955,
+          -0.005935,
+          -0.005484,
+          -0.004637
+        ],
+        [
+          -0.004637,
+          -0.003453,
+          -0.002019,
+          -0.000439,
+          0.001173
+        ],
+        [
+          0.001173,
+          0.0027,
+          0.004032,
+          0.005071,
+          0.005743
+        ],
+        [
+          0.005743,
+          0.005998,
+          0.005819,
+          0.005219,
+          0.00424
+        ],
+        [
+          0.00424,
+          0.002954,
+          0.001454,
+          -0.000151,
+          -0.001746
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.00464,
+          -0.004943,
+          -0.004985,
+          -0.004764,
+          -0.004293
+        ],
+        [
+          -0.003595,
+          -0.002708,
+          -0.001679,
+          -0.000561,
+          0.000587
+        ],
+        [
+          0.001703,
+          0.00273,
+          0.003613,
+          0.004306,
+          0.004772
+        ],
+        [
+          0.004987,
+          0.004939,
+          0.004631,
+          0.004079,
+          0.003312
+        ],
+        [
+          0.002371,
+          0.001305,
+          0.00017,
+          -0.000974,
+          -0.002066
+        ],
+        [
+          -0.00305,
+          -0.003873,
+          -0.004492,
+          -0.004874,
+          -0.005
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.028,
+        "fade_end": 0.146
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.068368,
+        "half_width": 0.105,
+        "strength": 0.184
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Artist-authored LCS lightness, chroma and six-anchor hue interpretation inspired by the title and its action-cinema visual language. Numeric response curves are original Zuanfilm creative parameters; they are not measured from release frames, original grading sessions or studio LUTs.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "BFI — A great action film for every year, 1924 to now",
+        "url": "https://www.bfi.org.uk/lists/great-action-film-every-year-1924-now",
+        "role": "Genre-history and action-cinema curation context; not a source for the numeric look values."
+      },
+      {
+        "title": "Time Out — The 101 best action movies ever made",
+        "url": "https://www.timeout.com/film/the-101-best-action-movies-ever-made",
+        "role": "Editorial title-selection context; not a source for the numeric look values."
+      },
+      {
+        "title": "IMDb — Top 100 Action Movies of All Time",
+        "url": "https://www.imdb.com/list/ls560177432/",
+        "role": "Community-curated action-film discovery and cross-checking; not a source for the numeric look values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "method": "descriptor_schema_and_CPU_regression_only"
+    }
+  },
+  "metadata": {
+    "atlas": "Top Action Movies",
+    "editorial_group": "02 Classic action, adventure and pursuit",
+    "release_year": 1964,
+    "tonal_family": "open_adventure",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_version": "1.1.0",
+    "tonal_rebalance": {
+      "schema": "ZUANFILM_ATLAS_TONAL_REBALANCE@1.0.0",
+      "method": "adaptive_per_descriptor_identity_blend",
+      "blend_to_identity": 0.739217,
+      "residual_target_envelope": {
+        "0.10": 0.022,
+        "0.20": 0.028,
+        "0.30": 0.035,
+        "0.40": 0.04,
+        "0.50": 0.05,
+        "0.60": 0.05,
+        "0.70": 0.05,
+        "0.80": 0.035,
+        "0.90": 0.02
+      },
+      "preserves_per_look_curve": true,
+      "chromatic_response_modified": false,
+      "vae_or_model_specific": false,
+      "host_status": "pending_owner_validation"
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

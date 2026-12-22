@@ -1,0 +1,436 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.horror.the_wolf_man_1941",
+    "name": "The Wolf Man (1941)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 97
+  },
+  "description": "Moonlit blue-grey, forest olive and pale highlights, with dense night blacks that retain a narrow band of atmospheric detail. This is an original Zuanfilm horror-cinema interpretation, not a measured scene grade, exact restoration match, studio LUT or claim of affiliation.",
+  "tags": [
+    "cinema-look",
+    "top-horror-movies",
+    "1941",
+    "moonlit-forest",
+    "horror-tonal-variation",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.1,
+          0.022
+        ],
+        [
+          0.2,
+          0.055333
+        ],
+        [
+          0.3,
+          0.153
+        ],
+        [
+          0.4,
+          0.310667
+        ],
+        [
+          0.5,
+          0.473333
+        ],
+        [
+          0.6,
+          0.614667
+        ],
+        [
+          0.7,
+          0.747333
+        ],
+        [
+          0.8,
+          0.86
+        ],
+        [
+          0.9,
+          0.942667
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored horror-specific normalized lightness mapping (night_lowkey); its toe, midtone contrast and shoulder are intentionally shaped to this film's horror atmosphere."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.688
+        ],
+        [
+          0.25,
+          0.768
+        ],
+        [
+          0.5,
+          0.804
+        ],
+        [
+          0.75,
+          0.744
+        ],
+        [
+          1.0,
+          0.64
+        ]
+      ],
+      "meaning": "Lightness-dependent chroma gain; horror palette identity is localized by the six-anchor response table. Saturation may be selectively reduced or intensified by tonal region."
+    },
+    "global_temperature": -0.07,
+    "global_tint": -0.035,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.0,
+          -0.002222,
+          0.003889,
+          0.001667,
+          -0.000556
+        ],
+        [
+          0.002778,
+          0.000556,
+          -0.001667,
+          -0.003889,
+          0.002222
+        ],
+        [
+          -0.002778,
+          0.003333,
+          0.001111,
+          -0.001111,
+          -0.003333
+        ],
+        [
+          0.0,
+          -0.002222,
+          0.003889,
+          0.001667,
+          -0.000556
+        ],
+        [
+          0.002778,
+          0.000556,
+          -0.001667,
+          -0.003889,
+          0.002222
+        ],
+        [
+          -0.002778,
+          0.003333,
+          0.001111,
+          -0.001111,
+          -0.003333
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.001713,
+          0.00056,
+          0.002833,
+          -0.002622,
+          -0.000349
+        ],
+        [
+          0.002154,
+          -0.0033,
+          -0.001028,
+          0.001245,
+          0.003518
+        ],
+        [
+          -0.001706,
+          0.000567,
+          0.002839,
+          -0.002615,
+          -0.000343
+        ],
+        [
+          0.002161,
+          -0.003294,
+          -0.001021,
+          0.001252,
+          0.003524
+        ],
+        [
+          -0.0017,
+          0.000573,
+          0.002846,
+          -0.002609,
+          -0.000336
+        ],
+        [
+          0.002167,
+          -0.003287,
+          -0.001015,
+          0.001258,
+          -0.004196
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.826683,
+          0.871667,
+          0.90795,
+          0.87185,
+          0.842883
+        ],
+        [
+          0.942567,
+          0.976667,
+          1.0168,
+          0.9774,
+          0.944033
+        ],
+        [
+          1.128567,
+          1.1875,
+          1.2188,
+          1.189233,
+          1.132033
+        ],
+        [
+          1.066267,
+          1.1225,
+          1.1517,
+          1.123933,
+          1.084967
+        ],
+        [
+          1.04845,
+          1.0875,
+          1.131483,
+          1.088783,
+          1.051017
+        ],
+        [
+          0.8047,
+          0.8325,
+          0.867733,
+          0.848367,
+          0.804767
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.007812,
+          -0.004871,
+          -0.009576,
+          -0.006635,
+          -0.011341
+        ],
+        [
+          -0.006047,
+          -0.010753,
+          -0.007812,
+          -0.004871,
+          -0.009576
+        ],
+        [
+          -0.011929,
+          -0.008988,
+          -0.006047,
+          -0.010753,
+          -0.007812
+        ],
+        [
+          -0.010165,
+          -0.007224,
+          -0.011929,
+          -0.008988,
+          -0.006047
+        ],
+        [
+          -0.0084,
+          -0.005459,
+          -0.010165,
+          -0.007224,
+          -0.011929
+        ],
+        [
+          -0.006635,
+          -0.011341,
+          -0.0084,
+          -0.005459,
+          -0.010165
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.003644,
+          -0.002533,
+          -0.001422,
+          -0.007533,
+          -0.006422
+        ],
+        [
+          -0.004756,
+          -0.003644,
+          -0.002533,
+          -0.001422,
+          -0.007533
+        ],
+        [
+          -0.005867,
+          -0.004756,
+          -0.003644,
+          -0.002533,
+          -0.001422
+        ],
+        [
+          -0.006978,
+          -0.005867,
+          -0.004756,
+          -0.003644,
+          -0.002533
+        ],
+        [
+          -0.000867,
+          -0.006978,
+          -0.005867,
+          -0.004756,
+          -0.003644
+        ],
+        [
+          -0.001978,
+          -0.000867,
+          -0.006978,
+          -0.005867,
+          -0.004756
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.026,
+        "fade_end": 0.138
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.073,
+        "half_width": 0.133,
+        "strength": 0.37
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Artist-authored normalized LCS color and tonal interpretation based on the film's recognized visual language. Horror-specific tone curves may intentionally depart from the general movie Atlas by changing shadow depth, midtone contrast, highlight retention or overall tonal placement. No original LUT, release-print scan or frame-derived numeric values are embedded.",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs, source images and scenes; tonal behavior is an authored creative intent, not a measured transfer function."
+    }
+  },
+  "metadata": {
+    "release_year": 1941,
+    "atlas_group": "01 Silent and expressionist nightmares",
+    "palette_family": "moonlit_forest",
+    "palette_direction": "Moonlit blue-grey, forest olive and pale highlights, with dense night blacks that retain a narrow band of atmospheric detail.",
+    "tonal_family": "night_lowkey",
+    "tonal_intent": "horror-specific tonal shaping; may vary the overall normalized lightness distribution by design",
+    "reference_basis": "recognized film-era visual language and editorial interpretation; scene-specific looks can vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

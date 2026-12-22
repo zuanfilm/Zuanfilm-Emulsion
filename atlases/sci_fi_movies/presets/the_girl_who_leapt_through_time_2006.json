@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.the_girl_who_leapt_through_time_2006",
+    "name": "The Girl Who Leapt Through Time (2006)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 113
+  },
+  "description": "Toxic yellow-green, tarnished copper and bruised cyan; acidic highlights clash with murky industrial shadows. A forceful contrast curve with compressed blacks, hard midtone separation and retained specular peaks. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "cosmic,-metaphysical-and-psychedelic-visions",
+    "2006",
+    "toxic_copper",
+    "bleach_bypass",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.044238
+        ],
+        [
+          0.2,
+          0.101445
+        ],
+        [
+          0.3,
+          0.193133
+        ],
+        [
+          0.4,
+          0.334361
+        ],
+        [
+          0.5,
+          0.556294
+        ],
+        [
+          0.6,
+          0.735178
+        ],
+        [
+          0.7,
+          0.845459
+        ],
+        [
+          0.8,
+          0.912624
+        ],
+        [
+          0.9,
+          0.958909
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A forceful contrast curve with compressed blacks, hard midtone separation and retained specular peaks."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.450797
+        ],
+        [
+          0.25,
+          0.540126
+        ],
+        [
+          0.5,
+          0.88794
+        ],
+        [
+          0.75,
+          1.364843
+        ],
+        [
+          1,
+          1.567887
+        ]
+      ],
+      "meaning": "Toxic yellow-green, tarnished copper and bruised cyan; acidic highlights clash with murky industrial shadows."
+    },
+    "global_temperature": -0.044252,
+    "global_tint": -0.043582,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.016342,
+          -0.02314,
+          -0.028535,
+          -0.028614,
+          -0.03635
+        ],
+        [
+          0.042854,
+          0.034449,
+          0.03166,
+          0.030394,
+          0.02556
+        ],
+        [
+          0.055405,
+          0.047604,
+          0.047134,
+          0.039599,
+          0.035661
+        ],
+        [
+          0.02756,
+          0.02203,
+          0.017119,
+          0.013779,
+          0.009148
+        ],
+        [
+          -0.020735,
+          -0.024012,
+          -0.028259,
+          -0.034282,
+          -0.040729
+        ],
+        [
+          -0.006568,
+          -0.013402,
+          -0.016568,
+          -0.018807,
+          -0.025405
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.011847,
+          -0.006752,
+          -0.006128,
+          -0.003563,
+          -0.00072
+        ],
+        [
+          0.015243,
+          0.018386,
+          0.019703,
+          0.022252,
+          0.02596
+        ],
+        [
+          0.026794,
+          0.027301,
+          0.03005,
+          0.033089,
+          0.03657
+        ],
+        [
+          0.00947,
+          0.011047,
+          0.013655,
+          0.016141,
+          0.019066
+        ],
+        [
+          -0.020907,
+          -0.018047,
+          -0.016982,
+          -0.012713,
+          -0.011466
+        ],
+        [
+          -0.008283,
+          -0.00397,
+          -0.00371,
+          -0.001426,
+          0.00013
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.814557,
+          0.858214,
+          0.880023,
+          0.916368,
+          0.936299
+        ],
+        [
+          1.239248,
+          1.274972,
+          1.3,
+          1.3,
+          1.3
+        ],
+        [
+          1.186878,
+          1.22961,
+          1.257446,
+          1.278903,
+          1.3
+        ],
+        [
+          1.044756,
+          1.085273,
+          1.101886,
+          1.136613,
+          1.161187
+        ],
+        [
+          0.772226,
+          0.798028,
+          0.837779,
+          0.87126,
+          0.892526
+        ],
+        [
+          0.89736,
+          0.925458,
+          0.951299,
+          0.982887,
+          1.009446
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.039284,
+          -0.035227,
+          -0.035108,
+          -0.027477,
+          -0.026615
+        ],
+        [
+          -0.01532,
+          -0.011594,
+          -0.006602,
+          -0.003992,
+          -0.00367
+        ],
+        [
+          -0.044881,
+          -0.03961,
+          -0.038133,
+          -0.03308,
+          -0.032791
+        ],
+        [
+          0.025753,
+          0.030556,
+          0.033838,
+          0.036244,
+          0.042259
+        ],
+        [
+          0.035444,
+          0.037314,
+          0.040655,
+          0.047051,
+          0.051005
+        ],
+        [
+          -0.002821,
+          0.001569,
+          0.00457,
+          0.004927,
+          0.011229
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.01676,
+          -0.021244,
+          -0.026231,
+          -0.027075,
+          -0.029058
+        ],
+        [
+          0.029889,
+          0.028569,
+          0.027107,
+          0.024862,
+          0.019823
+        ],
+        [
+          0.047526,
+          0.042797,
+          0.042767,
+          0.039763,
+          0.039323
+        ],
+        [
+          0.01283,
+          0.009269,
+          0.007692,
+          0.007829,
+          0.004171
+        ],
+        [
+          -0.019731,
+          -0.019982,
+          -0.021733,
+          -0.028492,
+          -0.027512
+        ],
+        [
+          -0.008279,
+          -0.013458,
+          -0.017286,
+          -0.018038,
+          -0.022187
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.016822,
+        "fade_end": 0.119838
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "09 Cosmic, metaphysical and psychedelic visions",
+    "release_year": 2006,
+    "palette_family": "toxic_copper",
+    "palette_direction": "Toxic yellow-green, tarnished copper and bruised cyan; acidic highlights clash with murky industrial shadows.",
+    "tonal_family": "bleach_bypass",
+    "tonal_intent": "A forceful contrast curve with compressed blacks, hard midtone separation and retained specular peaks.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.106867,
+    "tone_curve_deviation_max": 0.145459,
+    "tone_curve_deviation_span": 0.252326,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

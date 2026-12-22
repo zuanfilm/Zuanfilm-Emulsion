@@ -1,0 +1,442 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_last_emperor_1987",
+    "name": "The Last Emperor (1987)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 78
+  },
+  "description": "Imperial scarlet, antique gold, jade green and cool ceremonial shadows in richly layered interiors. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "03",
+    "jewel-tones",
+    "rich-primary-colors",
+    "opulent",
+    "imperial",
+    "red-gold",
+    "jade"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.095631
+        ],
+        [
+          0.2,
+          0.195603
+        ],
+        [
+          0.3,
+          0.298652
+        ],
+        [
+          0.4,
+          0.403514
+        ],
+        [
+          0.5,
+          0.508925
+        ],
+        [
+          0.6,
+          0.613622
+        ],
+        [
+          0.7,
+          0.716342
+        ],
+        [
+          0.8,
+          0.815821
+        ],
+        [
+          0.9,
+          0.910795
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.19133
+        ],
+        [
+          0.25,
+          1.261785
+        ],
+        [
+          0.5,
+          1.338645
+        ],
+        [
+          0.75,
+          1.313025
+        ],
+        [
+          1.0,
+          1.20414
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0273,
+    "global_tint": 0.0126,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.006432,
+          0.005903,
+          0.006179,
+          0.006979,
+          0.006197
+        ],
+        [
+          0.008003,
+          0.008279,
+          0.009079,
+          0.008297,
+          0.008497
+        ],
+        [
+          0.004079,
+          0.004879,
+          0.004097,
+          0.004297,
+          0.004332
+        ],
+        [
+          -0.001421,
+          -0.002203,
+          -0.002003,
+          -0.001968,
+          -0.002497
+        ],
+        [
+          -0.004303,
+          -0.004103,
+          -0.004068,
+          -0.004597,
+          -0.004321
+        ],
+        [
+          0.002197,
+          0.002232,
+          0.001703,
+          0.001979,
+          0.002779
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.008665,
+          0.007606,
+          0.008159,
+          0.009759,
+          0.008194
+        ],
+        [
+          0.003406,
+          0.003959,
+          0.005559,
+          0.003994,
+          0.004394
+        ],
+        [
+          -0.008641,
+          -0.007041,
+          -0.008606,
+          -0.008206,
+          -0.008135
+        ],
+        [
+          -0.003891,
+          -0.005456,
+          -0.005056,
+          -0.004985,
+          -0.006044
+        ],
+        [
+          0.008194,
+          0.008594,
+          0.008665,
+          0.007606,
+          0.008159
+        ],
+        [
+          0.014894,
+          0.014965,
+          0.013906,
+          0.014459,
+          0.016059
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.288238,
+          1.307085,
+          1.330878,
+          1.331028,
+          1.288565
+        ],
+        [
+          1.205445,
+          1.227243,
+          1.251858,
+          1.23554,
+          1.213685
+        ],
+        [
+          1.189653,
+          1.216053,
+          1.220315,
+          1.216415,
+          1.194788
+        ],
+        [
+          1.065483,
+          1.061135,
+          1.06763,
+          1.066163,
+          1.053195
+        ],
+        [
+          1.208975,
+          1.229855,
+          1.245293,
+          1.23201,
+          1.211073
+        ],
+        [
+          1.306925,
+          1.334228,
+          1.349715,
+          1.342953,
+          1.317273
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.004332,
+          0.003803,
+          0.004079,
+          0.004879,
+          0.004097
+        ],
+        [
+          0.008003,
+          0.008279,
+          0.009079,
+          0.008297,
+          0.008497
+        ],
+        [
+          -0.004321,
+          -0.003521,
+          -0.004303,
+          -0.004103,
+          -0.004068
+        ],
+        [
+          -0.003521,
+          -0.004303,
+          -0.004103,
+          -0.004068,
+          -0.004597
+        ],
+        [
+          -0.006403,
+          -0.006203,
+          -0.006168,
+          -0.006697,
+          -0.006421
+        ],
+        [
+          0.002197,
+          0.002232,
+          0.001703,
+          0.001979,
+          0.002779
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.004068,
+          0.004597,
+          0.004321,
+          0.003521,
+          0.004303
+        ],
+        [
+          0.006697,
+          0.006421,
+          0.005621,
+          0.006403,
+          0.006203
+        ],
+        [
+          -0.006179,
+          -0.006979,
+          -0.006197,
+          -0.006397,
+          -0.006432
+        ],
+        [
+          -0.003829,
+          -0.003047,
+          -0.003247,
+          -0.003282,
+          -0.002753
+        ],
+        [
+          0.002203,
+          0.002003,
+          0.001968,
+          0.002497,
+          0.002221
+        ],
+        [
+          0.008303,
+          0.008268,
+          0.008797,
+          0.008521,
+          0.007721
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — 100 Milestone Films in Cinematography of the 20th Century",
+        "url": "https://theasc.com/news/asc-unveils-list-of-100-milestone-films-in-cinematography-of-the-20th-century/",
+        "role": "Cinematography-selection context; not a ranking of colour grades."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1987,
+    "atlas_group": "03 European and urban colour design",
+    "palette_family": "jewel_tones",
+    "palette_direction": "Imperial scarlet, antique gold, jade green and cool ceremonial shadows in richly layered interiors.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

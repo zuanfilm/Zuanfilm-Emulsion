@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.nope_2022",
+    "name": "Nope (2022)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 67
+  },
+  "description": "Abyssal teal, submarine blue and bioluminescent aqua with subdued warm instrument lamps. A concentrated midtone response with a firm toe and clear upper-mid separation. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "alien-contact-and-unknown-life",
+    "2022",
+    "deep_ocean",
+    "steel_midrange",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.052586
+        ],
+        [
+          0.2,
+          0.151263
+        ],
+        [
+          0.3,
+          0.293503
+        ],
+        [
+          0.4,
+          0.453377
+        ],
+        [
+          0.5,
+          0.585513
+        ],
+        [
+          0.6,
+          0.707116
+        ],
+        [
+          0.7,
+          0.824552
+        ],
+        [
+          0.8,
+          0.906648
+        ],
+        [
+          0.9,
+          0.956513
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A concentrated midtone response with a firm toe and clear upper-mid separation."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.993257
+        ],
+        [
+          0.25,
+          1.29309
+        ],
+        [
+          0.5,
+          1.574387
+        ],
+        [
+          0.75,
+          1.291314
+        ],
+        [
+          1,
+          0.998127
+        ]
+      ],
+      "meaning": "Abyssal teal, submarine blue and bioluminescent aqua with subdued warm instrument lamps."
+    },
+    "global_temperature": -0.085563,
+    "global_tint": -0.010388,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.019781,
+          -0.022204,
+          -0.026813,
+          -0.031704,
+          -0.034508
+        ],
+        [
+          -0.000845,
+          -0.006481,
+          -0.007738,
+          -0.014054,
+          -0.01541
+        ],
+        [
+          0.02838,
+          0.022325,
+          0.022735,
+          0.01732,
+          0.011396
+        ],
+        [
+          0.047397,
+          0.044267,
+          0.040614,
+          0.035668,
+          0.031661
+        ],
+        [
+          -0.007768,
+          -0.009217,
+          -0.016007,
+          -0.018715,
+          -0.023185
+        ],
+        [
+          -0.015589,
+          -0.018589,
+          -0.026053,
+          -0.02593,
+          -0.034265
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.017275,
+          -0.013495,
+          -0.010296,
+          -0.009366,
+          -0.006653
+        ],
+        [
+          -0.013247,
+          -0.009215,
+          -0.006096,
+          -0.005498,
+          -0.002695
+        ],
+        [
+          0.003119,
+          0.003246,
+          0.006244,
+          0.009559,
+          0.01371
+        ],
+        [
+          0.015838,
+          0.017149,
+          0.022013,
+          0.023149,
+          0.024809
+        ],
+        [
+          -0.02084,
+          -0.018658,
+          -0.013555,
+          -0.012461,
+          -0.011134
+        ],
+        [
+          -0.015087,
+          -0.011234,
+          -0.010432,
+          -0.006269,
+          -0.005823
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.745905,
+          0.782583,
+          0.806582,
+          0.842684,
+          0.874632
+        ],
+        [
+          0.787019,
+          0.826355,
+          0.848561,
+          0.884574,
+          0.903206
+        ],
+        [
+          1.077245,
+          1.115069,
+          1.137834,
+          1.178121,
+          1.208478
+        ],
+        [
+          1.245632,
+          1.26992,
+          1.297881,
+          1.3,
+          1.3
+        ],
+        [
+          1.20354,
+          1.238129,
+          1.267847,
+          1.3,
+          1.3
+        ],
+        [
+          0.865679,
+          0.897585,
+          0.927817,
+          0.967705,
+          0.982992
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.046645,
+          -0.043448,
+          -0.039867,
+          -0.034001,
+          -0.03234
+        ],
+        [
+          -0.033771,
+          -0.027645,
+          -0.025688,
+          -0.022198,
+          -0.020566
+        ],
+        [
+          -0.017062,
+          -0.015119,
+          -0.010791,
+          -0.008501,
+          -0.006099
+        ],
+        [
+          0.022507,
+          0.026974,
+          0.027637,
+          0.033948,
+          0.035392
+        ],
+        [
+          0.042497,
+          0.049429,
+          0.050269,
+          0.052796,
+          0.055974
+        ],
+        [
+          0.004571,
+          0.010374,
+          0.010194,
+          0.016258,
+          0.019879
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.017283,
+          -0.017346,
+          -0.021517,
+          -0.024755,
+          -0.024131
+        ],
+        [
+          0.015226,
+          0.013179,
+          0.007,
+          0.005413,
+          0.002152
+        ],
+        [
+          0.034887,
+          0.033977,
+          0.031875,
+          0.025976,
+          0.02293
+        ],
+        [
+          0.027983,
+          0.024022,
+          0.022813,
+          0.020335,
+          0.020531
+        ],
+        [
+          -0.012302,
+          -0.013723,
+          -0.016287,
+          -0.019365,
+          -0.018215
+        ],
+        [
+          -0.030149,
+          -0.032203,
+          -0.035021,
+          -0.033977,
+          -0.038397
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.008532,
+        "fade_end": 0.208975
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "05 Alien contact and unknown life",
+    "release_year": 2022,
+    "palette_family": "deep_ocean",
+    "palette_direction": "Abyssal teal, submarine blue and bioluminescent aqua with subdued warm instrument lamps.",
+    "tonal_family": "steel_midrange",
+    "tonal_intent": "A concentrated midtone response with a firm toe and clear upper-mid separation.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.048737,
+    "tone_curve_deviation_max": 0.124552,
+    "tone_curve_deviation_span": 0.173289,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

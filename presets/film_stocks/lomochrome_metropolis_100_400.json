@@ -1,0 +1,503 @@
+{
+  "schema": "LCS_FILM_EMULSION_PRESET@1.3.0",
+  "id": "lomochrome_metropolis_100_400",
+  "name": "LomoChrome Metropolis 100-400",
+  "sort_order": 32,
+  "film_family": "color_negative",
+  "stock_speed": "ISO 100-400",
+  "description": "Experimental urban negative interpretation with punchy contrast, muted overall color and deliberate red accents against subdued cool hues.",
+  "approximation_basis": [
+    "Urban",
+    "Muted Color",
+    "High Contrast"
+  ],
+  "parameters": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "temperature": -0.004
+  },
+  "provenance": {
+    "kind": "approximate_h3_testable_creative_starting_point",
+    "basis": "Hand-authored LCS response curves informed by published stock character descriptions; not measured sensitometry.",
+    "sources": [
+      {
+        "title": "Lomography LomoChrome film collection",
+        "url": "https://shop.lomography.com/us/film/lomochrome-film",
+        "use": "Color '92, Metropolis, Purple and Turquoise stock identities and published creative color descriptions; not measured response curves."
+      },
+      {
+        "title": "A Guide to Lomography Films and Formats",
+        "url": "https://www.lomography.com/magazine/327296-a-guide-to-lomography-films-and-formats",
+        "use": "Published descriptions of Purple, Turquoise and Metropolis color-shifting character; used only for look intent."
+      }
+    ],
+    "not_measured_stock_profile": true,
+    "note": "Catalog expansion candidate. Numerical response is an original Zuanfilm creative approximation and is not manufacturer-certified or a measured reconstruction. Requires visual host validation."
+  },
+  "tone_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.004
+      ],
+      [
+        0.03,
+        0.025647
+      ],
+      [
+        0.07,
+        0.056936
+      ],
+      [
+        0.12,
+        0.099529
+      ],
+      [
+        0.18,
+        0.155046
+      ],
+      [
+        0.25,
+        0.224818
+      ],
+      [
+        0.34,
+        0.320495
+      ],
+      [
+        0.42,
+        0.409252
+      ],
+      [
+        0.5,
+        0.499634
+      ],
+      [
+        0.58,
+        0.589824
+      ],
+      [
+        0.66,
+        0.677913
+      ],
+      [
+        0.75,
+        0.771882
+      ],
+      [
+        0.83,
+        0.848088
+      ],
+      [
+        0.9,
+        0.906482
+      ],
+      [
+        0.96,
+        0.948023
+      ],
+      [
+        1.0,
+        0.97
+      ]
+    ]
+  },
+  "saturation_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.880004
+      ],
+      [
+        0.03,
+        0.883062
+      ],
+      [
+        0.07,
+        0.886352
+      ],
+      [
+        0.12,
+        0.889423
+      ],
+      [
+        0.18,
+        0.891942
+      ],
+      [
+        0.25,
+        0.893828
+      ],
+      [
+        0.34,
+        0.895624
+      ],
+      [
+        0.42,
+        0.89738
+      ],
+      [
+        0.5,
+        0.898963
+      ],
+      [
+        0.58,
+        0.898745
+      ],
+      [
+        0.66,
+        0.895064
+      ],
+      [
+        0.75,
+        0.886911
+      ],
+      [
+        0.83,
+        0.878078
+      ],
+      [
+        0.9,
+        0.870516
+      ],
+      [
+        0.96,
+        0.86444
+      ],
+      [
+        1.0,
+        0.86053
+      ]
+    ]
+  },
+  "manual_adjustments": {
+    "contrast": {
+      "default": 1.0,
+      "min": 0.0,
+      "max": 3.0,
+      "step": 0.05,
+      "meaning": "post-preset global contrast refinement"
+    },
+    "brightness": {
+      "default": 0.0,
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.05,
+      "meaning": "post-preset normalized LCS lightness offset"
+    },
+    "saturation": {
+      "default": 1.0,
+      "min": 0.0,
+      "max": 3.0,
+      "step": 0.05,
+      "meaning": "post-preset global chroma multiplier"
+    }
+  },
+  "hue_response": {
+    "schema": "LCS_HUE_RESPONSE@1.1.0",
+    "enabled": true,
+    "hue_order": [
+      "red",
+      "yellow",
+      "green",
+      "cyan",
+      "blue",
+      "magenta"
+    ],
+    "interpolation": "periodic_pchip_lightness_linear",
+    "lightness_anchors": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tone_offset": [
+      [
+        0.001742,
+        0.00268,
+        0.00268,
+        0.00268,
+        0.001742
+      ],
+      [
+        -0.00013,
+        -0.0002,
+        -0.0002,
+        -0.0002,
+        -0.00013
+      ],
+      [
+        -0.002704,
+        -0.00416,
+        -0.00416,
+        -0.00416,
+        -0.002704
+      ],
+      [
+        -0.002236,
+        -0.00344,
+        -0.00344,
+        -0.00344,
+        -0.002236
+      ],
+      [
+        -0.001183,
+        -0.00182,
+        -0.00182,
+        -0.00182,
+        -0.001183
+      ],
+      [
+        0.000338,
+        0.00052,
+        0.00052,
+        0.00052,
+        0.000338
+      ]
+    ],
+    "hue_shift": [
+      [
+        0.00124,
+        0.00176,
+        0.002,
+        0.00176,
+        0.00124
+      ],
+      [
+        0.00062,
+        0.00088,
+        0.001,
+        0.00088,
+        0.00062
+      ],
+      [
+        -0.00372,
+        -0.00528,
+        -0.006,
+        -0.00528,
+        -0.00372
+      ],
+      [
+        -0.00248,
+        -0.00352,
+        -0.004,
+        -0.00352,
+        -0.00248
+      ],
+      [
+        0.00124,
+        0.00176,
+        0.002,
+        0.00176,
+        0.00124
+      ],
+      [
+        0.00248,
+        0.00352,
+        0.004,
+        0.00352,
+        0.00248
+      ]
+    ],
+    "chroma_gain": [
+      [
+        1.16,
+        1.1648,
+        1.1672,
+        1.1564,
+        1.148
+      ],
+      [
+        1.0,
+        1.008,
+        1.012,
+        0.994,
+        0.98
+      ],
+      [
+        0.78,
+        0.788,
+        0.792,
+        0.774,
+        0.76
+      ],
+      [
+        0.82,
+        0.828,
+        0.832,
+        0.814,
+        0.8
+      ],
+      [
+        0.91,
+        0.918,
+        0.922,
+        0.904,
+        0.89
+      ],
+      [
+        1.04,
+        1.0448,
+        1.0472,
+        1.0364,
+        1.028
+      ]
+    ],
+    "temperature_bias": [
+      [
+        -0.000396,
+        -0.000612,
+        -0.00072,
+        -0.00059,
+        -0.000374
+      ],
+      [
+        -0.000396,
+        -0.000612,
+        -0.00072,
+        -0.00059,
+        -0.000374
+      ],
+      [
+        0.00022,
+        0.00034,
+        0.0004,
+        0.000328,
+        0.000208
+      ],
+      [
+        0.00022,
+        0.00034,
+        0.0004,
+        0.000328,
+        0.000208
+      ],
+      [
+        0.00022,
+        0.00034,
+        0.0004,
+        0.000328,
+        0.000208
+      ],
+      [
+        -0.000396,
+        -0.000612,
+        -0.00072,
+        -0.00059,
+        -0.000374
+      ]
+    ],
+    "tint_bias": [
+      [
+        0.000413,
+        0.000638,
+        0.00075,
+        0.000615,
+        0.00039
+      ],
+      [
+        -0.000743,
+        -0.001148,
+        -0.00135,
+        -0.001107,
+        -0.000702
+      ],
+      [
+        -0.000743,
+        -0.001148,
+        -0.00135,
+        -0.001107,
+        -0.000702
+      ],
+      [
+        -0.000743,
+        -0.001148,
+        -0.00135,
+        -0.001107,
+        -0.000702
+      ],
+      [
+        0.000413,
+        0.000638,
+        0.00075,
+        0.000615,
+        0.00039
+      ],
+      [
+        0.000413,
+        0.000638,
+        0.00075,
+        0.000615,
+        0.00039
+      ]
+    ],
+    "neutral_protection": {
+      "fade_start": 0.025,
+      "fade_end": 0.16
+    },
+    "skin_protection": {
+      "enabled": true,
+      "hue_center": 0.1,
+      "half_width": 0.125,
+      "strength": 0.86
+    },
+    "channel_interaction": {
+      "enabled": false,
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "global_tint": -0.003
+}

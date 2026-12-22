@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.no_blade_of_grass_1970",
+    "name": "No Blade of Grass (1970)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 66
+  },
+  "description": "Bioluminescent jade, marine green and electric cyan, with deep teal-black and sparse warm organic accents. An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "apocalypse,-ecology-and-survival-futures",
+    "1970",
+    "biolume_green",
+    "solarized_separation",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.153753
+        ],
+        [
+          0.2,
+          0.263175
+        ],
+        [
+          0.3,
+          0.356003
+        ],
+        [
+          0.4,
+          0.466517
+        ],
+        [
+          0.5,
+          0.57196
+        ],
+        [
+          0.6,
+          0.669219
+        ],
+        [
+          0.7,
+          0.765696
+        ],
+        [
+          0.8,
+          0.862452
+        ],
+        [
+          0.9,
+          0.94417
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.526807
+        ],
+        [
+          0.25,
+          1.113213
+        ],
+        [
+          0.5,
+          0.78304
+        ],
+        [
+          0.75,
+          0.552804
+        ],
+        [
+          1,
+          0.448066
+        ]
+      ],
+      "meaning": "Bioluminescent jade, marine green and electric cyan, with deep teal-black and sparse warm organic accents."
+    },
+    "global_temperature": -0.052573,
+    "global_tint": -0.071661,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.023015,
+          -0.028264,
+          -0.032299,
+          -0.033706,
+          -0.038749
+        ],
+        [
+          -0.00865,
+          -0.011143,
+          -0.01708,
+          -0.016549,
+          -0.023709
+        ],
+        [
+          0.049109,
+          0.043288,
+          0.04068,
+          0.033926,
+          0.028991
+        ],
+        [
+          0.040505,
+          0.034574,
+          0.030842,
+          0.02941,
+          0.026844
+        ],
+        [
+          -0.000322,
+          -0.005513,
+          -0.008725,
+          -0.011065,
+          -0.019575
+        ],
+        [
+          -0.023003,
+          -0.026869,
+          -0.031489,
+          -0.032774,
+          -0.040316
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.015424,
+          -0.015569,
+          -0.011013,
+          -0.010691,
+          -0.007696
+        ],
+        [
+          -0.009494,
+          -0.008939,
+          -0.006019,
+          -0.002533,
+          -0.001103
+        ],
+        [
+          0.020481,
+          0.025518,
+          0.025274,
+          0.028532,
+          0.030494
+        ],
+        [
+          0.015526,
+          0.015121,
+          0.019931,
+          0.022058,
+          0.022829
+        ],
+        [
+          -0.012817,
+          -0.009456,
+          -0.005823,
+          -0.005607,
+          -0.000832
+        ],
+        [
+          -0.017582,
+          -0.013895,
+          -0.01148,
+          -0.011974,
+          -0.007196
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.752837,
+          0.781478,
+          0.806073,
+          0.842546,
+          0.861173
+        ],
+        [
+          0.832744,
+          0.859787,
+          0.891996,
+          0.9312,
+          0.948642
+        ],
+        [
+          1.218931,
+          1.25346,
+          1.280155,
+          1.3,
+          1.3
+        ],
+        [
+          1.245232,
+          1.271112,
+          1.3,
+          1.3,
+          1.3
+        ],
+        [
+          1.058081,
+          1.088754,
+          1.118662,
+          1.155894,
+          1.175334
+        ],
+        [
+          0.825746,
+          0.854855,
+          0.885808,
+          0.911274,
+          0.945725
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.041542,
+          -0.038555,
+          -0.037339,
+          -0.033064,
+          -0.027175
+        ],
+        [
+          -0.026596,
+          -0.020687,
+          -0.015783,
+          -0.016196,
+          -0.011713
+        ],
+        [
+          -0.029655,
+          -0.027787,
+          -0.023413,
+          -0.022478,
+          -0.015145
+        ],
+        [
+          0.027542,
+          0.029681,
+          0.031211,
+          0.037831,
+          0.038762
+        ],
+        [
+          0.034388,
+          0.040267,
+          0.043434,
+          0.045979,
+          0.047819
+        ],
+        [
+          -0.000448,
+          0.006286,
+          0.007786,
+          0.014216,
+          0.018553
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.017578,
+          -0.01707,
+          -0.022573,
+          -0.023439,
+          -0.024546
+        ],
+        [
+          0.012519,
+          0.008074,
+          0.007109,
+          0.004804,
+          -0.001061
+        ],
+        [
+          0.039062,
+          0.040117,
+          0.034521,
+          0.031614,
+          0.030191
+        ],
+        [
+          0.026144,
+          0.024989,
+          0.020298,
+          0.016329,
+          0.01466
+        ],
+        [
+          -0.008574,
+          -0.011536,
+          -0.013503,
+          -0.015608,
+          -0.016483
+        ],
+        [
+          -0.024647,
+          -0.025565,
+          -0.032058,
+          -0.034125,
+          -0.032775
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.014562,
+        "fade_end": 0.169393
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "08 Apocalypse, ecology and survival futures",
+    "release_year": 1970,
+    "palette_family": "biolume_green",
+    "palette_direction": "Bioluminescent jade, marine green and electric cyan, with deep teal-black and sparse warm organic accents.",
+    "tonal_family": "solarized_separation",
+    "tonal_intent": "An assertive midtone lift with a deliberately unusual shoulder transition and distinct tonal zones.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.04417,
+    "tone_curve_deviation_max": 0.07196,
+    "tone_curve_deviation_span": 0.02779,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

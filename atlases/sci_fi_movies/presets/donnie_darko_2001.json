@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.donnie_darko_2001",
+    "name": "Donnie Darko (2001)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 33
+  },
+  "description": "Infrared crimson and fuchsia bloom through deep plum shadows, with warm pink highlights and violet separation. A broad, gentle tonal ramp with modest contrast and open transitions from black to white. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "time,-memory-and-fractured-realities",
+    "2001",
+    "infrared_bloom",
+    "soft_low_contrast",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.119352
+        ],
+        [
+          0.2,
+          0.214654
+        ],
+        [
+          0.3,
+          0.316417
+        ],
+        [
+          0.4,
+          0.429108
+        ],
+        [
+          0.5,
+          0.542854
+        ],
+        [
+          0.6,
+          0.649515
+        ],
+        [
+          0.7,
+          0.746324
+        ],
+        [
+          0.8,
+          0.839963
+        ],
+        [
+          0.9,
+          0.921685
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A broad, gentle tonal ramp with modest contrast and open transitions from black to white."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.453987
+        ],
+        [
+          0.25,
+          0.655644
+        ],
+        [
+          0.5,
+          1.233486
+        ],
+        [
+          0.75,
+          1.557679
+        ],
+        [
+          1,
+          1.442054
+        ]
+      ],
+      "meaning": "Infrared crimson and fuchsia bloom through deep plum shadows, with warm pink highlights and violet separation."
+    },
+    "global_temperature": 0.055475,
+    "global_tint": 0.110716,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.051858,
+          0.050882,
+          0.045893,
+          0.040972,
+          0.035387
+        ],
+        [
+          0.037648,
+          0.031791,
+          0.030866,
+          0.028124,
+          0.023977
+        ],
+        [
+          -0.002145,
+          -0.010087,
+          -0.013709,
+          -0.016156,
+          -0.019046
+        ],
+        [
+          0.004029,
+          -0.000232,
+          -0.00225,
+          -0.007605,
+          -0.012421
+        ],
+        [
+          0.021022,
+          0.01445,
+          0.012891,
+          0.010163,
+          0.001919
+        ],
+        [
+          0.048271,
+          0.040249,
+          0.039787,
+          0.037496,
+          0.031045
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.035302,
+          0.035466,
+          0.037439,
+          0.040687,
+          0.042049
+        ],
+        [
+          0.010903,
+          0.011551,
+          0.014179,
+          0.018666,
+          0.019505
+        ],
+        [
+          -0.019936,
+          -0.018177,
+          -0.016262,
+          -0.012428,
+          -0.00957
+        ],
+        [
+          -0.014642,
+          -0.012387,
+          -0.009013,
+          -0.008203,
+          -0.004252
+        ],
+        [
+          -0.021142,
+          -0.020499,
+          -0.018008,
+          -0.014868,
+          -0.011759
+        ],
+        [
+          0.025184,
+          0.028603,
+          0.02911,
+          0.032843,
+          0.033241
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.234329,
+          1.273652,
+          1.3,
+          1.3,
+          1.3
+        ],
+        [
+          1.071183,
+          1.105997,
+          1.128705,
+          1.158221,
+          1.197627
+        ],
+        [
+          0.831076,
+          0.859728,
+          0.89455,
+          0.919884,
+          0.94982
+        ],
+        [
+          0.912222,
+          0.945995,
+          0.967606,
+          1.003313,
+          1.024157
+        ],
+        [
+          1.031032,
+          1.065575,
+          1.089987,
+          1.126446,
+          1.159453
+        ],
+        [
+          1.244367,
+          1.273989,
+          1.294994,
+          1.3,
+          1.3
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.012649,
+          0.016459,
+          0.022325,
+          0.023409,
+          0.02614
+        ],
+        [
+          0.000613,
+          0.005495,
+          0.010958,
+          0.013849,
+          0.016703
+        ],
+        [
+          -0.034902,
+          -0.031898,
+          -0.029735,
+          -0.025518,
+          -0.022292
+        ],
+        [
+          -0.023271,
+          -0.019321,
+          -0.014573,
+          -0.012068,
+          -0.00708
+        ],
+        [
+          0.031405,
+          0.036577,
+          0.039925,
+          0.044575,
+          0.046387
+        ],
+        [
+          0.026869,
+          0.035399,
+          0.035257,
+          0.037272,
+          0.045427
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.041847,
+          0.039106,
+          0.036679,
+          0.032114,
+          0.031942
+        ],
+        [
+          0.020915,
+          0.022408,
+          0.018514,
+          0.017293,
+          0.014185
+        ],
+        [
+          -0.0205,
+          -0.026858,
+          -0.028535,
+          -0.029404,
+          -0.031862
+        ],
+        [
+          -0.0022,
+          -0.00611,
+          -0.010406,
+          -0.01334,
+          -0.015065
+        ],
+        [
+          0.022289,
+          0.018199,
+          0.012665,
+          0.014564,
+          0.010862
+        ],
+        [
+          0.048843,
+          0.049373,
+          0.04738,
+          0.04133,
+          0.038027
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.026611,
+        "fade_end": 0.135163
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "06 Time, memory and fractured realities",
+    "release_year": 2001,
+    "palette_family": "infrared_bloom",
+    "palette_direction": "Infrared crimson and fuchsia bloom through deep plum shadows, with warm pink highlights and violet separation.",
+    "tonal_family": "soft_low_contrast",
+    "tonal_intent": "A broad, gentle tonal ramp with modest contrast and open transitions from black to white.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.014654,
+    "tone_curve_deviation_max": 0.049515,
+    "tone_curve_deviation_span": 0.034861,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

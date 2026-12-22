@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zuanfilm.github.io/Zuanfilm-Emulsion/schemas/lcs_report_1.2.0.schema.json",
+  "title": "LCS Runtime Report 1.2.0",
+  "description": "Configuration-time Zuanfilm Emulsion report. Version 1.2.0 records the narrowed photographic control mapping v3.",
+  "type": "object",
+  "required": [
+    "schema",
+    "package_version",
+    "status",
+    "configuration",
+    "calibration",
+    "runtime"
+  ],
+  "properties": {
+    "schema": {
+      "const": "LCS_REPORT@1.2.0"
+    },
+    "package_version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "configured",
+        "running",
+        "complete",
+        "error",
+        "bypassed",
+        "passthrough",
+        "not_observed",
+        "no_active_steps_observed"
+      ]
+    },
+    "configuration": {
+      "type": "object",
+      "required": [
+        "mode",
+        "film_stock",
+        "sampling_window",
+        "anti_ai_lcs",
+        "lcs_vae_space"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "film_stock": {
+          "type": "string"
+        },
+        "film_strength": {
+          "type": "number"
+        },
+        "manual_controls": {
+          "type": "object",
+          "properties": {
+            "contrast": {
+              "type": "number"
+            },
+            "exposure": {
+              "type": "number",
+              "minimum": -1.0,
+              "maximum": 1.0
+            },
+            "saturation": {
+              "type": "number"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": -1.0,
+              "maximum": 1.0
+            },
+            "tint": {
+              "type": "number",
+              "minimum": -1.0,
+              "maximum": 1.0
+            },
+            "sharpness": {
+              "type": "number",
+              "minimum": -10.0,
+              "maximum": 5.0
+            }
+          },
+          "required": [
+            "contrast",
+            "exposure",
+            "saturation",
+            "temperature",
+            "tint",
+            "sharpness"
+          ],
+          "additionalProperties": false
+        },
+        "sampling_window": {
+          "type": "object",
+          "required": [
+            "start_step",
+            "end_step"
+          ],
+          "properties": {
+            "start_step": {
+              "type": "integer"
+            },
+            "end_step": {
+              "type": "integer"
+            }
+          }
+        },
+        "anti_ai_lcs": {
+          "type": "object",
+          "required": [
+            "strength",
+            "active",
+            "execution_path"
+          ],
+          "properties": {
+            "strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "active": {
+              "type": "boolean"
+            },
+            "execution_path": {
+              "type": "string"
+            }
+          }
+        },
+        "lcs_vae_space": {
+          "type": "object",
+          "required": [
+            "key",
+            "label",
+            "patch_size",
+            "stride",
+            "overlap",
+            "legacy_embedded_path"
+          ],
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            },
+            "patch_size": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "stride": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "overlap": {
+              "type": "boolean"
+            },
+            "legacy_embedded_path": {
+              "type": "boolean"
+            }
+          }
+        },
+        "film_transform": {
+          "type": "object",
+          "description": "Internal canonical film-response window geometry. It is independent of the Anti-AI LCS VAE Space selector.",
+          "required": [
+            "patch_size",
+            "stride",
+            "overlap",
+            "statistics",
+            "reconstruction",
+            "orthogonal_residual_policy",
+            "independent_of_anti_ai_geometry"
+          ],
+          "properties": {
+            "patch_size": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "stride": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "overlap": {
+              "type": "boolean"
+            },
+            "statistics": {
+              "type": "string"
+            },
+            "reconstruction": {
+              "type": "string"
+            },
+            "orthogonal_residual_policy": {
+              "type": "string"
+            },
+            "independent_of_anti_ai_geometry": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "control_scale_version": {
+          "type": "integer",
+          "const": 3,
+          "description": "Version 3 of the normalized Zuanfilm Emulsion photographic-control mapping: Exposure +/-0.30, Contrast/Saturation gain 0.50..1.50, Temperature/Tint +/-0.25."
+        },
+        "ui_controls": {
+          "type": "object",
+          "description": "Normalized user-facing control values before parameter-specific resolution.",
+          "properties": {
+            "film_strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "contrast": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "tint": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "saturation": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "sharpness": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            "anti_ai_lcs": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "exposure": {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": false
+        },
+        "sharpness_microdetail_reconstruction": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Decoded image-space microdetail calibration measurements used to bound the optional top-end microtexture gain.",
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "baseline_detail_ratio": {
+              "type": "number",
+              "minimum": 0
+            },
+            "candidate_detail_ratio": {
+              "type": "number",
+              "minimum": 0
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "boost_enabled": {
+              "type": "boolean"
+            },
+            "boost_status": {
+              "type": "string",
+              "enum": [
+                "unavailable",
+                "disabled_target_already_met",
+                "enabled_bounded",
+                "disabled_no_headroom"
+              ]
+            },
+            "samples": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "target_ratio": {
+              "type": "number",
+              "minimum": 0
+            },
+            "maximum_runtime_boost": {
+              "type": "number",
+              "minimum": 0
+            },
+            "activation_start": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        },
+        "sharpness_tonal_compensation": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "VAE-calibrated shadow, midtone-stability and highlight response surface for negative Soft compensation.",
+          "properties": {
+            "schema": {
+              "type": "string",
+              "const": "LCS_TONAL_COMPENSATION@1.2.0"
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "unavailable",
+                "decoder_verified",
+                "bounded_partial",
+                "estimated_geometry_fallback"
+              ]
+            },
+            "available": {
+              "type": "boolean"
+            },
+            "sample_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "soft_strengths": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "tone_positions": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "tone_mapping": {
+              "type": "object",
+              "properties": {
+                "method": {"type": "string"},
+                "latent_coordinate_knots": {"type": "array", "items": {"type": "number"}},
+                "mapped_tone_knots": {"type": "array", "items": {"type": "number"}},
+                "identifiable_knot_count": {"type": "integer", "minimum": 0},
+                "fit_rms": {"type": "number", "minimum": 0},
+                "fit_max_error": {"type": "number", "minimum": 0}
+              },
+              "required": [
+                "method", "latent_coordinate_knots", "mapped_tone_knots",
+                "identifiable_knot_count", "fit_rms", "fit_max_error"
+              ]
+            },
+            "coefficient_units": {
+              "type": "string"
+            },
+            "maximum_absolute_coefficient": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.05
+            },
+            "geometry_fallback_maximum": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.005
+            },
+            "target_retention": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "shadow_curve": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "midtone_stability": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "highlight_curve": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "diagnostics": {
+              "type": "object"
+            },
+            "coarse_candidate_coefficients": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            },
+            "refinement_steps": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 8
+            }
+          },
+          "required": [
+            "schema",
+            "state",
+            "available",
+            "sample_count",
+            "soft_strengths",
+            "tone_positions",
+            "tone_mapping",
+            "coefficient_units",
+            "maximum_absolute_coefficient",
+            "geometry_fallback_maximum",
+            "target_retention",
+            "shadow_curve",
+            "midtone_stability",
+            "highlight_curve",
+            "diagnostics",
+            "coarse_candidate_coefficients",
+            "refinement_steps"
+          ]
+        }
+      }
+    },
+    "calibration": {
+      "type": "object",
+      "required": [
+        "profile_schema",
+        "vae_fingerprint",
+        "latent_channels",
+        "canonical_film_profile",
+        "compensation_bundle",
+        "selected_compensation_basis"
+      ],
+      "properties": {
+        "profile_schema": {
+          "type": "string"
+        },
+        "vae_fingerprint": {
+          "type": "string"
+        },
+        "latent_channels": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "canonical_film_profile": {
+          "type": "object"
+        },
+        "compensation_bundle": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "selected_compensation_basis": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "status",
+        "callback_count",
+        "active_step_count",
+        "failed_step_count",
+        "active_steps",
+        "skipped_steps",
+        "latent",
+        "finite_checks",
+        "timing_ms",
+        "errors"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "callback_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "active_step_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed_step_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "active_steps": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "skipped_steps": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "latent": {
+          "type": "object"
+        },
+        "window_layout": {
+          "type": "object"
+        },
+        "finite_checks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "timing_ms": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "step",
+              "stage",
+              "type",
+              "message"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

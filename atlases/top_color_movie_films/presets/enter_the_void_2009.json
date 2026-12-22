@@ -1,0 +1,443 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.enter_the_void_2009",
+    "name": "Enter the Void (2009)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 31
+  },
+  "description": "Ultraviolet magenta, electric cyan, acid green and deep black in an immersive neon palette. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "07",
+    "surreal-cyan-magenta",
+    "cyan-magenta",
+    "surreal",
+    "stylized",
+    "neon",
+    "psychedelic",
+    "experimental"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.089301
+        ],
+        [
+          0.2,
+          0.186598
+        ],
+        [
+          0.3,
+          0.289786
+        ],
+        [
+          0.4,
+          0.396755
+        ],
+        [
+          0.5,
+          0.5054
+        ],
+        [
+          0.6,
+          0.613613
+        ],
+        [
+          0.7,
+          0.719286
+        ],
+        [
+          0.8,
+          0.820314
+        ],
+        [
+          0.9,
+          0.914587
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.3392
+        ],
+        [
+          0.25,
+          1.4184
+        ],
+        [
+          0.5,
+          1.5048
+        ],
+        [
+          0.75,
+          1.476
+        ],
+        [
+          1.0,
+          1.3536
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.0048,
+    "global_tint": 0.0336,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.005356,
+          0.00445,
+          0.004121,
+          0.004085,
+          0.005132
+        ],
+        [
+          0.00445,
+          0.004121,
+          0.004085,
+          0.005132,
+          0.00485
+        ],
+        [
+          0.001721,
+          0.001685,
+          0.002732,
+          0.00245,
+          0.002956
+        ],
+        [
+          -0.005515,
+          -0.004468,
+          -0.00475,
+          -0.004244,
+          -0.00515
+        ],
+        [
+          0.005132,
+          0.00485,
+          0.005356,
+          0.00445,
+          0.004121
+        ],
+        [
+          0.00965,
+          0.010156,
+          0.00925,
+          0.008921,
+          0.008885
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.010712,
+          0.0089,
+          0.008241,
+          0.008171,
+          0.010265
+        ],
+        [
+          0.0017,
+          0.001041,
+          0.000971,
+          0.003065,
+          0.0025
+        ],
+        [
+          -0.008559,
+          -0.008629,
+          -0.006535,
+          -0.0071,
+          -0.006088
+        ],
+        [
+          -0.011029,
+          -0.008935,
+          -0.0095,
+          -0.008488,
+          -0.0103
+        ],
+        [
+          0.012665,
+          0.0121,
+          0.013112,
+          0.0113,
+          0.010641
+        ],
+        [
+          0.0193,
+          0.020312,
+          0.0185,
+          0.017841,
+          0.017771
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.225071,
+          1.2334,
+          1.245047,
+          1.237424,
+          1.224788
+        ],
+        [
+          1.0504,
+          1.051247,
+          1.054724,
+          1.065488,
+          1.0558
+        ],
+        [
+          0.948167,
+          0.943904,
+          0.953348,
+          0.9514,
+          0.962511
+        ],
+        [
+          1.319024,
+          1.360388,
+          1.3804,
+          1.375671,
+          1.327
+        ],
+        [
+          1.266068,
+          1.28572,
+          1.310511,
+          1.291,
+          1.256807
+        ],
+        [
+          1.39372,
+          1.434351,
+          1.45156,
+          1.434647,
+          1.388864
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.002956,
+          0.00205,
+          0.001721,
+          0.001685,
+          0.002732
+        ],
+        [
+          0.00445,
+          0.004121,
+          0.004085,
+          0.005132,
+          0.00485
+        ],
+        [
+          -0.005479,
+          -0.005515,
+          -0.004468,
+          -0.00475,
+          -0.004244
+        ],
+        [
+          0.001685,
+          0.002732,
+          0.00245,
+          0.002956,
+          0.00205
+        ],
+        [
+          0.009932,
+          0.00965,
+          0.010156,
+          0.00925,
+          0.008921
+        ],
+        [
+          0.00485,
+          0.005356,
+          0.00445,
+          0.004121,
+          0.004085
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.004244,
+          0.00515,
+          0.005479,
+          0.005515,
+          0.004468
+        ],
+        [
+          0.00275,
+          0.003079,
+          0.003115,
+          0.002068,
+          0.00235
+        ],
+        [
+          -0.004121,
+          -0.004085,
+          -0.005132,
+          -0.00485,
+          -0.005356
+        ],
+        [
+          -0.006485,
+          -0.007532,
+          -0.00725,
+          -0.007756,
+          -0.00685
+        ],
+        [
+          0.004468,
+          0.00475,
+          0.004244,
+          0.00515,
+          0.005479
+        ],
+        [
+          0.01195,
+          0.011444,
+          0.01235,
+          0.012679,
+          0.012715
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.18
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2009,
+    "atlas_group": "07 2010s auteur palettes I",
+    "palette_family": "surreal_cyan_magenta",
+    "palette_direction": "Ultraviolet magenta, electric cyan, acid green and deep black in an immersive neon palette.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

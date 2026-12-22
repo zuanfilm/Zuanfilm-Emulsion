@@ -1,0 +1,443 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_assassination_of_jesse_james_by_the_coward_robert_ford_2007",
+    "name": "The Assassination of Jesse James by the Coward Robert Ford (2007)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 64
+  },
+  "description": "Soft tobacco, antique gold and muted brown with delicate highlights and a subdued photographic atmosphere. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "06",
+    "vintage-fade",
+    "faded-film",
+    "nostalgic",
+    "soft-highlight",
+    "period",
+    "soft-focus-feel",
+    "sepia"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.110106
+        ],
+        [
+          0.2,
+          0.214223
+        ],
+        [
+          0.3,
+          0.313756
+        ],
+        [
+          0.4,
+          0.410107
+        ],
+        [
+          0.5,
+          0.50468
+        ],
+        [
+          0.6,
+          0.598879
+        ],
+        [
+          0.7,
+          0.694107
+        ],
+        [
+          0.8,
+          0.791767
+        ],
+        [
+          0.9,
+          0.893264
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.767808
+        ],
+        [
+          0.25,
+          0.813216
+        ],
+        [
+          0.5,
+          0.862752
+        ],
+        [
+          0.75,
+          0.84624
+        ],
+        [
+          1.0,
+          0.776064
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0288,
+    "global_tint": -0.0096,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.009721,
+          0.009097,
+          0.010215,
+          0.008903,
+          0.009585
+        ],
+        [
+          0.007177,
+          0.008295,
+          0.006983,
+          0.007665,
+          0.008001
+        ],
+        [
+          0.002535,
+          0.001223,
+          0.001905,
+          0.002241,
+          0.002041
+        ],
+        [
+          -0.002617,
+          -0.001935,
+          -0.001599,
+          -0.001799,
+          -0.002423
+        ],
+        [
+          -0.001935,
+          -0.001599,
+          -0.001799,
+          -0.002423,
+          -0.001305
+        ],
+        [
+          0.002241,
+          0.002041,
+          0.001417,
+          0.002535,
+          0.001223
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.002161,
+          0.000914,
+          0.003149,
+          0.000526,
+          0.001891
+        ],
+        [
+          0.000914,
+          0.003149,
+          0.000526,
+          0.001891,
+          0.002561
+        ],
+        [
+          -0.004531,
+          -0.007154,
+          -0.005789,
+          -0.005119,
+          -0.005519
+        ],
+        [
+          -0.005234,
+          -0.003869,
+          -0.003199,
+          -0.003599,
+          -0.004846
+        ],
+        [
+          0.001891,
+          0.002561,
+          0.002161,
+          0.000914,
+          0.003149
+        ],
+        [
+          0.004481,
+          0.004081,
+          0.002834,
+          0.005069,
+          0.002446
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.966503,
+          0.955949,
+          0.966864,
+          0.952275,
+          0.964496
+        ],
+        [
+          1.011437,
+          1.026384,
+          1.011891,
+          1.019504,
+          1.021511
+        ],
+        [
+          0.95496,
+          0.934611,
+          0.939056,
+          0.944807,
+          0.948455
+        ],
+        [
+          0.904275,
+          0.904784,
+          0.902567,
+          0.903047,
+          0.905645
+        ],
+        [
+          0.9212,
+          0.918311,
+          0.910295,
+          0.905405,
+          0.927888
+        ],
+        [
+          0.951431,
+          0.944423,
+          0.933197,
+          0.948336,
+          0.938643
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.003961,
+          0.003337,
+          0.004455,
+          0.003143,
+          0.003825
+        ],
+        [
+          0.005257,
+          0.006375,
+          0.005063,
+          0.005745,
+          0.006081
+        ],
+        [
+          -0.001305,
+          -0.002617,
+          -0.001935,
+          -0.001599,
+          -0.001799
+        ],
+        [
+          -0.004537,
+          -0.003855,
+          -0.003519,
+          -0.003719,
+          -0.004343
+        ],
+        [
+          -0.003855,
+          -0.003519,
+          -0.003719,
+          -0.004343,
+          -0.003225
+        ],
+        [
+          0.002241,
+          0.002041,
+          0.001417,
+          0.002535,
+          0.001223
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.000121,
+          0.000503,
+          -0.000615,
+          0.000697,
+          1.5e-05
+        ],
+        [
+          0.002423,
+          0.001305,
+          0.002617,
+          0.001935,
+          0.001599
+        ],
+        [
+          -0.004455,
+          -0.003143,
+          -0.003825,
+          -0.004161,
+          -0.003961
+        ],
+        [
+          -0.001223,
+          -0.001905,
+          -0.002241,
+          -0.002041,
+          -0.001417
+        ],
+        [
+          0.001935,
+          0.001599,
+          0.001799,
+          0.002423,
+          0.001305
+        ],
+        [
+          0.003519,
+          0.003719,
+          0.004343,
+          0.003225,
+          0.004537
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2007,
+    "atlas_group": "06 2004–2009 visual worlds",
+    "palette_family": "vintage_fade",
+    "palette_direction": "Soft tobacco, antique gold and muted brown with delicate highlights and a subdued photographic atmosphere.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

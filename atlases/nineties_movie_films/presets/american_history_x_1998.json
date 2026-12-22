@@ -1,0 +1,435 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.90s.american_history_x_1998",
+    "name": "American History X (1998)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 5
+  },
+  "description": "Hard cyan-grey streets, warm sodium interiors and concrete neutrals, with dense blacks, restrained skin warmth and urban contrast. This is an original Zuanfilm LCS interpretation for creative evaluation, not an exact scene-by-scene reproduction, measured grade, original studio LUT or claim of affiliation.",
+  "tags": [
+    "cinema-look",
+    "90s-movie-films",
+    "1998",
+    "cyan-street",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.085794
+        ],
+        [
+          0.2,
+          0.17839
+        ],
+        [
+          0.3,
+          0.276422
+        ],
+        [
+          0.4,
+          0.378521
+        ],
+        [
+          0.5,
+          0.483321
+        ],
+        [
+          0.6,
+          0.589456
+        ],
+        [
+          0.7,
+          0.695558
+        ],
+        [
+          0.8,
+          0.800261
+        ],
+        [
+          0.9,
+          0.902197
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping with a film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.878339
+        ],
+        [
+          0.25,
+          0.909272
+        ],
+        [
+          0.5,
+          0.929407
+        ],
+        [
+          0.75,
+          0.909272
+        ],
+        [
+          1.0,
+          0.878339
+        ]
+      ],
+      "meaning": "Lightness-dependent chroma gain; six-anchor response provides localized colour identity."
+    },
+    "global_temperature": -0.033675,
+    "global_tint": -0.030451,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.0,
+          -0.002616,
+          -0.0037,
+          -0.002616,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.001623,
+          -0.002295,
+          -0.001623,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.000929,
+          -0.001314,
+          -0.000929,
+          -0.0
+        ],
+        [
+          0.0,
+          0.00095,
+          0.001343,
+          0.00095,
+          0.0
+        ],
+        [
+          0.0,
+          0.002587,
+          0.003659,
+          0.002587,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.002572,
+          -0.003638,
+          -0.002572,
+          -0.0
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.000782,
+          -0.001457,
+          -0.001737,
+          -0.001457,
+          -0.000782
+        ],
+        [
+          -0.000622,
+          -0.00116,
+          -0.001383,
+          -0.00116,
+          -0.000622
+        ],
+        [
+          0.000214,
+          0.000398,
+          0.000475,
+          0.000398,
+          0.000214
+        ],
+        [
+          0.001935,
+          0.003608,
+          0.004301,
+          0.003608,
+          0.001935
+        ],
+        [
+          0.002003,
+          0.003734,
+          0.004451,
+          0.003734,
+          0.002003
+        ],
+        [
+          -0.001601,
+          -0.002985,
+          -0.003558,
+          -0.002985,
+          -0.001601
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.926377,
+          0.93375,
+          0.936804,
+          0.93375,
+          0.926377
+        ],
+        [
+          0.932791,
+          0.940164,
+          0.943218,
+          0.940164,
+          0.932791
+        ],
+        [
+          0.96802,
+          0.975393,
+          0.978447,
+          0.975393,
+          0.96802
+        ],
+        [
+          1.113286,
+          1.120658,
+          1.123712,
+          1.120658,
+          1.113286
+        ],
+        [
+          1.086734,
+          1.094107,
+          1.097161,
+          1.094107,
+          1.086734
+        ],
+        [
+          0.949318,
+          0.956691,
+          0.959745,
+          0.956691,
+          0.949318
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.0,
+          -0.007,
+          -0.0099,
+          -0.007,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.005796,
+          -0.008197,
+          -0.005796,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.004389,
+          -0.006207,
+          -0.004389,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.003803,
+          -0.005378,
+          -0.003803,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.002277,
+          -0.003221,
+          -0.002277,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.002029,
+          -0.002869,
+          -0.002029,
+          -0.0
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.0,
+          -0.000283,
+          -0.0004,
+          -0.000283,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.001487,
+          -0.002103,
+          -0.001487,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.002894,
+          -0.004093,
+          -0.002894,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.00348,
+          -0.004922,
+          -0.00348,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.005006,
+          -0.007079,
+          -0.005006,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.005255,
+          -0.007431,
+          -0.005255,
+          -0.0
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.095,
+        "half_width": 0.14,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS interpretation based on the film’s widely recognizable visual language, genre, production design, lighting and broad cinematographic character. Curves are creative evaluations, not frame-derived measurements, original lab timing, restoration-specific transforms or studio-authored LUTs.",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI using matched source images, fixed seed and the same connected VAE. Film palette may vary substantially by scene and release/restoration."
+    }
+  },
+  "metadata": {
+    "release_year": 1998,
+    "atlas_group": "90s Movie Films",
+    "palette_family": "cyan_street",
+    "palette_direction": "Hard cyan-grey streets, warm sodium interiors and concrete neutrals, with dense blacks, restrained skin warmth and urban contrast.",
+    "reference_basis": "broadly recognized 1990s feature-film visual language",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 2.0,
+    "collection": "90s Movie Films",
+    "editorial_order": 5
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

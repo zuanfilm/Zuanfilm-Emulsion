@@ -1,0 +1,506 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.fujifilm_fp_100c",
+    "name": "Fujifilm FP-100C",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 54
+  },
+  "description": "FP-100C-inspired peel-apart instant color: smooth tonal gradation, faithful color, restrained chroma and gentle highlight compression.",
+  "tags": [
+    "Instant",
+    "Peel-Apart",
+    "Fine Gradation",
+    "Natural"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.02
+        ],
+        [
+          0.03,
+          0.040013
+        ],
+        [
+          0.07,
+          0.0685
+        ],
+        [
+          0.12,
+          0.107019
+        ],
+        [
+          0.18,
+          0.157441
+        ],
+        [
+          0.25,
+          0.22173
+        ],
+        [
+          0.34,
+          0.311844
+        ],
+        [
+          0.42,
+          0.397146
+        ],
+        [
+          0.5,
+          0.485
+        ],
+        [
+          0.58,
+          0.572854
+        ],
+        [
+          0.66,
+          0.658156
+        ],
+        [
+          0.75,
+          0.74827
+        ],
+        [
+          0.83,
+          0.821273
+        ],
+        [
+          0.9,
+          0.878775
+        ],
+        [
+          0.96,
+          0.923059
+        ],
+        [
+          1.0,
+          0.95
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.931235
+        ],
+        [
+          0.03,
+          0.932301
+        ],
+        [
+          0.07,
+          0.93504
+        ],
+        [
+          0.12,
+          0.940199
+        ],
+        [
+          0.18,
+          0.947884
+        ],
+        [
+          0.25,
+          0.957013
+        ],
+        [
+          0.34,
+          0.966341
+        ],
+        [
+          0.42,
+          0.971403
+        ],
+        [
+          0.5,
+          0.973861
+        ],
+        [
+          0.58,
+          0.974552
+        ],
+        [
+          0.66,
+          0.974144
+        ],
+        [
+          0.75,
+          0.97288
+        ],
+        [
+          0.83,
+          0.97132
+        ],
+        [
+          0.9,
+          0.969779
+        ],
+        [
+          0.96,
+          0.968417
+        ],
+        [
+          1.0,
+          0.967521
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.004,
+    "global_tint": 0.0,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.01004,
+          0.00762,
+          0.0059,
+          0.00446,
+          0.00372
+        ],
+        [
+          0.01004,
+          0.00762,
+          0.0059,
+          0.00446,
+          0.00372
+        ],
+        [
+          -0.00806,
+          -0.00749,
+          -0.0071,
+          -0.00625,
+          -0.00558
+        ],
+        [
+          -0.00604,
+          -0.00537,
+          -0.0049,
+          -0.00421,
+          -0.00372
+        ],
+        [
+          -0.00503,
+          -0.00431,
+          -0.0038,
+          -0.00319,
+          -0.00279
+        ],
+        [
+          0.01105,
+          0.00868,
+          0.007,
+          0.00548,
+          0.00465
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.965,
+          0.98,
+          0.995,
+          0.98,
+          0.98
+        ],
+        [
+          0.985,
+          1.0,
+          1.015,
+          1.0,
+          1.0
+        ],
+        [
+          0.965,
+          0.98,
+          0.995,
+          0.98,
+          0.98
+        ],
+        [
+          0.945,
+          0.96,
+          0.975,
+          0.96,
+          0.96
+        ],
+        [
+          0.965,
+          0.98,
+          0.995,
+          0.98,
+          0.98
+        ],
+        [
+          0.985,
+          1.0,
+          1.015,
+          1.0,
+          1.0
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ],
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ],
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ],
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ],
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ],
+        [
+          0.00155,
+          0.00142,
+          0.00138,
+          0.00106,
+          0.00083
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.92
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Fujifilm Professional Film Data Guide — FP-100C",
+        "url": "https://asset.fujifilm.com/www/us/files/2020-03/d52487c5c6f84e7f935c299491c5c1ff/ProfessionalFilmDataGuide.pdf",
+        "use": "Manufacturer data guide supports ISO 100 peel-apart instant color, fine grain, gradation and faithful reproduction."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "fujifilm_fp_100c",
+    "film_family": "instant_peel_apart_color",
+    "stock_speed": "ISO 100 · peel-apart instant color",
+    "authoring_intent": "Offer a natural, smooth instant-film counterpoint to the radical color profiles.",
+    "scope_note": "This is a color-response interpretation only; it does not simulate peel-apart chemistry, paper texture, print borders or development artifacts.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation"
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.demolition_man_1993",
+    "name": "Demolition Man (1993)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 30
+  },
+  "description": "Solar amber, oxidized gold and burnt orange, with warm haze and deep blue-violet countershadows. Dense shadows and strong lower-mid separation, opening into a smooth upper range. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "dystopia,-surveillance-and-engineered-societies",
+    "1993",
+    "solar_amber",
+    "deep_gamma",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.047109
+        ],
+        [
+          0.2,
+          0.123013
+        ],
+        [
+          0.3,
+          0.246044
+        ],
+        [
+          0.4,
+          0.417123
+        ],
+        [
+          0.5,
+          0.573913
+        ],
+        [
+          0.6,
+          0.711677
+        ],
+        [
+          0.7,
+          0.81837
+        ],
+        [
+          0.8,
+          0.901891
+        ],
+        [
+          0.9,
+          0.957363
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Dense shadows and strong lower-mid separation, opening into a smooth upper range."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0.779276
+        ],
+        [
+          0.25,
+          0.608095
+        ],
+        [
+          0.5,
+          0.526107
+        ],
+        [
+          0.75,
+          0.614397
+        ],
+        [
+          1,
+          0.790839
+        ]
+      ],
+      "meaning": "Solar amber, oxidized gold and burnt orange, with warm haze and deep blue-violet countershadows."
+    },
+    "global_temperature": 0.114064,
+    "global_tint": 0.029132,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.055208,
+          0.047573,
+          0.043322,
+          0.03931,
+          0.03848
+        ],
+        [
+          0.048547,
+          0.041958,
+          0.040658,
+          0.034144,
+          0.028666
+        ],
+        [
+          0.017965,
+          0.010318,
+          0.006939,
+          0.003572,
+          -0.001664
+        ],
+        [
+          -0.021853,
+          -0.025819,
+          -0.032299,
+          -0.031692,
+          -0.036269
+        ],
+        [
+          -0.031521,
+          -0.039118,
+          -0.042994,
+          -0.046514,
+          -0.052001
+        ],
+        [
+          0.003086,
+          0.002899,
+          -0.004736,
+          -0.006353,
+          -0.011171
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.006335,
+          0.009387,
+          0.010482,
+          0.013055,
+          0.017623
+        ],
+        [
+          0.01262,
+          0.014401,
+          0.018875,
+          0.019095,
+          0.023401
+        ],
+        [
+          -0.016838,
+          -0.014071,
+          -0.012466,
+          -0.009343,
+          -0.006234
+        ],
+        [
+          -0.012058,
+          -0.011782,
+          -0.009232,
+          -0.008221,
+          -0.005335
+        ],
+        [
+          -0.027278,
+          -0.024139,
+          -0.022798,
+          -0.019336,
+          -0.017341
+        ],
+        [
+          0.001364,
+          0.004096,
+          0.004463,
+          0.006963,
+          0.009754
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.052343,
+          1.083133,
+          1.105101,
+          1.143329,
+          1.167323
+        ],
+        [
+          1.238108,
+          1.27696,
+          1.294343,
+          1.3,
+          1.3
+        ],
+        [
+          0.873774,
+          0.896018,
+          0.922865,
+          0.966022,
+          0.988945
+        ],
+        [
+          0.746741,
+          0.786322,
+          0.811,
+          0.834616,
+          0.873695
+        ],
+        [
+          0.7632,
+          0.791252,
+          0.814131,
+          0.858339,
+          0.880807
+        ],
+        [
+          0.951051,
+          0.981458,
+          1.007931,
+          1.04025,
+          1.078118
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.043595,
+          0.048488,
+          0.050245,
+          0.052385,
+          0.056608
+        ],
+        [
+          0.036834,
+          0.036715,
+          0.04128,
+          0.045231,
+          0.051124
+        ],
+        [
+          0.000766,
+          0.007229,
+          0.009432,
+          0.012167,
+          0.017525
+        ],
+        [
+          -0.038299,
+          -0.033719,
+          -0.03211,
+          -0.030403,
+          -0.026323
+        ],
+        [
+          -0.053964,
+          -0.046049,
+          -0.042763,
+          -0.039692,
+          -0.038476
+        ],
+        [
+          -0.017696,
+          -0.014739,
+          -0.01238,
+          -0.008612,
+          -0.00378
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.008258,
+          0.006996,
+          0.001367,
+          0.002125,
+          0.000206
+        ],
+        [
+          0.024353,
+          0.018044,
+          0.020332,
+          0.015236,
+          0.014444
+        ],
+        [
+          -0.002714,
+          -0.00731,
+          -0.010133,
+          -0.011048,
+          -0.014383
+        ],
+        [
+          -0.030382,
+          -0.033177,
+          -0.034135,
+          -0.037084,
+          -0.039284
+        ],
+        [
+          -0.016373,
+          -0.018491,
+          -0.020468,
+          -0.02543,
+          -0.026775
+        ],
+        [
+          0.028606,
+          0.026676,
+          0.024265,
+          0.022375,
+          0.017507
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.020011,
+        "fade_end": 0.124584
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.35
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "03 Dystopia, surveillance and engineered societies",
+    "release_year": 1993,
+    "palette_family": "solar_amber",
+    "palette_direction": "Solar amber, oxidized gold and burnt orange, with warm haze and deep blue-violet countershadows.",
+    "tonal_family": "deep_gamma",
+    "tonal_intent": "Dense shadows and strong lower-mid separation, opening into a smooth upper range.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.076987,
+    "tone_curve_deviation_max": 0.11837,
+    "tone_curve_deviation_span": 0.195357,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

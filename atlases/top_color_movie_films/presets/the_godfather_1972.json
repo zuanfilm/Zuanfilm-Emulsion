@@ -1,0 +1,448 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.the_godfather_1972",
+    "name": "The Godfather (1972)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 73
+  },
+  "description": "Low-key brown-black density, translucent amber skin and occasional blue-black shadows; deliberately restrained colour. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "02",
+    "tungsten-noir",
+    "tungsten",
+    "noir",
+    "deep-shadows",
+    "low-key",
+    "olive",
+    "classic-noir"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.080893
+        ],
+        [
+          0.2,
+          0.17317
+        ],
+        [
+          0.3,
+          0.274155
+        ],
+        [
+          0.4,
+          0.381171
+        ],
+        [
+          0.5,
+          0.49154
+        ],
+        [
+          0.6,
+          0.602586
+        ],
+        [
+          0.7,
+          0.711632
+        ],
+        [
+          0.8,
+          0.816001
+        ],
+        [
+          0.9,
+          0.913016
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.821748
+        ],
+        [
+          0.25,
+          0.870346
+        ],
+        [
+          0.5,
+          0.923362
+        ],
+        [
+          0.75,
+          0.90569
+        ],
+        [
+          1.0,
+          0.830584
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.0376,
+    "global_tint": 0.00376,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.00183,
+          0.002406,
+          0.002348,
+          0.001259,
+          0.001289
+        ],
+        [
+          0.006166,
+          0.006108,
+          0.005019,
+          0.005049,
+          0.005784
+        ],
+        [
+          0.002348,
+          0.001259,
+          0.001289,
+          0.002024,
+          0.00183
+        ],
+        [
+          -0.002501,
+          -0.002471,
+          -0.001736,
+          -0.00193,
+          -0.001354
+        ],
+        [
+          0.001289,
+          0.002024,
+          0.00183,
+          0.002406,
+          0.002348
+        ],
+        [
+          0.005784,
+          0.00559,
+          0.006166,
+          0.006108,
+          0.005019
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.00366,
+          0.004813,
+          0.004695,
+          0.002519,
+          0.002578
+        ],
+        [
+          0.002933,
+          0.002815,
+          0.000639,
+          0.000698,
+          0.002168
+        ],
+        [
+          -0.006585,
+          -0.008761,
+          -0.008702,
+          -0.007232,
+          -0.00762
+        ],
+        [
+          -0.003121,
+          -0.003062,
+          -0.001592,
+          -0.00198,
+          -0.000827
+        ],
+        [
+          0.002578,
+          0.004048,
+          0.00366,
+          0.004813,
+          0.004695
+        ],
+        [
+          0.011568,
+          0.01118,
+          0.012333,
+          0.012215,
+          0.010039
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.102048,
+          1.11799,
+          1.124616,
+          1.108173,
+          1.096682
+        ],
+        [
+          1.134628,
+          1.145202,
+          1.141308,
+          1.137431,
+          1.131449
+        ],
+        [
+          0.93718,
+          0.918105,
+          0.91357,
+          0.924649,
+          0.930216
+        ],
+        [
+          1.018215,
+          1.020824,
+          1.03148,
+          1.028305,
+          1.032262
+        ],
+        [
+          1.04423,
+          1.057565,
+          1.058902,
+          1.064128,
+          1.0575
+        ],
+        [
+          1.138593,
+          1.148296,
+          1.16499,
+          1.159772,
+          1.130921
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.00559,
+          0.006166,
+          0.006108,
+          0.005019,
+          0.005049
+        ],
+        [
+          0.008046,
+          0.007988,
+          0.006899,
+          0.006929,
+          0.007664
+        ],
+        [
+          -0.001412,
+          -0.002501,
+          -0.002471,
+          -0.001736,
+          -0.00193
+        ],
+        [
+          0.001259,
+          0.001289,
+          0.002024,
+          0.00183,
+          0.002406
+        ],
+        [
+          0.003169,
+          0.003904,
+          0.00371,
+          0.004286,
+          0.004228
+        ],
+        [
+          0.002024,
+          0.00183,
+          0.002406,
+          0.002348,
+          0.001259
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.00193,
+          0.001354,
+          0.001412,
+          0.002501,
+          0.002471
+        ],
+        [
+          0.003234,
+          0.003292,
+          0.004381,
+          0.004351,
+          0.003616
+        ],
+        [
+          -0.006108,
+          -0.005019,
+          -0.005049,
+          -0.005784,
+          -0.00559
+        ],
+        [
+          -0.001259,
+          -0.001289,
+          -0.002024,
+          -0.00183,
+          -0.002406
+        ],
+        [
+          0.002471,
+          0.001736,
+          0.00193,
+          0.001354,
+          0.001412
+        ],
+        [
+          0.007376,
+          0.00757,
+          0.006994,
+          0.007052,
+          0.008141
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "ASC — On Location with The Godfather: A Discussion with Gordon Willis",
+        "url": "https://theasc.com/article/the-godfather-on-location-gordon-willis-cinematography/",
+        "role": "Primary interview on the intended brown-black, underexposed visual approach."
+      },
+      {
+        "title": "ASC — 100 Milestone Films in Cinematography of the 20th Century",
+        "url": "https://theasc.com/news/asc-unveils-list-of-100-milestone-films-in-cinematography-of-the-20th-century/",
+        "role": "Cinematography-selection context; not a ranking of colour grades."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 1972,
+    "atlas_group": "02 Photochemical auteur cinema",
+    "palette_family": "tungsten_noir",
+    "palette_direction": "Low-key brown-black density, translucent amber skin and occasional blue-black shadows; deliberately restrained colour.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

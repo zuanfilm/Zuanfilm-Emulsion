@@ -1,0 +1,505 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.kodak_ultra_color_100uc",
+    "name": "Kodak Professional Ultra Color 100UC",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 59
+  },
+  "description": "Ultra Color 100UC-inspired high-chroma negative interpretation with emphatic reds, oranges and greens, firm midtone contrast and controlled highlights.",
+  "tags": [
+    "Color Negative",
+    "Ultra Saturated",
+    "Vivid"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.012
+        ],
+        [
+          0.03,
+          0.027234
+        ],
+        [
+          0.07,
+          0.050069
+        ],
+        [
+          0.12,
+          0.083001
+        ],
+        [
+          0.18,
+          0.129441
+        ],
+        [
+          0.25,
+          0.193564
+        ],
+        [
+          0.34,
+          0.291091
+        ],
+        [
+          0.42,
+          0.389292
+        ],
+        [
+          0.5,
+          0.4935
+        ],
+        [
+          0.58,
+          0.597708
+        ],
+        [
+          0.66,
+          0.695909
+        ],
+        [
+          0.75,
+          0.793436
+        ],
+        [
+          0.83,
+          0.865841
+        ],
+        [
+          0.9,
+          0.91778
+        ],
+        [
+          0.96,
+          0.954336
+        ],
+        [
+          1.0,
+          0.975
+        ]
+      ],
+      "meaning": "Authored normalized input-lightness to output-lightness response with a stock/process-inspired toe, midtone contrast and highlight shoulder; not measured sensitometry."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.20379
+        ],
+        [
+          0.03,
+          1.209473
+        ],
+        [
+          0.07,
+          1.218685
+        ],
+        [
+          0.12,
+          1.232318
+        ],
+        [
+          0.18,
+          1.250443
+        ],
+        [
+          0.25,
+          1.271549
+        ],
+        [
+          0.34,
+          1.294694
+        ],
+        [
+          0.42,
+          1.309236
+        ],
+        [
+          0.5,
+          1.317449
+        ],
+        [
+          0.58,
+          1.319506
+        ],
+        [
+          0.66,
+          1.315916
+        ],
+        [
+          0.75,
+          1.306117
+        ],
+        [
+          0.83,
+          1.293513
+        ],
+        [
+          0.9,
+          1.280584
+        ],
+        [
+          0.96,
+          1.268849
+        ],
+        [
+          1.0,
+          1.26099
+        ]
+      ],
+      "meaning": "Authored broad chroma gain by normalized output lightness; hue-specific character is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.006,
+    "global_tint": 0.002,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.008,
+          0.0045,
+          0.002,
+          0.0005,
+          0.0
+        ],
+        [
+          0.00878,
+          0.00939,
+          0.011,
+          0.00539,
+          0.00078
+        ],
+        [
+          -0.00322,
+          0.00264,
+          0.008,
+          0.00464,
+          0.00078
+        ],
+        [
+          -0.004,
+          -0.00225,
+          -0.001,
+          -0.00025,
+          0.0
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ],
+        [
+          -0.004,
+          -0.00263,
+          -0.0025,
+          -0.00363,
+          -0.006
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.03126,
+          0.02988,
+          0.029,
+          0.02588,
+          0.02326
+        ],
+        [
+          0.02419,
+          0.02246,
+          0.0213,
+          0.01874,
+          0.01675
+        ],
+        [
+          -0.02423,
+          -0.02445,
+          -0.0247,
+          -0.02257,
+          -0.02047
+        ],
+        [
+          -0.02019,
+          -0.02021,
+          -0.0203,
+          -0.01849,
+          -0.01675
+        ],
+        [
+          -0.0121,
+          -0.01173,
+          -0.0115,
+          -0.01033,
+          -0.0093
+        ],
+        [
+          0.02419,
+          0.02246,
+          0.0213,
+          0.01874,
+          0.01675
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.325,
+          1.34,
+          1.355,
+          1.34,
+          1.34
+        ],
+        [
+          1.255,
+          1.27,
+          1.285,
+          1.27,
+          1.27
+        ],
+        [
+          1.225,
+          1.24,
+          1.255,
+          1.24,
+          1.24
+        ],
+        [
+          1.065,
+          1.08,
+          1.095,
+          1.08,
+          1.08
+        ],
+        [
+          1.105,
+          1.12,
+          1.135,
+          1.12,
+          1.12
+        ],
+        [
+          1.185,
+          1.2,
+          1.215,
+          1.2,
+          1.2
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ],
+        [
+          0.00233,
+          0.00213,
+          0.00207,
+          0.00159,
+          0.00125
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ],
+        [
+          0.00064,
+          0.00078,
+          0.00095,
+          0.00068,
+          0.00044
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.13,
+        "strength": 0.66
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone/chroma/hue response informed by the cited stock/process identity and described character. No measured sensitometry or scanned reference target was used.",
+    "confidence": "experimental_candidate_pending_visual_host_validation",
+    "sources": [
+      {
+        "title": "Kodak Professional Ultra Color Films 100UC and 400UC E-4035 datasheet",
+        "url": "https://filmcolors.org/wp-content/uploads/2025/12/KODAK-Professional-Ultra-Color-Films-100-and-400UC_E-4035.pdf",
+        "use": "Manufacturer datasheet supports the product identity and vivid color/high saturation positioning."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_krea2_host_validation",
+      "target_profiles": [
+        "Krea2",
+        "MiniMax H3 / P-H3 VAE"
+      ],
+      "notes": "New 0.9.2-alpha.2 authored look candidate. Numeric response is a creative interpretation, not a measured stock fingerprint or manufacturer-certified emulation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "kodak_ultra_color_100uc",
+    "film_family": "color_negative",
+    "stock_speed": "ISO 100 · color negative",
+    "authoring_intent": "Provide a strong consumer-negative color punch with primary and secondary color separation beyond the existing catalog.",
+    "scope_note": "This is a creative response interpretation of the discontinued 100UC stock, not a measured sensitometric recreation.",
+    "catalog_release": "0.9.2-alpha.2",
+    "response_status": "authored_candidate_pending_visual_validation"
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

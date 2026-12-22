@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.a_i_artificial_intelligence_2001",
+    "name": "A.I. Artificial Intelligence (2001)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 8
+  },
+  "description": "Sterile porcelain, frozen cyan and blue-white fluorescence, with restrained skinless warmth and precise blacks. A hard lower contrast zone followed by an unusually steep central transition and open highlights. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "artificial-minds,-robots-and-synthetic-life",
+    "2001",
+    "clinical_ice",
+    "split_midpoint",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.049769
+        ],
+        [
+          0.2,
+          0.125965
+        ],
+        [
+          0.3,
+          0.243278
+        ],
+        [
+          0.4,
+          0.390876
+        ],
+        [
+          0.5,
+          0.555704
+        ],
+        [
+          0.6,
+          0.720113
+        ],
+        [
+          0.7,
+          0.837194
+        ],
+        [
+          0.8,
+          0.910858
+        ],
+        [
+          0.9,
+          0.958535
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A hard lower contrast zone followed by an unusually steep central transition and open highlights."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.546922
+        ],
+        [
+          0.25,
+          1.569574
+        ],
+        [
+          0.5,
+          1.29843
+        ],
+        [
+          0.75,
+          0.82454
+        ],
+        [
+          1,
+          0.50557
+        ]
+      ],
+      "meaning": "Sterile porcelain, frozen cyan and blue-white fluorescence, with restrained skinless warmth and precise blacks."
+    },
+    "global_temperature": -0.114422,
+    "global_tint": -0.031192,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.004289,
+          -0.00762,
+          -0.011176,
+          -0.016707,
+          -0.022162
+        ],
+        [
+          0.001207,
+          -0.003637,
+          -0.006167,
+          -0.008495,
+          -0.016612
+        ],
+        [
+          0.015923,
+          0.011148,
+          0.007853,
+          0.002849,
+          -0.002957
+        ],
+        [
+          0.036356,
+          0.028909,
+          0.026734,
+          0.024489,
+          0.016836
+        ],
+        [
+          -0.002301,
+          -0.008275,
+          -0.012431,
+          -0.013427,
+          -0.018754
+        ],
+        [
+          -0.014194,
+          -0.016741,
+          -0.01991,
+          -0.023153,
+          -0.031227
+        ]
+      ],
+      "hue_shift": [
+        [
+          -0.012186,
+          -0.008752,
+          -0.007523,
+          -0.005632,
+          -0.003929
+        ],
+        [
+          -0.015187,
+          -0.010987,
+          -0.008024,
+          -0.006368,
+          -0.002736
+        ],
+        [
+          -0.014144,
+          -0.011968,
+          -0.008047,
+          -0.007951,
+          -0.003866
+        ],
+        [
+          0.006638,
+          0.011986,
+          0.014072,
+          0.015616,
+          0.016549
+        ],
+        [
+          -0.027301,
+          -0.022466,
+          -0.022358,
+          -0.019263,
+          -0.015169
+        ],
+        [
+          -0.018314,
+          -0.01371,
+          -0.012531,
+          -0.010846,
+          -0.005892
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.716279,
+          0.74676,
+          0.766736,
+          0.808134,
+          0.831806
+        ],
+        [
+          0.7,
+          0.727655,
+          0.76031,
+          0.793896,
+          0.823098
+        ],
+        [
+          0.748457,
+          0.773807,
+          0.807791,
+          0.843779,
+          0.868583
+        ],
+        [
+          1.04424,
+          1.075427,
+          1.11236,
+          1.138257,
+          1.170447
+        ],
+        [
+          1.213769,
+          1.23675,
+          1.263873,
+          1.3,
+          1.3
+        ],
+        [
+          0.827565,
+          0.868761,
+          0.886787,
+          0.919904,
+          0.947468
+        ]
+      ],
+      "temperature_bias": [
+        [
+          -0.059528,
+          -0.053253,
+          -0.053174,
+          -0.048827,
+          -0.044742
+        ],
+        [
+          -0.044008,
+          -0.036894,
+          -0.035812,
+          -0.031591,
+          -0.027788
+        ],
+        [
+          -0.022439,
+          -0.019286,
+          -0.015347,
+          -0.011815,
+          -0.00994
+        ],
+        [
+          0.021176,
+          0.024256,
+          0.028952,
+          0.032983,
+          0.036331
+        ],
+        [
+          0.047822,
+          0.052499,
+          0.054104,
+          0.059612,
+          0.058895
+        ],
+        [
+          0.001777,
+          0.004817,
+          0.007931,
+          0.013557,
+          0.014986
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.001808,
+          -0.008665,
+          -0.010769,
+          -0.011557,
+          -0.014134
+        ],
+        [
+          -0.01215,
+          -0.016677,
+          -0.019838,
+          -0.021283,
+          -0.021993
+        ],
+        [
+          -0.0053,
+          -0.006875,
+          -0.009073,
+          -0.009573,
+          -0.015052
+        ],
+        [
+          0.012059,
+          0.011797,
+          0.009138,
+          0.006968,
+          0.006053
+        ],
+        [
+          0.029715,
+          0.029305,
+          0.027678,
+          0.023968,
+          0.020242
+        ],
+        [
+          0.010611,
+          0.005755,
+          0.007019,
+          0.002291,
+          -0.001081
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.017657,
+        "fade_end": 0.176578
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "07 Artificial minds, robots and synthetic life",
+    "release_year": 2001,
+    "palette_family": "clinical_ice",
+    "palette_direction": "Sterile porcelain, frozen cyan and blue-white fluorescence, with restrained skinless warmth and precise blacks.",
+    "tonal_family": "split_midpoint",
+    "tonal_intent": "A hard lower contrast zone followed by an unusually steep central transition and open highlights.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": -0.074035,
+    "tone_curve_deviation_max": 0.137194,
+    "tone_curve_deviation_span": 0.211229,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

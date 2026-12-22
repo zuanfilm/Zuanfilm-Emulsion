@@ -1,0 +1,1002 @@
+[
+  {
+    "label": "001 · 12 Monkeys (1995)",
+    "id": "cinema.90s.12_monkeys_1995",
+    "file": "12_monkeys_1995.json",
+    "name": "12 Monkeys (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "dirty_cyan",
+    "description": "Dirty cyan, industrial grey-green and nicotine yellow, with desaturated skin, hard fluorescent contrast and dense, uneasy shadows."
+  },
+  {
+    "label": "002 · A Brighter Summer Day (1991)",
+    "id": "cinema.90s.a_brighter_summer_day_1991",
+    "file": "a_brighter_summer_day_1991.json",
+    "name": "A Brighter Summer Day (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "soft_natural",
+    "description": "Soft Taiwanese daylight, faded greens, dusty schoolyard neutrals and warm practical lamps; restrained saturation and long, gentle tonal transitions."
+  },
+  {
+    "label": "003 · Aladdin (1992)",
+    "id": "cinema.90s.aladdin_1992",
+    "file": "aladdin_1992.json",
+    "name": "Aladdin (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "vivid_primary",
+    "description": "Sapphire blue, ruby, gold and vivid turquoise with theatrical colour separation, warm luminous highlights and saturated animated shadows."
+  },
+  {
+    "label": "004 · American Beauty (1999)",
+    "id": "cinema.90s.american_beauty_1999",
+    "file": "american_beauty_1999.json",
+    "name": "American Beauty (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "saturated_red",
+    "description": "Velvet crimson, rose red, deep green and warm suburban amber, with selective saturated accents and polished, controlled tonal depth."
+  },
+  {
+    "label": "005 · American History X (1998)",
+    "id": "cinema.90s.american_history_x_1998",
+    "file": "american_history_x_1998.json",
+    "name": "American History X (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "cyan_street",
+    "description": "Hard cyan-grey streets, warm sodium interiors and concrete neutrals, with dense blacks, restrained skin warmth and urban contrast."
+  },
+  {
+    "label": "006 · Apollo 13 (1995)",
+    "id": "cinema.90s.apollo_13_1995",
+    "file": "apollo_13_1995.json",
+    "name": "Apollo 13 (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "steel_blue",
+    "description": "Cool cockpit cyan, metallic blue-grey and warm practical amber, with clean highlight separation and disciplined low-chroma skin."
+  },
+  {
+    "label": "007 · Audition (1999)",
+    "id": "cinema.90s.audition_1999",
+    "file": "audition_1999.json",
+    "name": "Audition (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "muted_amber",
+    "description": "Soft domestic cream, muted olive and warm beige that gradually gives way to cold blue-grey and sharper shadow contrast."
+  },
+  {
+    "label": "008 · Babe (1995)",
+    "id": "cinema.90s.babe_1995",
+    "file": "babe_1995.json",
+    "name": "Babe (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "pastel",
+    "description": "Fresh leaf green, warm cream, soft pink and gentle barnwood brown, with bright natural colour and a delicate, family-film tonal curve."
+  },
+  {
+    "label": "009 · Back to the Future Part III (1990)",
+    "id": "cinema.90s.back_to_the_future_part_iii_1990",
+    "file": "back_to_the_future_part_iii_1990.json",
+    "name": "Back to the Future Part III (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "warm_amber",
+    "description": "Sun-bleached frontier gold, tobacco leather and warm daylight, with restrained cyan in open skies and a gently softened highlight shoulder."
+  },
+  {
+    "label": "010 · Barton Fink (1991)",
+    "id": "cinema.90s.barton_fink_1991",
+    "file": "barton_fink_1991.json",
+    "name": "Barton Fink (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "tungsten_noir",
+    "description": "Sickly hotel amber, nicotine beige and deep umber shadows, with compressed green-yellow mids and a claustrophobic, low-key tonal curve."
+  },
+  {
+    "label": "011 · Batman Returns (1992)",
+    "id": "cinema.90s.batman_returns_1992",
+    "file": "batman_returns_1992.json",
+    "name": "Batman Returns (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "cold_blue",
+    "description": "Cold blue-black Gotham, steel cyan, sickly green and selective red accents, with dense shadow mass and crisp highlight contrast."
+  },
+  {
+    "label": "012 · Beauty and the Beast (1991)",
+    "id": "cinema.90s.beauty_and_the_beast_1991",
+    "file": "beauty_and_the_beast_1991.json",
+    "name": "Beauty and the Beast (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "vivid_primary",
+    "description": "Rich animated gold, ruby, royal blue and enchanted emerald, with clean primaries, luminous highlights and controlled dark separation."
+  },
+  {
+    "label": "013 · Before Sunrise (1995)",
+    "id": "cinema.90s.before_sunrise_1995",
+    "file": "before_sunrise_1995.json",
+    "name": "Before Sunrise (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "golden_amber",
+    "description": "Golden European dusk, warm skin, muted city stone and soft blue evening shade, with intimate naturalistic contrast and amber midtones."
+  },
+  {
+    "label": "014 · Boogie Nights (1997)",
+    "id": "cinema.90s.boogie_nights_1997",
+    "file": "boogie_nights_1997.json",
+    "name": "Boogie Nights (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "saturated_floral",
+    "description": "Warm skin, sunset pink, amber tungsten and saturated 1970s-inspired colour, with luminous highlights and a bold but smooth midrange."
+  },
+  {
+    "label": "015 · Bound (1996)",
+    "id": "cinema.90s.bound_1996",
+    "file": "bound_1996.json",
+    "name": "Bound (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "noir_magenta",
+    "description": "Deep burgundy, smoky magenta, cool blue-black and warm practical red, with glossy shadow colour and strong low-key separation."
+  },
+  {
+    "label": "016 · Breaking the Waves (1996)",
+    "id": "cinema.90s.breaking_the_waves_1996",
+    "file": "breaking_the_waves_1996.json",
+    "name": "Breaking the Waves (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "cold_blue",
+    "description": "Cold North Atlantic blue, pale grey sky and muted earthy skin, with soft daylight, restrained saturation and a subtle highlight veil."
+  },
+  {
+    "label": "017 · Candyman (1992)",
+    "id": "cinema.90s.candyman_1992",
+    "file": "candyman_1992.json",
+    "name": "Candyman (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "amber_red",
+    "description": "Honeyed amber, blood red and smoke-brown interiors against cool urban blue-grey, with rich low-light warmth and restrained chroma."
+  },
+  {
+    "label": "018 · Cape Fear (1991)",
+    "id": "cinema.90s.cape_fear_1991",
+    "file": "cape_fear_1991.json",
+    "name": "Cape Fear (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "green_yellow_noir",
+    "description": "Unsettling swamp-green, nicotine yellow and hard amber highlights over near-black shadows; aggressive local colour and a compressed low-key image."
+  },
+  {
+    "label": "019 · Casino (1995)",
+    "id": "cinema.90s.casino_1995",
+    "file": "casino_1995.json",
+    "name": "Casino (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "amber_red",
+    "description": "Casino gold, ruby red, neon pink and deep velvet black, with rich tungsten skin, saturated highlights and polished high-contrast colour."
+  },
+  {
+    "label": "020 · Clerks (1994)",
+    "id": "cinema.90s.clerks_1994",
+    "file": "clerks_1994.json",
+    "name": "Clerks (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "monochrome",
+    "description": "High-contrast black-and-white convenience-store texture, neutral grey mids, crisp edge separation and an intentionally narrow tonal palette."
+  },
+  {
+    "label": "021 · Crash (1996)",
+    "id": "cinema.90s.crash_1996",
+    "file": "crash_1996.json",
+    "name": "Crash (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "metallic_cool",
+    "description": "Cold metallic grey, bruised blue and muted skin with sharp specular highlights, low chroma and a distinctly hard, urban tonal profile."
+  },
+  {
+    "label": "022 · Dances with Wolves (1990)",
+    "id": "cinema.90s.dances_with_wolves_1990",
+    "file": "dances_with_wolves_1990.json",
+    "name": "Dances with Wolves (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "earth_muted",
+    "description": "Expansive prairie ochres, natural greens and cool atmospheric distance; low-chroma earth tones with open highlights and soft shadow transitions."
+  },
+  {
+    "label": "023 · Dark City (1998)",
+    "id": "cinema.90s.dark_city_1998",
+    "file": "dark_city_1998.json",
+    "name": "Dark City (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "noir_cyan",
+    "description": "Deep midnight cyan, inky black, pale tungsten and sickly green, with graphic shadows and isolated saturated colour."
+  },
+  {
+    "label": "024 · Dazed and Confused (1993)",
+    "id": "cinema.90s.dazed_and_confused_1993",
+    "file": "dazed_and_confused_1993.json",
+    "name": "Dazed and Confused (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "warm_summer",
+    "description": "Hazy late-summer gold, warm skin, faded denim blue and soft foliage green, with gentle contrast and a nostalgic, sun-warmed midrange."
+  },
+  {
+    "label": "025 · Dead Man (1995)",
+    "id": "cinema.90s.dead_man_1995",
+    "file": "dead_man_1995.json",
+    "name": "Dead Man (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "monochrome",
+    "description": "Weathered silver monochrome, smoky grey, crushed black and pale highlights, with a grainy, low-saturation tonal interpretation."
+  },
+  {
+    "label": "026 · Delicatessen (1991)",
+    "id": "cinema.90s.delicatessen_1991",
+    "file": "delicatessen_1991.json",
+    "name": "Delicatessen (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "surreal_amber",
+    "description": "Sepia ochre, oxidized red, dirty mustard and shadowed teal, with theatrical warm-cool separation and dense, storybook contrast."
+  },
+  {
+    "label": "027 · Dreams (1990)",
+    "id": "cinema.90s.dreams_1990",
+    "file": "dreams_1990.json",
+    "name": "Dreams (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "vivid_primary",
+    "description": "Painterly, chapter-specific colour fields: saturated vermilion, cobalt, yellow and emerald, balanced by deep, composed blacks and luminous midtones."
+  },
+  {
+    "label": "028 · Eyes Wide Shut (1999)",
+    "id": "cinema.90s.eyes_wide_shut_1999",
+    "file": "eyes_wide_shut_1999.json",
+    "name": "Eyes Wide Shut (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "tungsten_noir",
+    "description": "Dense tungsten amber, lacquered red, dark wood and cool night-blue, with rich low-light colour and a smooth, controlled shoulder."
+  },
+  {
+    "label": "029 · Farewell My Concubine (1993)",
+    "id": "cinema.90s.farewell_my_concubine_1993",
+    "file": "farewell_my_concubine_1993.json",
+    "name": "Farewell My Concubine (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "theatrical_red",
+    "description": "Lacquered crimson, theatrical vermilion, antique gold and deep jade, with sumptuous saturation and layered interior shadows."
+  },
+  {
+    "label": "030 · Fargo (1996)",
+    "id": "cinema.90s.fargo_1996",
+    "file": "fargo_1996.json",
+    "name": "Fargo (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "snow_olive",
+    "description": "Snow white, muted olive, pale beige and subdued red, with cold daylight, dry contrast and a carefully restrained colour range."
+  },
+  {
+    "label": "031 · Fear and Loathing in Las Vegas (1998)",
+    "id": "cinema.90s.fear_and_loathing_in_las_vegas_1998",
+    "file": "fear_and_loathing_in_las_vegas_1998.json",
+    "name": "Fear and Loathing in Las Vegas (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "acid_neon",
+    "description": "Acid green, hot magenta, electric yellow and desert orange, with exaggerated chroma, unstable colour balance and punchy tonal contrast."
+  },
+  {
+    "label": "032 · Fight Club (1999)",
+    "id": "cinema.90s.fight_club_1999",
+    "file": "fight_club_1999.json",
+    "name": "Fight Club (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "olive_tobacco",
+    "description": "Grimy green, nicotine yellow, dirty concrete and bruised skin tones, with heavy contrast, low-key shadows and unstable fluorescent colour."
+  },
+  {
+    "label": "033 · Forrest Gump (1994)",
+    "id": "cinema.90s.forrest_gump_1994",
+    "file": "forrest_gump_1994.json",
+    "name": "Forrest Gump (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "warm_amber",
+    "description": "Warm southern sunlight, golden grass, soft green landscapes and gentle amber skin, with open highlights and a smooth nostalgic tonal curve."
+  },
+  {
+    "label": "034 · Gattaca (1997)",
+    "id": "cinema.90s.gattaca_1997",
+    "file": "gattaca_1997.json",
+    "name": "Gattaca (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "steel_blue",
+    "description": "Cool silver, pale cyan, desaturated beige and precise skin warmth, with clean geometry, restrained saturation and smooth, clinical contrast."
+  },
+  {
+    "label": "035 · Good Will Hunting (1997)",
+    "id": "cinema.90s.good_will_hunting_1997",
+    "file": "good_will_hunting_1997.json",
+    "name": "Good Will Hunting (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "natural_warm",
+    "description": "Warm Boston brick, amber interiors and natural skin against slate-blue winter exteriors, with gentle contrast and believable midtone colour."
+  },
+  {
+    "label": "036 · Goodfellas (1990)",
+    "id": "cinema.90s.goodfellas_1990",
+    "file": "goodfellas_1990.json",
+    "name": "Goodfellas (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "tungsten_noir",
+    "description": "Warm tungsten interiors, tobacco browns and amber skin against dense neutral-black shadows, with firm midtone contrast and restrained colour."
+  },
+  {
+    "label": "037 · Groundhog Day (1993)",
+    "id": "cinema.90s.groundhog_day_1993",
+    "file": "groundhog_day_1993.json",
+    "name": "Groundhog Day (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "cool_blue_pastel",
+    "description": "Winter blue, frosted white and muted town greens warmed by amber interiors, with soft highlights and gently lifted low tones."
+  },
+  {
+    "label": "038 · Hard Boiled (1992)",
+    "id": "cinema.90s.hard_boiled_1992",
+    "file": "hard_boiled_1992.json",
+    "name": "Hard Boiled (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "cyan_red_action",
+    "description": "Hard cyan daylight, tungsten amber and saturated red accents with deep black levels, strong micro-contrast and energetic warm-cool separation."
+  },
+  {
+    "label": "039 · Heat (1995)",
+    "id": "cinema.90s.heat_1995",
+    "file": "heat_1995.json",
+    "name": "Heat (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "teal_cyan",
+    "description": "Cool blue city nights, cyan steel, warm sodium streetlights and amber skin, with deep blacks and clean nocturnal separation."
+  },
+  {
+    "label": "040 · Independence Day (1996)",
+    "id": "cinema.90s.independence_day_1996",
+    "file": "independence_day_1996.json",
+    "name": "Independence Day (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "steel_blue",
+    "description": "Clean aerospace blue, bright white highlights, neutral skin and warm firelight, with broad blockbuster contrast and vivid but controlled primaries."
+  },
+  {
+    "label": "041 · Jackie Brown (1997)",
+    "id": "cinema.90s.jackie_brown_1997",
+    "file": "jackie_brown_1997.json",
+    "name": "Jackie Brown (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "honey_amber",
+    "description": "Honeyed amber, tobacco brown, warm cream and muted olive, with soft practical light, relaxed saturation and a gentle vintage tonal curve."
+  },
+  {
+    "label": "042 · JFK (1991)",
+    "id": "cinema.90s.jfk_1991",
+    "file": "jfk_1991.json",
+    "name": "JFK (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "olive_green",
+    "description": "Archival olive, muted yellow-green, tobacco and cold blue-grey, with layered period warmth and a slightly lifted, documentary-like midtone range."
+  },
+  {
+    "label": "043 · Jurassic Park (1993)",
+    "id": "cinema.90s.jurassic_park_1993",
+    "file": "jurassic_park_1993.json",
+    "name": "Jurassic Park (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "forest_green",
+    "description": "Deep tropical green, humid cyan atmosphere, warm amber practical light and natural skin, with a restrained filmic shoulder and rich foliage."
+  },
+  {
+    "label": "044 · L.A. Confidential (1997)",
+    "id": "cinema.90s.l_a_confidential_1997",
+    "file": "l_a_confidential_1997.json",
+    "name": "L.A. Confidential (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "tungsten_noir",
+    "description": "Tungsten gold, deep burgundy, tobacco and cool midnight blue, with glossy noir blacks and controlled period-saturated highlights."
+  },
+  {
+    "label": "045 · La Haine (1995)",
+    "id": "cinema.90s.la_haine_1995",
+    "file": "la_haine_1995.json",
+    "name": "La Haine (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "monochrome",
+    "description": "Hard black-and-white street contrast, neutral concrete midtones and firm shadow density, with a gritty but controlled silver response."
+  },
+  {
+    "label": "046 · Leon: The Professional (1994)",
+    "id": "cinema.90s.leon_the_professional_1994",
+    "file": "leon_the_professional_1994.json",
+    "name": "Leon: The Professional (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "teal_cyan",
+    "description": "Cool Parisian blue-green shadows, muted tungsten interiors and warm skin highlights, with firm blacks and restrained, elegant colour."
+  },
+  {
+    "label": "047 · Lock, Stock and Two Smoking Barrels (1998)",
+    "id": "cinema.90s.lock_stock_and_two_smoking_barrels_1998",
+    "file": "lock_stock_and_two_smoking_barrels_1998.json",
+    "name": "Lock, Stock and Two Smoking Barrels (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "olive_tobacco",
+    "description": "Tobacco brown, dirty olive, muted amber and cool steel-blue accents, with gritty low-key interiors and firm midtone contrast."
+  },
+  {
+    "label": "048 · Lost Highway (1997)",
+    "id": "cinema.90s.lost_highway_1997",
+    "file": "lost_highway_1997.json",
+    "name": "Lost Highway (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "night_blue",
+    "description": "Inky blue-black, bruised violet, sodium amber and deep red, with low-key density and unstable nocturnal colour separation."
+  },
+  {
+    "label": "049 · Magnolia (1999)",
+    "id": "cinema.90s.magnolia_1999",
+    "file": "magnolia_1999.json",
+    "name": "Magnolia (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "amber_cyan",
+    "description": "Warm amber interiors and sodium streetlight offset by cool cyan-grey rain, with natural skin and emotionally heightened midtone contrast."
+  },
+  {
+    "label": "050 · Malcolm X (1992)",
+    "id": "cinema.90s.malcolm_x_1992",
+    "file": "malcolm_x_1992.json",
+    "name": "Malcolm X (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "warm_amber",
+    "description": "Golden period interiors, deep brown and warm skin tones, balanced with cool slate shadows and a dignified, moderately strong contrast curve."
+  },
+  {
+    "label": "051 · Miller's Crossing (1990)",
+    "id": "cinema.90s.miller_s_crossing_1990",
+    "file": "miller_s_crossing_1990.json",
+    "name": "Miller's Crossing (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "tobacco_noir",
+    "description": "Muted tobacco, walnut brown and smoky olive with low-key interiors, subtle warm highlights and deep but legible shadow density."
+  },
+  {
+    "label": "052 · Misery (1990)",
+    "id": "cinema.90s.misery_1990",
+    "file": "misery_1990.json",
+    "name": "Misery (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "cold_interior",
+    "description": "Sterile winter blue-grey, pale wood and cold interior whites with restrained chroma, compressed highlights and a tense shadow floor."
+  },
+  {
+    "label": "053 · Mulan (1998)",
+    "id": "cinema.90s.mulan_1998",
+    "file": "mulan_1998.json",
+    "name": "Mulan (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "saturated_red",
+    "description": "Imperial red, gold, jade and cool blue, with rich animated colour blocks, luminous highlights and strong hue separation."
+  },
+  {
+    "label": "054 · Natural Born Killers (1994)",
+    "id": "cinema.90s.natural_born_killers_1994",
+    "file": "natural_born_killers_1994.json",
+    "name": "Natural Born Killers (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "neon_cyber",
+    "description": "Acidic yellow-green, saturated red, hot amber and abrupt cyan shifts, with aggressive chroma, unstable colour temperature and hard tonal transitions."
+  },
+  {
+    "label": "055 · Office Space (1999)",
+    "id": "cinema.90s.office_space_1999",
+    "file": "office_space_1999.json",
+    "name": "Office Space (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "office_gray",
+    "description": "Muted office beige, cool fluorescent green, neutral grey and subdued skin, with flat institutional light and restrained chroma."
+  },
+  {
+    "label": "056 · Orlando (1992)",
+    "id": "cinema.90s.orlando_1992",
+    "file": "orlando_1992.json",
+    "name": "Orlando (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "pastel",
+    "description": "Powder blue, pale rose, soft green and antique cream, with restrained saturation, luminous whites and an airy, elegant tonal response."
+  },
+  {
+    "label": "057 · Princess Mononoke (1997)",
+    "id": "cinema.90s.princess_mononoke_1997",
+    "file": "princess_mononoke_1997.json",
+    "name": "Princess Mononoke (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "forest_green",
+    "description": "Lush forest emerald, moss, misty cyan and earthy ochre, with naturalistic saturation and deep organic shadow colour."
+  },
+  {
+    "label": "058 · Pulp Fiction (1994)",
+    "id": "cinema.90s.pulp_fiction_1994",
+    "file": "pulp_fiction_1994.json",
+    "name": "Pulp Fiction (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "warm_tungsten",
+    "description": "Tungsten amber, creamy skin, rich reds and neutral black, with punchy midtone contrast and selective saturation rather than a global colour wash."
+  },
+  {
+    "label": "059 · Reservoir Dogs (1992)",
+    "id": "cinema.90s.reservoir_dogs_1992",
+    "file": "reservoir_dogs_1992.json",
+    "name": "Reservoir Dogs (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "noir",
+    "description": "Neutral black, cool grey and restrained blood red with tight midtone separation, subdued chroma and hard, compact shadows."
+  },
+  {
+    "label": "060 · Romeo + Juliet (1996)",
+    "id": "cinema.90s.romeo_plus_juliet_1996",
+    "file": "romeo_plus_juliet_1996.json",
+    "name": "Romeo + Juliet (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "neon_red",
+    "description": "Electric red, saturated blue, hot gold and turquoise, with music-video colour energy, deep blacks and luminous highlight accents."
+  },
+  {
+    "label": "061 · Run Lola Run (1998)",
+    "id": "cinema.90s.run_lola_run_1998",
+    "file": "run_lola_run_1998.json",
+    "name": "Run Lola Run (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "neon_red",
+    "description": "Signal red, cyan, yellow and hard city green, with punchy contrast, saturated motion cues and an energetic graphic palette."
+  },
+  {
+    "label": "062 · Rushmore (1998)",
+    "id": "cinema.90s.rushmore_1998",
+    "file": "rushmore_1998.json",
+    "name": "Rushmore (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "pastel",
+    "description": "Mustard yellow, brick red, dusty rose and muted school-green, with even light, restrained saturation and a neat, stage-like tonal response."
+  },
+  {
+    "label": "063 · Saving Private Ryan (1998)",
+    "id": "cinema.90s.saving_private_ryan_1998",
+    "file": "saving_private_ryan_1998.json",
+    "name": "Saving Private Ryan (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "desaturated_war",
+    "description": "Desaturated olive, cold grey, muted earth and pale skin, with low chroma, hard documentary contrast and a restrained highlight ceiling."
+  },
+  {
+    "label": "064 · Schindler's List (1993)",
+    "id": "cinema.90s.schindler_s_list_1993",
+    "file": "schindler_s_list_1993.json",
+    "name": "Schindler's List (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "monochrome",
+    "description": "Silver-grey monochrome with dense black, luminous white and carefully controlled tonal gradation; colour remains largely absent except as a deliberate isolated accent."
+  },
+  {
+    "label": "065 · Scream (1996)",
+    "id": "cinema.90s.scream_1996",
+    "file": "scream_1996.json",
+    "name": "Scream (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "cool_blue_pastel",
+    "description": "Cool suburban blue, muted foliage green, warm interior amber and pale skin, with sharp suspenseful contrast and restrained chroma."
+  },
+  {
+    "label": "066 · Short Cuts (1993)",
+    "id": "cinema.90s.short_cuts_1993",
+    "file": "short_cuts_1993.json",
+    "name": "Short Cuts (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "muted_california",
+    "description": "Soft California daylight, dusty pastel skin, sage green and warm grey concrete, with subtle saturation and a calm, unforced tonal range."
+  },
+  {
+    "label": "067 · Taste of Cherry (1997)",
+    "id": "cinema.90s.taste_of_cherry_1997",
+    "file": "taste_of_cherry_1997.json",
+    "name": "Taste of Cherry (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "desert_earth",
+    "description": "Dusty beige, pale ochre, muted green and soft sky grey, with low chroma, restrained contrast and an open, contemplative tonal range."
+  },
+  {
+    "label": "068 · Terminator 2: Judgment Day (1991)",
+    "id": "cinema.90s.terminator_2_judgment_day_1991",
+    "file": "terminator_2_judgment_day_1991.json",
+    "name": "Terminator 2: Judgment Day (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "teal_cyan",
+    "description": "Steel cyan, sodium amber and cool industrial blue, with crisp contrast, controlled skin warmth and deep metallic shadows."
+  },
+  {
+    "label": "069 · The Age of Innocence (1993)",
+    "id": "cinema.90s.the_age_of_innocence_1993",
+    "file": "the_age_of_innocence_1993.json",
+    "name": "The Age of Innocence (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "pastel",
+    "description": "Muted rose, antique gold, powder blue and cream, with delicate fabric colour, candle-warm interiors and a refined soft-contrast curve."
+  },
+  {
+    "label": "070 · The Big Lebowski (1998)",
+    "id": "cinema.90s.the_big_lebowski_1998",
+    "file": "the_big_lebowski_1998.json",
+    "name": "The Big Lebowski (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "natural_olive",
+    "description": "Warm wood, muted olive, amber lamps and dusty blue-grey, with relaxed mids, soft practical highlights and understated saturation."
+  },
+  {
+    "label": "071 · The Craft (1996)",
+    "id": "cinema.90s.the_craft_1996",
+    "file": "the_craft_1996.json",
+    "name": "The Craft (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "gothic_blue",
+    "description": "Deep violet, occult blue, forest green and candlelit amber with cool shadow density, selective saturated accents and a soft gothic atmosphere."
+  },
+  {
+    "label": "072 · The Crow (1994)",
+    "id": "cinema.90s.the_crow_1994",
+    "file": "the_crow_1994.json",
+    "name": "The Crow (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "monochrome",
+    "description": "Cold silver-blue night, near-black architecture and isolated crimson, with heavy contrast, compressed chroma and luminous wet highlights."
+  },
+  {
+    "label": "073 · The English Patient (1996)",
+    "id": "cinema.90s.the_english_patient_1996",
+    "file": "the_english_patient_1996.json",
+    "name": "The English Patient (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "desert_ochre",
+    "description": "Sunlit sand, burnt sienna, linen cream and Mediterranean blue, with warm luminous highlights and soft, dusty tonal transitions."
+  },
+  {
+    "label": "074 · The Fifth Element (1997)",
+    "id": "cinema.90s.the_fifth_element_1997",
+    "file": "the_fifth_element_1997.json",
+    "name": "The Fifth Element (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "neon_cyber",
+    "description": "Electric orange, cyan, magenta and vivid primary colour against deep blue-black, with a bold futuristic palette and hard tonal separation."
+  },
+  {
+    "label": "075 · The Fisher King (1991)",
+    "id": "cinema.90s.the_fisher_king_1991",
+    "file": "the_fisher_king_1991.json",
+    "name": "The Fisher King (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "surreal_amber",
+    "description": "Dreamlike New York winter blues, warm amber interiors and vivid red storybook accents, with expressive colour shifts and soft atmospheric highlights."
+  },
+  {
+    "label": "076 · The Green Mile (1999)",
+    "id": "cinema.90s.the_green_mile_1999",
+    "file": "the_green_mile_1999.json",
+    "name": "The Green Mile (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "olive_green",
+    "description": "Muted olive, warm sepia, soft amber practicals and cool institutional green, with deep but open shadows and gentle highlight roll-off."
+  },
+  {
+    "label": "077 · The Grifters (1990)",
+    "id": "cinema.90s.the_grifters_1990",
+    "file": "the_grifters_1990.json",
+    "name": "The Grifters (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "tobacco_noir",
+    "description": "Mustard restaurant light, tobacco interiors, cold blue-black exteriors and tight red accents, with low-key contrast and restrained saturation."
+  },
+  {
+    "label": "078 · The Hunchback of Notre Dame (1996)",
+    "id": "cinema.90s.the_hunchback_of_notre_dame_1996",
+    "file": "the_hunchback_of_notre_dame_1996.json",
+    "name": "The Hunchback of Notre Dame (1996)",
+    "year": 1996,
+    "group": "90s Movie Films",
+    "palette_family": "gothic_blue",
+    "description": "Gothic cobalt, cathedral gold, soot-black and warm torchlight, with dramatic shadow depth and jewel-like colour accents."
+  },
+  {
+    "label": "079 · The Hunt for Red October (1990)",
+    "id": "cinema.90s.the_hunt_for_red_october_1990",
+    "file": "the_hunt_for_red_october_1990.json",
+    "name": "The Hunt for Red October (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "steel_blue",
+    "description": "Steel-blue naval interiors, cold cyan atmosphere and subdued neutral skin, with controlled contrast and dense blue-black shadows."
+  },
+  {
+    "label": "080 · The Lion King (1994)",
+    "id": "cinema.90s.the_lion_king_1994",
+    "file": "the_lion_king_1994.json",
+    "name": "The Lion King (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "vivid_primary",
+    "description": "Burnished gold, vivid savannah orange, emerald foliage and cobalt night, with saturated animation colour and strong luminous separation."
+  },
+  {
+    "label": "081 · The Mask (1994)",
+    "id": "cinema.90s.the_mask_1994",
+    "file": "the_mask_1994.json",
+    "name": "The Mask (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "saturated_red",
+    "description": "Electric green, saturated yellow, candy red and cyan, with playful high chroma, bright highlights and a springy, graphic tonal profile."
+  },
+  {
+    "label": "082 · The Nightmare Before Christmas (1993)",
+    "id": "cinema.90s.the_nightmare_before_christmas_1993",
+    "file": "the_nightmare_before_christmas_1993.json",
+    "name": "The Nightmare Before Christmas (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "gothic_blue",
+    "description": "Moonlit indigo, cold silver, desaturated teal and theatrical orange, with graphic blacks and highly controlled colour accents."
+  },
+  {
+    "label": "083 · The Piano (1993)",
+    "id": "cinema.90s.the_piano_1993",
+    "file": "the_piano_1993.json",
+    "name": "The Piano (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "moss_amber",
+    "description": "Wet moss green, peat brown, muted gold and soft sea-grey, with organic low saturation and warm highlights emerging from cool atmosphere."
+  },
+  {
+    "label": "084 · The Player (1992)",
+    "id": "cinema.90s.the_player_1992",
+    "file": "the_player_1992.json",
+    "name": "The Player (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "natural_olive",
+    "description": "Sunlit Los Angeles beige, olive-green foliage and clean daylight skin, with restrained warmth and a polished but understated tonal curve."
+  },
+  {
+    "label": "085 · The Shawshank Redemption (1994)",
+    "id": "cinema.90s.the_shawshank_redemption_1994",
+    "file": "the_shawshank_redemption_1994.json",
+    "name": "The Shawshank Redemption (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "muted_blue",
+    "description": "Dusty blue-grey prison shade, warm amber interiors and subdued earth greens, with natural skin, open shadows and restrained contrast."
+  },
+  {
+    "label": "086 · The Silence of the Lambs (1991)",
+    "id": "cinema.90s.the_silence_of_the_lambs_1991",
+    "file": "the_silence_of_the_lambs_1991.json",
+    "name": "The Silence of the Lambs (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "cold_olive",
+    "description": "Muted institutional olive, pale green-grey and cold fluorescent blue; low chroma, precise skin warmth and a quiet, hard-edged shadow structure."
+  },
+  {
+    "label": "087 · The Sixth Sense (1999)",
+    "id": "cinema.90s.the_sixth_sense_1999",
+    "file": "the_sixth_sense_1999.json",
+    "name": "The Sixth Sense (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "muted_amber",
+    "description": "Quiet amber practicals, muted earth, cold blue-grey shade and restrained red accents, with soft contrast and subtle tonal separation."
+  },
+  {
+    "label": "088 · The Talented Mr. Ripley (1999)",
+    "id": "cinema.90s.the_talented_mr_ripley_1999",
+    "file": "the_talented_mr_ripley_1999.json",
+    "name": "The Talented Mr. Ripley (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "mediterranean_blue",
+    "description": "Mediterranean blue, sun-washed stone, warm ivory, olive green and elegant amber skin, with luminous daylight and smooth tonal transitions."
+  },
+  {
+    "label": "089 · The Truman Show (1998)",
+    "id": "cinema.90s.the_truman_show_1998",
+    "file": "the_truman_show_1998.json",
+    "name": "The Truman Show (1998)",
+    "year": 1998,
+    "group": "90s Movie Films",
+    "palette_family": "clean_pastel",
+    "description": "Clean seaside cyan, pastel blue, warm white and tidy suburban greens, with bright even light and gentle, polished contrast."
+  },
+  {
+    "label": "090 · The Usual Suspects (1995)",
+    "id": "cinema.90s.the_usual_suspects_1995",
+    "file": "the_usual_suspects_1995.json",
+    "name": "The Usual Suspects (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "noir",
+    "description": "Smoky charcoal, muted olive, dirty amber and restrained skin warmth, with a compressed low-key range and controlled highlight roll-off."
+  },
+  {
+    "label": "091 · The Virgin Suicides (1999)",
+    "id": "cinema.90s.the_virgin_suicides_1999",
+    "file": "the_virgin_suicides_1999.json",
+    "name": "The Virgin Suicides (1999)",
+    "year": 1999,
+    "group": "90s Movie Films",
+    "palette_family": "pastel_dream",
+    "description": "Faded blush, pale lemon, soft aqua and creamy sunlight, with dreamy lifted shadows, gentle saturation and delicate highlight bloom."
+  },
+  {
+    "label": "092 · Thelma & Louise (1991)",
+    "id": "cinema.90s.thelma_and_louise_1991",
+    "file": "thelma_and_louise_1991.json",
+    "name": "Thelma & Louise (1991)",
+    "year": 1991,
+    "group": "90s Movie Films",
+    "palette_family": "desert_ochre",
+    "description": "Open desert ochre, dusty rose skin and sunlit sky blue, with dry warm highlights, restrained greens and gradual golden tonal transitions."
+  },
+  {
+    "label": "093 · Three Colors: Red (1994)",
+    "id": "cinema.90s.three_colors_red_1994",
+    "file": "three_colors_red_1994.json",
+    "name": "Three Colors: Red (1994)",
+    "year": 1994,
+    "group": "90s Movie Films",
+    "palette_family": "crimson_amber",
+    "description": "Deep crimson, warm amber and quiet blue-grey, with rich red separation, soft skin tones and a smooth, carefully balanced tonal shoulder."
+  },
+  {
+    "label": "094 · Titanic (1997)",
+    "id": "cinema.90s.titanic_1997",
+    "file": "titanic_1997.json",
+    "name": "Titanic (1997)",
+    "year": 1997,
+    "group": "90s Movie Films",
+    "palette_family": "titanic_blue",
+    "description": "Cold ocean blue, steel-grey night and warm amber interiors, with natural skin and luminous highlights over deep maritime shadows."
+  },
+  {
+    "label": "095 · Total Recall (1990)",
+    "id": "cinema.90s.total_recall_1990",
+    "file": "total_recall_1990.json",
+    "name": "Total Recall (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "neon_cyber",
+    "description": "Industrial magenta, electric cyan and sodium amber punctuate dusty concrete and metallic blue shadows; high chroma accents over hard tonal separation."
+  },
+  {
+    "label": "096 · Toy Story (1995)",
+    "id": "cinema.90s.toy_story_1995",
+    "file": "toy_story_1995.json",
+    "name": "Toy Story (1995)",
+    "year": 1995,
+    "group": "90s Movie Films",
+    "palette_family": "vivid_primary",
+    "description": "Clean toy-box primaries, bright cyan, saturated red and sunny yellow, with lifted animation highlights and strong but friendly colour separation."
+  },
+  {
+    "label": "097 · True Romance (1993)",
+    "id": "cinema.90s.true_romance_1993",
+    "file": "true_romance_1993.json",
+    "name": "True Romance (1993)",
+    "year": 1993,
+    "group": "90s Movie Films",
+    "palette_family": "red_cyan",
+    "description": "Candy red, turquoise-blue and hot amber with expressive complementary colour, warm skin and deep, glossy shadows."
+  },
+  {
+    "label": "098 · Twin Peaks: Fire Walk with Me (1992)",
+    "id": "cinema.90s.twin_peaks_fire_walk_with_me_1992",
+    "file": "twin_peaks_fire_walk_with_me_1992.json",
+    "name": "Twin Peaks: Fire Walk with Me (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "surreal_amber",
+    "description": "Velvet red, electric cobalt, sickly amber and deep forest green, with dreamlike saturation shifts and heavy nocturnal shadows."
+  },
+  {
+    "label": "099 · Unforgiven (1992)",
+    "id": "cinema.90s.unforgiven_1992",
+    "file": "unforgiven_1992.json",
+    "name": "Unforgiven (1992)",
+    "year": 1992,
+    "group": "90s Movie Films",
+    "palette_family": "dusty_earth",
+    "description": "Dusty umber, dry ochre and desaturated prairie green with soft western daylight, restrained highlights and weathered shadow density."
+  },
+  {
+    "label": "100 · Wild at Heart (1990)",
+    "id": "cinema.90s.wild_at_heart_1990",
+    "file": "wild_at_heart_1990.json",
+    "name": "Wild at Heart (1990)",
+    "year": 1990,
+    "group": "90s Movie Films",
+    "palette_family": "saturated_red",
+    "description": "Hot lipstick red, bruised violet and amber road light over deep black, with expressive colour separation and a slightly rough contrast curve."
+  }
+]

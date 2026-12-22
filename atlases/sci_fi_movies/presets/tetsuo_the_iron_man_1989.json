@@ -1,0 +1,479 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.sci_fi.tetsuo_the_iron_man_1989",
+    "name": "Tetsuo: The Iron Man (1989)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 94
+  },
+  "description": "Oxidized bronze, old gold and emerald-black, punctuated by phosphor blue and deep aubergine. A broad, gentle tonal ramp with modest contrast and open transitions from black to white. This is an original Zuanfilm science-fiction cinema interpretation, not a measured scene grade, release-print reconstruction, source LUT or claim of affiliation. The film may contain multiple visual worlds; this preset is one authored creative direction.",
+  "tags": [
+    "cinema-look",
+    "sci-fi-movies",
+    "cyberpunk,-neon-and-networked-realities",
+    "1989",
+    "auric_oxidation",
+    "soft_low_contrast",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.104192
+        ],
+        [
+          0.2,
+          0.201165
+        ],
+        [
+          0.3,
+          0.320354
+        ],
+        [
+          0.4,
+          0.440033
+        ],
+        [
+          0.5,
+          0.542485
+        ],
+        [
+          0.6,
+          0.638853
+        ],
+        [
+          0.7,
+          0.742965
+        ],
+        [
+          0.8,
+          0.838272
+        ],
+        [
+          0.9,
+          0.922989
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "A broad, gentle tonal ramp with modest contrast and open transitions from black to white."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          1.534726
+        ],
+        [
+          0.25,
+          1.559649
+        ],
+        [
+          0.5,
+          1.302362
+        ],
+        [
+          0.75,
+          0.810272
+        ],
+        [
+          1,
+          0.529549
+        ]
+      ],
+      "meaning": "Oxidized bronze, old gold and emerald-black, punctuated by phosphor blue and deep aubergine."
+    },
+    "global_temperature": 0.099688,
+    "global_tint": 0.031222,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.044803,
+          0.038197,
+          0.03432,
+          0.030886,
+          0.027902
+        ],
+        [
+          0.04938,
+          0.044882,
+          0.03787,
+          0.036104,
+          0.032528
+        ],
+        [
+          0.023924,
+          0.016657,
+          0.01357,
+          0.012829,
+          0.006779
+        ],
+        [
+          -0.002855,
+          -0.010256,
+          -0.012936,
+          -0.017546,
+          -0.018162
+        ],
+        [
+          -0.00578,
+          -0.010238,
+          -0.010081,
+          -0.014892,
+          -0.019155
+        ],
+        [
+          0.033683,
+          0.028727,
+          0.026131,
+          0.025726,
+          0.019657
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.017593,
+          0.020447,
+          0.022778,
+          0.026235,
+          0.030461
+        ],
+        [
+          0.011682,
+          0.013892,
+          0.015448,
+          0.017276,
+          0.021182
+        ],
+        [
+          0.000578,
+          0.004408,
+          0.006568,
+          0.007898,
+          0.011845
+        ],
+        [
+          -0.012386,
+          -0.008035,
+          -0.005705,
+          -0.004604,
+          0.000133
+        ],
+        [
+          -0.017858,
+          -0.01339,
+          -0.011338,
+          -0.010412,
+          -0.007546
+        ],
+        [
+          0.011512,
+          0.011413,
+          0.014066,
+          0.017612,
+          0.020366
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.087734,
+          1.116744,
+          1.147055,
+          1.173579,
+          1.20346
+        ],
+        [
+          1.246699,
+          1.275503,
+          1.3,
+          1.3,
+          1.3
+        ],
+        [
+          1.003136,
+          1.035059,
+          1.053299,
+          1.088478,
+          1.124081
+        ],
+        [
+          0.843465,
+          0.878863,
+          0.916823,
+          0.936754,
+          0.970623
+        ],
+        [
+          0.87768,
+          0.911889,
+          0.9362,
+          0.972207,
+          1.002119
+        ],
+        [
+          1.038816,
+          1.07501,
+          1.098008,
+          1.134336,
+          1.157088
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.036777,
+          0.043906,
+          0.043312,
+          0.047613,
+          0.053352
+        ],
+        [
+          0.027843,
+          0.031658,
+          0.037045,
+          0.040471,
+          0.045457
+        ],
+        [
+          0.00031,
+          0.001538,
+          0.005217,
+          0.008591,
+          0.012831
+        ],
+        [
+          -0.036337,
+          -0.030495,
+          -0.026009,
+          -0.025225,
+          -0.020897
+        ],
+        [
+          -0.040276,
+          -0.035545,
+          -0.032104,
+          -0.030939,
+          -0.026958
+        ],
+        [
+          -0.011165,
+          -0.004625,
+          -0.001426,
+          -0.000694,
+          0.00353
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.02411,
+          0.021818,
+          0.01872,
+          0.015338,
+          0.011846
+        ],
+        [
+          0.029759,
+          0.023842,
+          0.025422,
+          0.021245,
+          0.019753
+        ],
+        [
+          0.000348,
+          -0.000875,
+          -0.000701,
+          -0.005941,
+          -0.006043
+        ],
+        [
+          -0.009391,
+          -0.012808,
+          -0.014065,
+          -0.018011,
+          -0.020284
+        ],
+        [
+          -0.002034,
+          -0.00552,
+          -0.007477,
+          -0.011441,
+          -0.013418
+        ],
+        [
+          0.029731,
+          0.027424,
+          0.023512,
+          0.021226,
+          0.019754
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.047128,
+        "fade_end": 0.170268
+      },
+      "skin_protection": {
+        "enabled": false,
+        "hue_center": 0.1,
+        "half_width": 0.085,
+        "strength": 0.0
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Original Zuanfilm-authored normalized LCS lightness, chroma and six-anchor hue interpretation. Numeric response values are designed creative parameters, not sampled from film frames, original grading sessions, studio LUTs or measured display transforms.",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "American Film Institute — AFI's 10 Top 10: Science Fiction",
+        "url": "https://www.afi.com/afis-10-top-10/",
+        "role": "Genre definition and foundational American science-fiction title cross-check; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — Metropolis (1927)",
+        "url": "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec/metropolis",
+        "role": "Historical context for foundational speculative cinema and its visual influence; not a source for numeric response values."
+      },
+      {
+        "title": "British Film Institute — 10 great arthouse sci-fi films",
+        "url": "https://www.bfi.org.uk/lists/10-great-arthouse-sci-fi-films",
+        "role": "International and arthouse science-fiction discovery, including philosophical and formally adventurous cinema; not a source for numeric response values."
+      },
+      {
+        "title": "Rotten Tomatoes — 150 Best Sci-Fi Movies of All Time",
+        "url": "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+        "role": "Cross-genre discovery and broad subgenre coverage; not a ranking copied into this Atlas and not a source for numeric response values."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires owner visual evaluation in ComfyUI on representative VAE fingerprints and varied source images. This editorial look does not claim to reproduce every scene or release version."
+    }
+  },
+  "metadata": {
+    "atlas": "Sci-Fi Movies",
+    "editorial_group": "04 Cyberpunk, neon and networked realities",
+    "release_year": 1989,
+    "palette_family": "auric_oxidation",
+    "palette_direction": "Oxidized bronze, old gold and emerald-black, punctuated by phosphor blue and deep aubergine.",
+    "tonal_family": "soft_low_contrast",
+    "tonal_intent": "A broad, gentle tonal ramp with modest contrast and open transitions from black to white.",
+    "tonal_variation_enabled": true,
+    "color_variation_enabled": true,
+    "tone_curve_version": "1.1.0",
+    "color_response_version": "1.1.0",
+    "response_authorship": "zuanfilm_editorial_interpretation",
+    "tone_curve_deviation_min": 0.001165,
+    "tone_curve_deviation_max": 0.042965,
+    "tone_curve_deviation_span": 0.0418,
+    "color_variation_scope": "global_temperature_tint_chroma_curve_and_six_hue_response_grid",
+    "max_strength": 2.0,
+    "response_softening": {
+      "revision": "sci_fi_atlas_response_softening@1.0.0",
+      "deviation_scale": 0.6,
+      "reduction_percent": 40.0,
+      "neutral_reference": {
+        "tone_response": "identity y=x",
+        "chroma_response": "gain 1.0",
+        "global_temperature_tint": "zero offset",
+        "hue_tone_and_bias_grids": "zero offset",
+        "hue_chroma_gain": "gain 1.0"
+      },
+      "scope": "All tone and chromatic response values are blended 40% toward their neutral reference. Hue topology, control-point positions, descriptor identity, editorial meaning and Film Strength ceiling are preserved."
+    }
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

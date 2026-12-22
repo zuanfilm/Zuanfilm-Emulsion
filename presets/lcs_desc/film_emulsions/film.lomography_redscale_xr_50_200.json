@@ -1,0 +1,504 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "film.lomography_redscale_xr_50_200",
+    "name": "Lomography Redscale XR 50-200",
+    "category": "film_emulsion",
+    "version": "1.1.0",
+    "sort_order": 38
+  },
+  "description": "Redscale creative negative interpretation with dominant red-orange-yellow color, reduced blue-cyan response and a strongly warm palette.",
+  "tags": [
+    "Experimental",
+    "Redscale",
+    "Warm"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.008
+        ],
+        [
+          0.03,
+          0.032323
+        ],
+        [
+          0.07,
+          0.066447
+        ],
+        [
+          0.12,
+          0.111421
+        ],
+        [
+          0.18,
+          0.168189
+        ],
+        [
+          0.25,
+          0.237457
+        ],
+        [
+          0.34,
+          0.329997
+        ],
+        [
+          0.42,
+          0.414338
+        ],
+        [
+          0.5,
+          0.499522
+        ],
+        [
+          0.58,
+          0.584453
+        ],
+        [
+          0.66,
+          0.667921
+        ],
+        [
+          0.75,
+          0.758228
+        ],
+        [
+          0.83,
+          0.833063
+        ],
+        [
+          0.9,
+          0.891865
+        ],
+        [
+          0.96,
+          0.934788
+        ],
+        [
+          1.0,
+          0.958
+        ]
+      ]
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.920004
+        ],
+        [
+          0.03,
+          0.938382
+        ],
+        [
+          0.07,
+          0.958369
+        ],
+        [
+          0.12,
+          0.977422
+        ],
+        [
+          0.18,
+          0.993545
+        ],
+        [
+          0.25,
+          1.005577
+        ],
+        [
+          0.34,
+          1.013978
+        ],
+        [
+          0.42,
+          1.017301
+        ],
+        [
+          0.5,
+          1.017511
+        ],
+        [
+          0.58,
+          1.013641
+        ],
+        [
+          0.66,
+          1.004447
+        ],
+        [
+          0.75,
+          0.988187
+        ],
+        [
+          0.83,
+          0.970625
+        ],
+        [
+          0.9,
+          0.954325
+        ],
+        [
+          0.96,
+          0.93997
+        ],
+        [
+          1.0,
+          0.930143
+        ]
+      ]
+    },
+    "global_temperature": 0.095,
+    "global_tint": 0.004,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.0073,
+          0.01123,
+          0.01123,
+          0.01123,
+          0.0073
+        ],
+        [
+          0.006598,
+          0.01015,
+          0.01015,
+          0.01015,
+          0.006598
+        ],
+        [
+          0.000982,
+          0.00151,
+          0.00151,
+          0.00151,
+          0.000982
+        ],
+        [
+          -0.000422,
+          -0.00065,
+          -0.00065,
+          -0.00065,
+          -0.000422
+        ],
+        [
+          -0.000656,
+          -0.00101,
+          -0.00101,
+          -0.00101,
+          -0.000656
+        ],
+        [
+          0.001918,
+          0.00295,
+          0.00295,
+          0.00295,
+          0.001918
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.00124,
+          0.00176,
+          0.002,
+          0.00176,
+          0.00124
+        ],
+        [
+          0.0124,
+          0.0176,
+          0.02,
+          0.0176,
+          0.0124
+        ],
+        [
+          0.0372,
+          0.0528,
+          0.06,
+          0.0528,
+          0.0372
+        ],
+        [
+          0.0341,
+          0.0484,
+          0.055,
+          0.0484,
+          0.0341
+        ],
+        [
+          -0.0217,
+          -0.0308,
+          -0.035,
+          -0.0308,
+          -0.0217
+        ],
+        [
+          -0.00744,
+          -0.01056,
+          -0.012,
+          -0.01056,
+          -0.00744
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.36,
+          1.3648,
+          1.3672,
+          1.3564,
+          1.348
+        ],
+        [
+          1.3,
+          1.308,
+          1.312,
+          1.294,
+          1.28
+        ],
+        [
+          0.82,
+          0.828,
+          0.832,
+          0.814,
+          0.8
+        ],
+        [
+          0.7,
+          0.708,
+          0.712,
+          0.694,
+          0.68
+        ],
+        [
+          0.68,
+          0.688,
+          0.692,
+          0.674,
+          0.66
+        ],
+        [
+          0.9,
+          0.9048,
+          0.9072,
+          0.8964,
+          0.888
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.009405,
+          0.014535,
+          0.0171,
+          0.014022,
+          0.008892
+        ],
+        [
+          0.009405,
+          0.014535,
+          0.0171,
+          0.014022,
+          0.008892
+        ],
+        [
+          -0.005225,
+          -0.008075,
+          -0.0095,
+          -0.00779,
+          -0.00494
+        ],
+        [
+          -0.005225,
+          -0.008075,
+          -0.0095,
+          -0.00779,
+          -0.00494
+        ],
+        [
+          -0.005225,
+          -0.008075,
+          -0.0095,
+          -0.00779,
+          -0.00494
+        ],
+        [
+          0.009405,
+          0.014535,
+          0.0171,
+          0.014022,
+          0.008892
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.00055,
+          -0.00085,
+          -0.001,
+          -0.00082,
+          -0.00052
+        ],
+        [
+          0.00099,
+          0.00153,
+          0.0018,
+          0.001476,
+          0.000936
+        ],
+        [
+          0.00099,
+          0.00153,
+          0.0018,
+          0.001476,
+          0.000936
+        ],
+        [
+          0.00099,
+          0.00153,
+          0.0018,
+          0.001476,
+          0.000936
+        ],
+        [
+          -0.00055,
+          -0.00085,
+          -0.001,
+          -0.00082,
+          -0.00052
+        ],
+        [
+          -0.00055,
+          -0.00085,
+          -0.001,
+          -0.00082,
+          -0.00052
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.025,
+        "fade_end": 0.16
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.1,
+        "half_width": 0.125,
+        "strength": 0.55
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "approximate",
+    "method": "Hand-authored LCS tone, chroma and relative-hue response approximation informed by published stock descriptions and technical references; not derived from measured sensitometry or dye-density curves.",
+    "confidence": "catalog_candidate_pending_visual_validation",
+    "sources": [
+      {
+        "title": "Lomography Redscale XR 50–200 Film Guide",
+        "url": "https://cdn.downloads.lomography.com/get/qjrdqqge",
+        "use": "Official film guide identifies Redscale XR 50–200 and describes the red/orange response as ISO is increased. Used for stock identity and creative direction only; no measured LCS response curves are supplied."
+      }
+    ],
+    "validation": {
+      "status": "candidate_pending_h3_host_validation",
+      "target_profiles": [
+        "MiniMax H3 / P-H3 VAE",
+        "Krea2 / connected VAE"
+      ],
+      "notes": "New catalog candidate. Validate skin, neutrals, saturated reds, yellow-green foliage, cyan/blue skies, shadow separation and highlight roll-off on multiple scenes. The source material informs the stock's broad character only; the numerical LCS response is an authored creative approximation."
+    },
+    "not_measured_stock_profile": true
+  },
+  "metadata": {
+    "legacy_id": "lomography_redscale_xr_50_200",
+    "film_family": "color_negative",
+    "stock_speed": "ISO 50-200",
+    "authoring_intent": "Approximate the published Redscale XR 50–200 warm red/orange/yellow color-shift direction within the VAE-calibrated LCS coordinate system; not a measured stock reconstruction.",
+    "heritage_status": "current/historical extended-ISO product family",
+    "scope_note": "Color and tonal response only. Film grain, halation, bloom, lens behavior, film borders, chemical artifacts, scan response and stock-specific development effects are not simulated by this descriptor.",
+    "max_strength": 2.0,
+    "strength_ceiling_note": "Effective emulsion response is capped at 2x; increasing the global Film Strength slider above this ceiling does not increase this look."
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

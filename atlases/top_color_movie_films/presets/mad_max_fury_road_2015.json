@@ -1,0 +1,453 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.mad_max_fury_road_2015",
+    "name": "Mad Max: Fury Road (2015)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 41
+  },
+  "description": "Burnt orange desert against cyan-blue sky, dark blue night and emphatic complementary contrast. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "07",
+    "teal-amber",
+    "teal-and-amber",
+    "complementary",
+    "cinematic",
+    "desert",
+    "teal-orange",
+    "action"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.083869
+        ],
+        [
+          0.2,
+          0.17887
+        ],
+        [
+          0.3,
+          0.282172
+        ],
+        [
+          0.4,
+          0.390945
+        ],
+        [
+          0.5,
+          0.50236
+        ],
+        [
+          0.6,
+          0.613586
+        ],
+        [
+          0.7,
+          0.721793
+        ],
+        [
+          0.8,
+          0.824151
+        ],
+        [
+          0.9,
+          0.91783
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          1.20714
+        ],
+        [
+          0.25,
+          1.27853
+        ],
+        [
+          0.5,
+          1.35641
+        ],
+        [
+          0.75,
+          1.33045
+        ],
+        [
+          1.0,
+          1.22012
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": 0.02124,
+    "global_tint": -0.00472,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.004017,
+          0.005099,
+          0.004717,
+          0.00537,
+          0.005094
+        ],
+        [
+          0.007459,
+          0.007077,
+          0.00773,
+          0.007454,
+          0.00703
+        ],
+        [
+          0.002357,
+          0.00301,
+          0.002734,
+          0.00231,
+          0.001657
+        ],
+        [
+          -0.00407,
+          -0.004346,
+          -0.00477,
+          -0.005423,
+          -0.004341
+        ],
+        [
+          0.002734,
+          0.00231,
+          0.001657,
+          0.002739,
+          0.002357
+        ],
+        [
+          0.00231,
+          0.001657,
+          0.002739,
+          0.002357,
+          0.00301
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.005674,
+          0.007839,
+          0.007074,
+          0.00838,
+          0.007827
+        ],
+        [
+          0.003119,
+          0.002354,
+          0.00366,
+          0.003107,
+          0.00226
+        ],
+        [
+          -0.011806,
+          -0.0105,
+          -0.011053,
+          -0.0119,
+          -0.013206
+        ],
+        [
+          -0.00578,
+          -0.006333,
+          -0.00718,
+          -0.008486,
+          -0.006321
+        ],
+        [
+          0.007827,
+          0.00698,
+          0.005674,
+          0.007839,
+          0.007074
+        ],
+        [
+          0.00698,
+          0.005674,
+          0.007839,
+          0.007074,
+          0.00838
+        ]
+      ],
+      "chroma_gain": [
+        [
+          1.120421,
+          1.144737,
+          1.149353,
+          1.15294,
+          1.134754
+        ],
+        [
+          1.154885,
+          1.163513,
+          1.182086,
+          1.173812,
+          1.151384
+        ],
+        [
+          0.914061,
+          0.914344,
+          0.90489,
+          0.90264,
+          0.904717
+        ],
+        [
+          1.244036,
+          1.261486,
+          1.273278,
+          1.257655,
+          1.243385
+        ],
+        [
+          1.165552,
+          1.17463,
+          1.1783,
+          1.185978,
+          1.162805
+        ],
+        [
+          1.05309,
+          1.049975,
+          1.066798,
+          1.06044,
+          1.06208
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.004017,
+          0.005099,
+          0.004717,
+          0.00537,
+          0.005094
+        ],
+        [
+          0.007459,
+          0.007077,
+          0.00773,
+          0.007454,
+          0.00703
+        ],
+        [
+          -0.004723,
+          -0.00407,
+          -0.004346,
+          -0.00477,
+          -0.005423
+        ],
+        [
+          0.00537,
+          0.005094,
+          0.00467,
+          0.004017,
+          0.005099
+        ],
+        [
+          0.007454,
+          0.00703,
+          0.006377,
+          0.007459,
+          0.007077
+        ],
+        [
+          0.00231,
+          0.001657,
+          0.002739,
+          0.002357,
+          0.00301
+        ]
+      ],
+      "tint_bias": [
+        [
+          0.003063,
+          0.001981,
+          0.002363,
+          0.00171,
+          0.001986
+        ],
+        [
+          0.001981,
+          0.002363,
+          0.00171,
+          0.001986,
+          0.00241
+        ],
+        [
+          -0.007077,
+          -0.00773,
+          -0.007454,
+          -0.00703,
+          -0.006377
+        ],
+        [
+          -0.00537,
+          -0.005094,
+          -0.00467,
+          -0.004017,
+          -0.005099
+        ],
+        [
+          0.004346,
+          0.00477,
+          0.005423,
+          0.004341,
+          0.004723
+        ],
+        [
+          0.00477,
+          0.005423,
+          0.004341,
+          0.004723,
+          0.00407
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [
+      {
+        "title": "Eric Whipp — Mad Max: Fury Road colour work",
+        "url": "https://www.ericwhipp.com/madmax",
+        "role": "Supervising colourist credit and production colour context."
+      },
+      {
+        "title": "Australian Cinematographer — Eric Whipp interview",
+        "url": "https://cinematographer.org.au/wp-content/uploads/2022/10/AC_Issue_66.pdf#page=62",
+        "role": "Colorist interview on the film’s rich blue day-for-night look."
+      },
+      {
+        "title": "PIGMENTUM — Film Color Grading Looks",
+        "url": "https://pigmentum.net/film-color-grading-luts.html",
+        "role": "Secondary editorial survey of recognizable film palettes. Its own note says these are interpretations, not frame-extracted measurements or filmmaker statements."
+      }
+    ],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2015,
+    "atlas_group": "07 2010s auteur palettes I",
+    "palette_family": "teal_amber",
+    "palette_direction": "Burnt orange desert against cyan-blue sky, dark blue night and emphatic complementary contrast.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

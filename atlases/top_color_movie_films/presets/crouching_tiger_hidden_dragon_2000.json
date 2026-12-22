@@ -1,0 +1,437 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.crouching_tiger_hidden_dragon_2000",
+    "name": "Crouching Tiger, Hidden Dragon (2000)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 21
+  },
+  "description": "Jade greens, misty whites, autumn gold and restrained blue with graceful tonal separation. This is an authored cinematic interpretation, not an exact reproduction of the film’s original scene-by-scene grading or a source LUT.",
+  "tags": [
+    "cinema-look",
+    "05",
+    "moss-mystery",
+    "moss-green",
+    "mysterious",
+    "low-key",
+    "martial-arts",
+    "jade",
+    "mist"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.094957
+        ],
+        [
+          0.2,
+          0.192296
+        ],
+        [
+          0.3,
+          0.291544
+        ],
+        [
+          0.4,
+          0.392228
+        ],
+        [
+          0.5,
+          0.493875
+        ],
+        [
+          0.6,
+          0.596012
+        ],
+        [
+          0.7,
+          0.698166
+        ],
+        [
+          0.8,
+          0.799864
+        ],
+        [
+          0.9,
+          0.900633
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored monotonic normalized lightness mapping: broad film-inspired toe, midtone contrast and highlight shoulder."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.893172
+        ],
+        [
+          0.25,
+          0.945994
+        ],
+        [
+          0.5,
+          1.003618
+        ],
+        [
+          0.75,
+          0.98441
+        ],
+        [
+          1.0,
+          0.902776
+        ]
+      ],
+      "meaning": "Overall lightness-dependent chroma gain; hue-specific colour identity is carried by the six-anchor response table."
+    },
+    "global_temperature": -0.01176,
+    "global_tint": -0.01764,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          -0.001569,
+          -0.002322,
+          -0.002198,
+          -0.002434,
+          -0.001534
+        ],
+        [
+          0.001598,
+          0.001722,
+          0.001486,
+          0.002386,
+          0.001686
+        ],
+        [
+          0.005642,
+          0.005406,
+          0.006306,
+          0.005606,
+          0.006271
+        ],
+        [
+          0.003446,
+          0.004346,
+          0.003646,
+          0.004311,
+          0.003558
+        ],
+        [
+          -0.001534,
+          -0.002234,
+          -0.001569,
+          -0.002322,
+          -0.002198
+        ],
+        [
+          -0.000274,
+          0.000391,
+          -0.000362,
+          -0.000238,
+          -0.000474
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.000782,
+          -0.000724,
+          -0.000476,
+          -0.000947,
+          0.000853
+        ],
+        [
+          -0.004644,
+          -0.004396,
+          -0.004867,
+          -0.003067,
+          -0.004467
+        ],
+        [
+          0.007364,
+          0.006893,
+          0.008693,
+          0.007293,
+          0.008622
+        ],
+        [
+          0.004933,
+          0.006733,
+          0.005333,
+          0.006662,
+          0.005156
+        ],
+        [
+          -0.003067,
+          -0.004467,
+          -0.003138,
+          -0.004644,
+          -0.004396
+        ],
+        [
+          0.001413,
+          0.002742,
+          0.001236,
+          0.001484,
+          0.001013
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.969022,
+          0.956851,
+          0.955785,
+          0.954138,
+          0.969054
+        ],
+        [
+          1.031331,
+          1.035949,
+          1.035674,
+          1.045298,
+          1.032782
+        ],
+        [
+          1.211173,
+          1.227166,
+          1.253254,
+          1.237798,
+          1.221078
+        ],
+        [
+          1.145924,
+          1.170052,
+          1.172481,
+          1.175459,
+          1.148931
+        ],
+        [
+          0.987282,
+          0.977314,
+          0.984016,
+          0.975569,
+          0.979109
+        ],
+        [
+          1.014554,
+          1.024098,
+          1.016337,
+          1.017231,
+          1.01235
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.000391,
+          -0.000362,
+          -0.000238,
+          -0.000474,
+          0.000426
+        ],
+        [
+          -0.004282,
+          -0.004158,
+          -0.004394,
+          -0.003494,
+          -0.004194
+        ],
+        [
+          -0.004158,
+          -0.004394,
+          -0.003494,
+          -0.004194,
+          -0.003529
+        ],
+        [
+          0.003446,
+          0.004346,
+          0.003646,
+          0.004311,
+          0.003558
+        ],
+        [
+          0.004346,
+          0.003646,
+          0.004311,
+          0.003558,
+          0.003682
+        ],
+        [
+          -0.000274,
+          0.000391,
+          -0.000362,
+          -0.000238,
+          -0.000474
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.002351,
+          -0.001598,
+          -0.001722,
+          -0.001486,
+          -0.002386
+        ],
+        [
+          -0.003558,
+          -0.003682,
+          -0.003446,
+          -0.004346,
+          -0.003646
+        ],
+        [
+          -0.005642,
+          -0.005406,
+          -0.006306,
+          -0.005606,
+          -0.006271
+        ],
+        [
+          0.002434,
+          0.001534,
+          0.002234,
+          0.001569,
+          0.002322
+        ],
+        [
+          0.001534,
+          0.002234,
+          0.001569,
+          0.002322,
+          0.002198
+        ],
+        [
+          0.004194,
+          0.003529,
+          0.004282,
+          0.004158,
+          0.004394
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.02,
+        "fade_end": 0.14
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.095,
+        "half_width": 0.12,
+        "strength": 0.58
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "artist-authored normalized LCS response interpretation from the film’s widely recognized visual language; selected entries include title-specific production/cinematography references, while others rely on broader historical and editorial context; no original LUT, release-print scan, or frame-derived numeric values are embedded",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs and scenes."
+    }
+  },
+  "metadata": {
+    "release_year": 2000,
+    "atlas_group": "05 Early-2000s color storytelling",
+    "palette_family": "moss_mystery",
+    "palette_direction": "Jade greens, misty whites, autumn gold and restrained blue with graceful tonal separation.",
+    "reference_basis": "recognizable original-release-era visual language; scene-specific grades may vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "schema": "LCS_FILM_EMULSION_PRESET@1.3.0",
+  "id": "fujifilm_superia_xtra_800",
+  "name": "Fujifilm Superia X-TRA 800",
+  "sort_order": 25,
+  "film_family": "color_negative",
+  "stock_speed": "ISO 800",
+  "description": "High-speed consumer negative with denser shadows, colorful midtones and a cool blue-magenta accent for low-light scenes.",
+  "approximation_basis": [
+    "Low Light",
+    "Vivid",
+    "Cool"
+  ],
+  "parameters": {
+    "contrast": 1.0,
+    "brightness": 0.0,
+    "saturation": 1.0,
+    "temperature": -0.025
+  },
+  "provenance": {
+    "kind": "approximate_h3_testable_creative_starting_point",
+    "basis": "Hand-authored LCS response curves informed by published stock character descriptions; not measured sensitometry.",
+    "sources": [
+      {
+        "title": "FUJIFILM Professional Film Data Guide",
+        "url": "https://asset.fujifilm.com/www/ca/files/2020-03/d52487c5c6f84e7f935c299491c5c1ff/ProfessionalFilmDataGuide.pdf",
+        "use": "Identifies Fujicolor PRO 400H, Superia 100/200/X-TRA 400/X-TRA 800/1600, Reala, PRO 160S/160C, NPL 160 and related stocks; the authored response is interpretive, not extracted sensitometry."
+      }
+    ],
+    "not_measured_stock_profile": true,
+    "note": "Catalog expansion candidate. Numerical response is an original Zuanfilm creative approximation and is not manufacturer-certified or a measured reconstruction. Requires visual host validation."
+  },
+  "tone_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.01
+      ],
+      [
+        0.03,
+        0.035071
+      ],
+      [
+        0.07,
+        0.069994
+      ],
+      [
+        0.12,
+        0.115635
+      ],
+      [
+        0.18,
+        0.172723
+      ],
+      [
+        0.25,
+        0.241758
+      ],
+      [
+        0.34,
+        0.333216
+      ],
+      [
+        0.42,
+        0.41608
+      ],
+      [
+        0.5,
+        0.49955
+      ],
+      [
+        0.58,
+        0.582783
+      ],
+      [
+        0.66,
+        0.664825
+      ],
+      [
+        0.75,
+        0.75418
+      ],
+      [
+        0.83,
+        0.829041
+      ],
+      [
+        0.9,
+        0.888755
+      ],
+      [
+        0.96,
+        0.933262
+      ],
+      [
+        1.0,
+        0.958
+      ]
+    ]
+  },
+  "saturation_response": {
+    "interpolation": "pchip",
+    "points": [
+      [
+        0.0,
+        0.940004
+      ],
+      [
+        0.03,
+        0.958409
+      ],
+      [
+        0.07,
+        0.978542
+      ],
+      [
+        0.12,
+        0.997987
+      ],
+      [
+        0.18,
+        1.014925
+      ],
+      [
+        0.25,
+        1.028419
+      ],
+      [
+        0.34,
+        1.039568
+      ],
+      [
+        0.42,
+        1.046199
+      ],
+      [
+        0.5,
+        1.050569
+      ],
+      [
+        0.58,
+        1.051742
+      ],
+      [
+        0.66,
+        1.048499
+      ],
+      [
+        0.75,
+        1.04005
+      ],
+      [
+        0.83,
+        1.030447
+      ],
+      [
+        0.9,
+        1.021911
+      ],
+      [
+        0.96,
+        1.014817
+      ],
+      [
+        1.0,
+        1.010143
+      ]
+    ]
+  },
+  "manual_adjustments": {
+    "contrast": {
+      "default": 1.0,
+      "min": 0.0,
+      "max": 3.0,
+      "step": 0.05,
+      "meaning": "post-preset global contrast refinement"
+    },
+    "brightness": {
+      "default": 0.0,
+      "min": -1.0,
+      "max": 1.0,
+      "step": 0.05,
+      "meaning": "post-preset normalized LCS lightness offset"
+    },
+    "saturation": {
+      "default": 1.0,
+      "min": 0.0,
+      "max": 3.0,
+      "step": 0.05,
+      "meaning": "post-preset global chroma multiplier"
+    }
+  },
+  "hue_response": {
+    "schema": "LCS_HUE_RESPONSE@1.1.0",
+    "enabled": true,
+    "hue_order": [
+      "red",
+      "yellow",
+      "green",
+      "cyan",
+      "blue",
+      "magenta"
+    ],
+    "interpolation": "periodic_pchip_lightness_linear",
+    "lightness_anchors": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "tone_offset": [
+      [
+        -0.00011,
+        -0.00017,
+        -0.00017,
+        -0.00017,
+        -0.00011
+      ],
+      [
+        7e-06,
+        1e-05,
+        1e-05,
+        1e-05,
+        7e-06
+      ],
+      [
+        -0.000461,
+        -0.00071,
+        -0.00071,
+        -0.00071,
+        -0.000461
+      ],
+      [
+        -0.000344,
+        -0.00053,
+        -0.00053,
+        -0.00053,
+        -0.000344
+      ],
+      [
+        0.000592,
+        0.00091,
+        0.00091,
+        0.00091,
+        0.000592
+      ],
+      [
+        0.000358,
+        0.00055,
+        0.00055,
+        0.00055,
+        0.000358
+      ]
+    ],
+    "hue_shift": [
+      [
+        0.00062,
+        0.00088,
+        0.001,
+        0.00088,
+        0.00062
+      ],
+      [
+        0.00124,
+        0.00176,
+        0.002,
+        0.00176,
+        0.00124
+      ],
+      [
+        -0.00186,
+        -0.00264,
+        -0.003,
+        -0.00264,
+        -0.00186
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.00372,
+        0.00528,
+        0.006,
+        0.00528,
+        0.00372
+      ],
+      [
+        0.00248,
+        0.00352,
+        0.004,
+        0.00352,
+        0.00248
+      ]
+    ],
+    "chroma_gain": [
+      [
+        1.06,
+        1.0648,
+        1.0672,
+        1.0564,
+        1.048
+      ],
+      [
+        1.07,
+        1.078,
+        1.082,
+        1.064,
+        1.05
+      ],
+      [
+        1.03,
+        1.038,
+        1.042,
+        1.024,
+        1.01
+      ],
+      [
+        1.04,
+        1.048,
+        1.052,
+        1.034,
+        1.02
+      ],
+      [
+        1.12,
+        1.128,
+        1.132,
+        1.114,
+        1.1
+      ],
+      [
+        1.1,
+        1.1048,
+        1.1072,
+        1.0964,
+        1.088
+      ]
+    ],
+    "temperature_bias": [
+      [
+        -0.002475,
+        -0.003825,
+        -0.0045,
+        -0.00369,
+        -0.00234
+      ],
+      [
+        -0.002475,
+        -0.003825,
+        -0.0045,
+        -0.00369,
+        -0.00234
+      ],
+      [
+        0.001375,
+        0.002125,
+        0.0025,
+        0.00205,
+        0.0013
+      ],
+      [
+        0.001375,
+        0.002125,
+        0.0025,
+        0.00205,
+        0.0013
+      ],
+      [
+        0.001375,
+        0.002125,
+        0.0025,
+        0.00205,
+        0.0013
+      ],
+      [
+        -0.002475,
+        -0.003825,
+        -0.0045,
+        -0.00369,
+        -0.00234
+      ]
+    ],
+    "tint_bias": [
+      [
+        -0.000275,
+        -0.000425,
+        -0.0005,
+        -0.00041,
+        -0.00026
+      ],
+      [
+        0.000495,
+        0.000765,
+        0.0009,
+        0.000738,
+        0.000468
+      ],
+      [
+        0.000495,
+        0.000765,
+        0.0009,
+        0.000738,
+        0.000468
+      ],
+      [
+        0.000495,
+        0.000765,
+        0.0009,
+        0.000738,
+        0.000468
+      ],
+      [
+        -0.000275,
+        -0.000425,
+        -0.0005,
+        -0.00041,
+        -0.00026
+      ],
+      [
+        -0.000275,
+        -0.000425,
+        -0.0005,
+        -0.00041,
+        -0.00026
+      ]
+    ],
+    "neutral_protection": {
+      "fade_start": 0.025,
+      "fade_end": 0.16
+    },
+    "skin_protection": {
+      "enabled": true,
+      "hue_center": 0.1,
+      "half_width": 0.125,
+      "strength": 0.78
+    },
+    "channel_interaction": {
+      "enabled": false,
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "global_tint": 0.002
+}

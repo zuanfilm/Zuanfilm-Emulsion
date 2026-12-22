@@ -1,0 +1,436 @@
+{
+  "schema": "LCS_DESC@1.1.0",
+  "identity": {
+    "id": "cinema.horror.evil_dead_ii_1987",
+    "name": "Evil Dead II (1987)",
+    "category": "cinema_look",
+    "version": "1.0.0",
+    "sort_order": 27
+  },
+  "description": "Sickly green, rust red and dirty amber, with extreme shadow and aggressive, almost comic color punctuation. This is an original Zuanfilm horror-cinema interpretation, not a measured scene grade, exact restoration match, studio LUT or claim of affiliation.",
+  "tags": [
+    "cinema-look",
+    "top-horror-movies",
+    "1987",
+    "sickly-comedy",
+    "horror-tonal-variation",
+    "editorial-interpretation"
+  ],
+  "coordinate_system": "LCS_PROFILE_RELATIVE_HUE@1.0.0",
+  "compatibility": {
+    "required_capabilities": [
+      "lcs3d",
+      "valid_six_anchor_hue_ring"
+    ],
+    "vae_fingerprint_bound": false,
+    "model_specific_values_embedded": false
+  },
+  "response": {
+    "tone_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.1,
+          0.016667
+        ],
+        [
+          0.2,
+          0.069333
+        ],
+        [
+          0.3,
+          0.182
+        ],
+        [
+          0.4,
+          0.354667
+        ],
+        [
+          0.5,
+          0.526
+        ],
+        [
+          0.6,
+          0.658667
+        ],
+        [
+          0.7,
+          0.761333
+        ],
+        [
+          0.8,
+          0.864
+        ],
+        [
+          0.9,
+          0.935333
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "meaning": "Authored horror-specific normalized lightness mapping (saturated_occult); its toe, midtone contrast and shoulder are intentionally shaped to this film's horror atmosphere."
+    },
+    "chroma_response": {
+      "interpolation": "pchip",
+      "points": [
+        [
+          0.0,
+          0.9804
+        ],
+        [
+          0.25,
+          1.0944
+        ],
+        [
+          0.5,
+          1.14
+        ],
+        [
+          0.75,
+          1.0602
+        ],
+        [
+          1.0,
+          0.912
+        ]
+      ],
+      "meaning": "Lightness-dependent chroma gain; horror palette identity is localized by the six-anchor response table. Saturation may be selectively reduced or intensified by tonal region."
+    },
+    "global_temperature": 0.005,
+    "global_tint": -0.01,
+    "hue_response": {
+      "schema": "LCS_HUE_RESPONSE@1.1.0",
+      "enabled": true,
+      "hue_order": [
+        "red",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "magenta"
+      ],
+      "interpolation": "periodic_pchip_lightness_linear",
+      "lightness_anchors": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "tone_offset": [
+        [
+          0.001111,
+          -0.001111,
+          -0.003333,
+          0.002778,
+          0.000556
+        ],
+        [
+          0.003889,
+          0.001667,
+          -0.000556,
+          -0.002778,
+          0.003333
+        ],
+        [
+          -0.001667,
+          -0.003889,
+          0.002222,
+          0.0,
+          -0.002222
+        ],
+        [
+          0.001111,
+          -0.001111,
+          -0.003333,
+          0.002778,
+          0.000556
+        ],
+        [
+          0.003889,
+          0.001667,
+          -0.000556,
+          -0.002778,
+          0.003333
+        ],
+        [
+          -0.001667,
+          -0.003889,
+          0.002222,
+          0.0,
+          -0.002222
+        ]
+      ],
+      "hue_shift": [
+        [
+          0.001324,
+          0.003596,
+          -0.001858,
+          0.000415,
+          0.002687
+        ],
+        [
+          -0.002297,
+          -2.4e-05,
+          0.002249,
+          -0.003206,
+          -0.000933
+        ],
+        [
+          0.00181,
+          -0.003644,
+          -0.001372,
+          0.000901,
+          0.003174
+        ],
+        [
+          -0.00181,
+          0.000463,
+          0.002735,
+          -0.002719,
+          -0.000447
+        ],
+        [
+          0.002297,
+          -0.003158,
+          -0.000885,
+          0.001388,
+          0.00366
+        ],
+        [
+          -0.001324,
+          0.000949,
+          0.003222,
+          -0.002233,
+          4e-05
+        ]
+      ],
+      "chroma_gain": [
+        [
+          0.9359,
+          0.985833,
+          1.010133,
+          0.986567,
+          0.9532
+        ],
+        [
+          0.99775,
+          1.050833,
+          1.093417,
+          1.051917,
+          1.01575
+        ],
+        [
+          1.209133,
+          1.255833,
+          1.305767,
+          1.2738,
+          1.2134
+        ],
+        [
+          1.022683,
+          1.076667,
+          1.104117,
+          1.07785,
+          1.02505
+        ],
+        [
+          0.864883,
+          0.911667,
+          0.94935,
+          0.91205,
+          0.881483
+        ],
+        [
+          0.961667,
+          0.996667,
+          1.0375,
+          0.9975,
+          0.963333
+        ]
+      ],
+      "temperature_bias": [
+        [
+          0.001188,
+          0.004129,
+          -0.000576,
+          0.002365,
+          -0.002341
+        ],
+        [
+          0.002953,
+          -0.001753,
+          0.001188,
+          0.004129,
+          -0.000576
+        ],
+        [
+          -0.002929,
+          1.2e-05,
+          0.002953,
+          -0.001753,
+          0.001188
+        ],
+        [
+          -0.001165,
+          0.001776,
+          -0.002929,
+          1.2e-05,
+          0.002953
+        ],
+        [
+          0.0006,
+          0.003541,
+          -0.001165,
+          0.001776,
+          -0.002929
+        ],
+        [
+          0.002365,
+          -0.002341,
+          0.0006,
+          0.003541,
+          -0.001165
+        ]
+      ],
+      "tint_bias": [
+        [
+          -0.000644,
+          0.000467,
+          0.001578,
+          -0.004533,
+          -0.003422
+        ],
+        [
+          -0.001756,
+          -0.000644,
+          0.000467,
+          0.001578,
+          -0.004533
+        ],
+        [
+          -0.002867,
+          -0.001756,
+          -0.000644,
+          0.000467,
+          0.001578
+        ],
+        [
+          -0.003978,
+          -0.002867,
+          -0.001756,
+          -0.000644,
+          0.000467
+        ],
+        [
+          0.002133,
+          -0.003978,
+          -0.002867,
+          -0.001756,
+          -0.000644
+        ],
+        [
+          0.001022,
+          0.002133,
+          -0.003978,
+          -0.002867,
+          -0.001756
+        ]
+      ],
+      "neutral_protection": {
+        "fade_start": 0.022,
+        "fade_end": 0.146
+      },
+      "skin_protection": {
+        "enabled": true,
+        "hue_center": 0.071,
+        "half_width": 0.129,
+        "strength": 0.5
+      },
+      "channel_interaction": {
+        "enabled": false,
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "class": "interpreted",
+    "method": "Artist-authored normalized LCS color and tonal interpretation based on the film's recognized visual language. Horror-specific tone curves may intentionally depart from the general movie Atlas by changing shadow depth, midtone contrast, highlight retention or overall tonal placement. No original LUT, release-print scan or frame-derived numeric values are embedded.",
+    "confidence": "editorial_approximation",
+    "sources": [],
+    "validation": {
+      "status": "not_host_validated",
+      "target_profiles": [],
+      "notes": "Requires visual acceptance in ComfyUI on representative VAEs, source images and scenes; tonal behavior is an authored creative intent, not a measured transfer function."
+    }
+  },
+  "metadata": {
+    "release_year": 1987,
+    "atlas_group": "06 Slashers, practical effects and body transformation",
+    "palette_family": "sickly_comedy",
+    "palette_direction": "Sickly green, rust red and dirty amber, with extreme shadow and aggressive, almost comic color punctuation.",
+    "tonal_family": "saturated_occult",
+    "tonal_intent": "horror-specific tonal shaping; may vary the overall normalized lightness distribution by design",
+    "reference_basis": "recognized film-era visual language and editorial interpretation; scene-specific looks can vary substantially",
+    "color_pipeline_claim": "not_asserted_unless_documented_in_evidence_sources",
+    "max_strength": 4.0
+  },
+  "links": {
+    "optical_descriptors": []
+  }
+}
