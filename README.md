@@ -1,5 +1,9 @@
 # Zuanfilm Emulsion
 
+<p align="center">
+  <img src="docs/Zuanfilm-emulsion-header.png" alt="Zuanfilm Emulsion — Analog character. Digital precision." width="100%" />
+</p>
+
 **Analog character. Digital precision. Built for the AI age.**
 
 
