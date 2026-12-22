@@ -1,4 +1,15 @@
-# Zuanfilm Emulsion 0.9.33-alpha.1.post46
+# Zuanfilm Emulsion 1.0.0
+
+## 1.0.0 — First stable public release
+
+- Promotes the post46 public source baseline to the first stable release.
+- Includes the ten downloadable ComfyUI workflow baselines.
+- Preserves the established production calibration, grading transforms, model adapters and node interfaces.
+- Retains the APACHE2.0NC-1.0 license and redistribution requirements.
+
+---
+
+## Previous development baseline — 0.9.33-alpha.1.post46
 
 ## post46 — Public documentation and workflow baseline pack
 
